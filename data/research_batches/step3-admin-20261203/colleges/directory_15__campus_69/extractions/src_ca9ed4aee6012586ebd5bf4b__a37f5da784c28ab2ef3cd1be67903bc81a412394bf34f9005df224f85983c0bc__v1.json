@@ -1,0 +1,425 @@
+{
+  "artifact_path": "colleges/directory_15__campus_69/extractions/src_ca9ed4aee6012586ebd5bf4b__a37f5da784c28ab2ef3cd1be67903bc81a412394bf34f9005df224f85983c0bc__v1.json",
+  "attempt_history": [
+    {
+      "attempted_at": "2026-12-03T08:10:52.676022Z",
+      "content_sha256": "a37f5da784c28ab2ef3cd1be67903bc81a412394bf34f9005df224f85983c0bc",
+      "error_codes": [],
+      "extractor_version": "html_pdf_extractor_v1.0.0",
+      "status": "succeeded"
+    }
+  ],
+  "errors": [],
+  "extracted_at": "2026-12-03T08:10:52.676022Z",
+  "extraction": {
+    "document_type": "html",
+    "errors": [],
+    "page_text": "Knowledge Centre - Central Campus\nAbout the Library\nThe Bangalore Central Campus Library provides a vibrant and welcoming learning environment that supports the academic, research, and information needs of the CHRIST (Deemed to be University) community. The campus has two Libraries —the Undergraduate Library and the Knowledge Centre\nThe Undergraduate Library primarily supports undergraduate teaching and learning with a comprehensive collection of textbooks, reference materials, periodicals, and other academic resources. The Knowledge Centre caters to advanced academic and research requirements, providing specialized collections, electronic resources, research support services, and dedicated spaces for postgraduate students, researchers, and faculty. Together, these libraries foster a culture of reading, learning, research, and knowledge sharing across the campus.\nStatistics\nLibrary at a Glance\n2,30,839Books\n156288Titles\n138Journals\n66Magazines\nLibrary Timings\nMon-Sat8.00 am – 9.00 pm\nVacation8.00 am – 5.00 pm\nThird Saturday09.00 am – 6.00 pm\nSunday10.00 am – 6.00 pm\nContact\nHosur Road, Near Dairy Circle, Bangalore, Karnataka - 560029\n080 4012 -9660 / 9114\nlibrary@christuniversity.in\nLibrary Learning Environment & Facilities\nThe Central Campus Library comprises two libraries designed to support the diverse academic, teaching, learning, and research needs of the university community. With a combined seating capacity of approximately 500 users, the libraries provide a comfortable and conducive environment for reading, study, collaboration, and academic engagement.\nThe libraries feature a spacious common reading area, along with two symposium halls that provide dedicated spaces for group discussions, presentations, academic activities, and collaborative learning. The DigiWorld facility further supports users with access to digital learning and technology-enabled resources.\nThe Knowledge Centre extends across four floors, with each floor organized and assigned to different disciplines and subject areas, enabling users to easily access relevant book collections and academic resources. The library also provides essential user facilities, including washrooms and lift access between floors, ensuring convenience and accessibility for all users.\nWith its comprehensive collections, dedicated study spaces, technology-enabled facilities, and user-friendly environment, the Central Campus Library serves as an important hub for knowledge, learning, research, and academic interaction.\nNew Arrivals\nView All New Arrivals\nStorytelling Research Methods : Meaning making and interdisciplinary knowledge across borders\nMichael Wilson\nView in OPAC\nThe AI Marketing Canvas\nVenkatesan, Rajkumar\nView in OPAC\nFull Stack Web Development with Mern: A complete Guide to mongoDB, Express.js,, React.js, and Node.js for beginners\nPrem Kumar\nView in OPAC\nThe Golden road : how ancient India transformed the world\nWilliam Dalrymple.\nView in OPAC\nA Billion Bets: The Making of India's Start-up Ecosystem\nAviral Bhatnagar\nView in OPAC\nThe Trees of My Country : A natural history of India in 50 Trees\nT. R. Shankar Raman\nView in OPAC\nFirst Helpings : A history of children and food\nDeborah Albon and Amy Palmer\nView in OPAC\nUniverse : A Guide to Everything\nHelge Kragh\nView in OPAC\nBelonging : a journey of love\nSonia Gandhi\nView in OPAC\nGood News, Bad News : A life in television\nMaya Sharma\nView in OPAC\nCentral Campus Library Team\nDedicated professionals supporting learning and research\nSree Kumar Nair\nSenior Librarian\nShaiju M C\nLibrarian\nHarish Kumar S\nAssistant Librarian\nAshwin K S\nLibrary Assistant\nMathew N A\nAttender\nSaleth Cecilia\nSenior Library Assistant\nSusheelamma D\nSenior Library Assistant\nPriya Joseph\nSenior Administrative Assistant\nRahul Roy R\nAdministrative Assistant\nAshlin Joseph\nJunior Administrative Assistant\nVignesh V\nJunior Administrative Assistant\nDinesh K\nJunior Administrative Assistant\nPhoto Gallery\nLibrary at a Glance\n01 / 16\nAuto Scroll\nLibrary & Information Centre · CHRIST (Deemed to be University)",
+    "sections": [
+      {
+        "heading": "Knowledge Centre - Central Campus",
+        "heading_level": 2,
+        "heading_path": [
+          "Knowledge Centre - Central Campus"
+        ],
+        "section_id": "section-1",
+        "text_blocks": []
+      },
+      {
+        "heading": "About the Library",
+        "heading_level": 2,
+        "heading_path": [
+          "About the Library"
+        ],
+        "section_id": "section-2",
+        "text_blocks": [
+          "The Bangalore Central Campus Library provides a vibrant and welcoming learning environment that supports the academic, research, and information needs of the CHRIST (Deemed to be University) community. The campus has two Libraries —the Undergraduate Library and the Knowledge Centre",
+          "The Undergraduate Library primarily supports undergraduate teaching and learning with a comprehensive collection of textbooks, reference materials, periodicals, and other academic resources. The Knowledge Centre caters to advanced academic and research requirements, providing specialized collections, electronic resources, research support services, and dedicated spaces for postgraduate students, researchers, and faculty. Together, these libraries foster a culture of reading, learning, research, and knowledge sharing across the campus."
+        ]
+      },
+      {
+        "heading": "Statistics",
+        "heading_level": 2,
+        "heading_path": [
+          "Statistics"
+        ],
+        "section_id": "section-3",
+        "text_blocks": [
+          "Library at a Glance",
+          "2,30,839Books",
+          "156288Titles",
+          "138Journals",
+          "66Magazines",
+          "Library Timings",
+          "Mon-Sat8.00 am – 9.00 pm",
+          "Vacation8.00 am – 5.00 pm",
+          "Third Saturday09.00 am – 6.00 pm",
+          "Sunday10.00 am – 6.00 pm",
+          "Contact",
+          "Hosur Road, Near Dairy Circle, Bangalore, Karnataka - 560029",
+          "080 4012 -9660 / 9114",
+          "library@christuniversity.in"
+        ]
+      },
+      {
+        "heading": "Library Learning Environment & Facilities",
+        "heading_level": 2,
+        "heading_path": [
+          "Library Learning Environment & Facilities"
+        ],
+        "section_id": "section-4",
+        "text_blocks": [
+          "The Central Campus Library comprises two libraries designed to support the diverse academic, teaching, learning, and research needs of the university community. With a combined seating capacity of approximately 500 users, the libraries provide a comfortable and conducive environment for reading, study, collaboration, and academic engagement.",
+          "The libraries feature a spacious common reading area, along with two symposium halls that provide dedicated spaces for group discussions, presentations, academic activities, and collaborative learning. The DigiWorld facility further supports users with access to digital learning and technology-enabled resources.",
+          "The Knowledge Centre extends across four floors, with each floor organized and assigned to different disciplines and subject areas, enabling users to easily access relevant book collections and academic resources. The library also provides essential user facilities, including washrooms and lift access between floors, ensuring convenience and accessibility for all users.",
+          "With its comprehensive collections, dedicated study spaces, technology-enabled facilities, and user-friendly environment, the Central Campus Library serves as an important hub for knowledge, learning, research, and academic interaction."
+        ]
+      },
+      {
+        "heading": "New Arrivals",
+        "heading_level": 2,
+        "heading_path": [
+          "New Arrivals"
+        ],
+        "section_id": "section-5",
+        "text_blocks": [
+          "View All New Arrivals"
+        ]
+      },
+      {
+        "heading": "Storytelling Research Methods : Meaning making and interdisciplinary knowledge across borders",
+        "heading_level": 3,
+        "heading_path": [
+          "New Arrivals",
+          "Storytelling Research Methods : Meaning making and interdisciplinary knowledge across borders"
+        ],
+        "section_id": "section-6",
+        "text_blocks": [
+          "Michael Wilson",
+          "View in OPAC"
+        ]
+      },
+      {
+        "heading": "The AI Marketing Canvas",
+        "heading_level": 3,
+        "heading_path": [
+          "New Arrivals",
+          "The AI Marketing Canvas"
+        ],
+        "section_id": "section-7",
+        "text_blocks": [
+          "Venkatesan, Rajkumar",
+          "View in OPAC"
+        ]
+      },
+      {
+        "heading": "Full Stack Web Development with Mern: A complete Guide to mongoDB, Express.js,, React.js, and Node.js for beginners",
+        "heading_level": 3,
+        "heading_path": [
+          "New Arrivals",
+          "Full Stack Web Development with Mern: A complete Guide to mongoDB, Express.js,, React.js, and Node.js for beginners"
+        ],
+        "section_id": "section-8",
+        "text_blocks": [
+          "Prem Kumar",
+          "View in OPAC"
+        ]
+      },
+      {
+        "heading": "The Golden road : how ancient India transformed the world",
+        "heading_level": 3,
+        "heading_path": [
+          "New Arrivals",
+          "The Golden road : how ancient India transformed the world"
+        ],
+        "section_id": "section-9",
+        "text_blocks": [
+          "William Dalrymple.",
+          "View in OPAC"
+        ]
+      },
+      {
+        "heading": "A Billion Bets: The Making of India's Start-up Ecosystem",
+        "heading_level": 3,
+        "heading_path": [
+          "New Arrivals",
+          "A Billion Bets: The Making of India's Start-up Ecosystem"
+        ],
+        "section_id": "section-10",
+        "text_blocks": [
+          "Aviral Bhatnagar",
+          "View in OPAC"
+        ]
+      },
+      {
+        "heading": "The Trees of My Country : A natural history of India in 50 Trees",
+        "heading_level": 3,
+        "heading_path": [
+          "New Arrivals",
+          "The Trees of My Country : A natural history of India in 50 Trees"
+        ],
+        "section_id": "section-11",
+        "text_blocks": [
+          "T. R. Shankar Raman",
+          "View in OPAC"
+        ]
+      },
+      {
+        "heading": "First Helpings : A history of children and food",
+        "heading_level": 3,
+        "heading_path": [
+          "New Arrivals",
+          "First Helpings : A history of children and food"
+        ],
+        "section_id": "section-12",
+        "text_blocks": [
+          "Deborah Albon and Amy Palmer",
+          "View in OPAC"
+        ]
+      },
+      {
+        "heading": "Universe : A Guide to Everything",
+        "heading_level": 3,
+        "heading_path": [
+          "New Arrivals",
+          "Universe : A Guide to Everything"
+        ],
+        "section_id": "section-13",
+        "text_blocks": [
+          "Helge Kragh",
+          "View in OPAC"
+        ]
+      },
+      {
+        "heading": "Belonging : a journey of love",
+        "heading_level": 3,
+        "heading_path": [
+          "New Arrivals",
+          "Belonging : a journey of love"
+        ],
+        "section_id": "section-14",
+        "text_blocks": [
+          "Sonia Gandhi",
+          "View in OPAC"
+        ]
+      },
+      {
+        "heading": "Good News, Bad News : A life in television",
+        "heading_level": 3,
+        "heading_path": [
+          "New Arrivals",
+          "Good News, Bad News : A life in television"
+        ],
+        "section_id": "section-15",
+        "text_blocks": [
+          "Maya Sharma",
+          "View in OPAC"
+        ]
+      },
+      {
+        "heading": "Central Campus Library Team",
+        "heading_level": 2,
+        "heading_path": [
+          "Central Campus Library Team"
+        ],
+        "section_id": "section-16",
+        "text_blocks": [
+          "Dedicated professionals supporting learning and research"
+        ]
+      },
+      {
+        "heading": "Sree Kumar Nair",
+        "heading_level": 3,
+        "heading_path": [
+          "Central Campus Library Team",
+          "Sree Kumar Nair"
+        ],
+        "section_id": "section-17",
+        "text_blocks": [
+          "Senior Librarian"
+        ]
+      },
+      {
+        "heading": "Shaiju M C",
+        "heading_level": 3,
+        "heading_path": [
+          "Central Campus Library Team",
+          "Shaiju M C"
+        ],
+        "section_id": "section-18",
+        "text_blocks": [
+          "Librarian"
+        ]
+      },
+      {
+        "heading": "Harish Kumar S",
+        "heading_level": 3,
+        "heading_path": [
+          "Central Campus Library Team",
+          "Harish Kumar S"
+        ],
+        "section_id": "section-19",
+        "text_blocks": [
+          "Assistant Librarian"
+        ]
+      },
+      {
+        "heading": "Ashwin K S",
+        "heading_level": 3,
+        "heading_path": [
+          "Central Campus Library Team",
+          "Ashwin K S"
+        ],
+        "section_id": "section-20",
+        "text_blocks": [
+          "Library Assistant"
+        ]
+      },
+      {
+        "heading": "Mathew N A",
+        "heading_level": 3,
+        "heading_path": [
+          "Central Campus Library Team",
+          "Mathew N A"
+        ],
+        "section_id": "section-21",
+        "text_blocks": [
+          "Attender"
+        ]
+      },
+      {
+        "heading": "Saleth Cecilia",
+        "heading_level": 3,
+        "heading_path": [
+          "Central Campus Library Team",
+          "Saleth Cecilia"
+        ],
+        "section_id": "section-22",
+        "text_blocks": [
+          "Senior Library Assistant"
+        ]
+      },
+      {
+        "heading": "Susheelamma D",
+        "heading_level": 3,
+        "heading_path": [
+          "Central Campus Library Team",
+          "Susheelamma D"
+        ],
+        "section_id": "section-23",
+        "text_blocks": [
+          "Senior Library Assistant"
+        ]
+      },
+      {
+        "heading": "Priya Joseph",
+        "heading_level": 3,
+        "heading_path": [
+          "Central Campus Library Team",
+          "Priya Joseph"
+        ],
+        "section_id": "section-24",
+        "text_blocks": [
+          "Senior Administrative Assistant"
+        ]
+      },
+      {
+        "heading": "Rahul Roy R",
+        "heading_level": 3,
+        "heading_path": [
+          "Central Campus Library Team",
+          "Rahul Roy R"
+        ],
+        "section_id": "section-25",
+        "text_blocks": [
+          "Administrative Assistant"
+        ]
+      },
+      {
+        "heading": "Ashlin Joseph",
+        "heading_level": 3,
+        "heading_path": [
+          "Central Campus Library Team",
+          "Ashlin Joseph"
+        ],
+        "section_id": "section-26",
+        "text_blocks": [
+          "Junior Administrative Assistant"
+        ]
+      },
+      {
+        "heading": "Vignesh V",
+        "heading_level": 3,
+        "heading_path": [
+          "Central Campus Library Team",
+          "Vignesh V"
+        ],
+        "section_id": "section-27",
+        "text_blocks": [
+          "Junior Administrative Assistant"
+        ]
+      },
+      {
+        "heading": "Dinesh K",
+        "heading_level": 3,
+        "heading_path": [
+          "Central Campus Library Team",
+          "Dinesh K"
+        ],
+        "section_id": "section-28",
+        "text_blocks": [
+          "Junior Administrative Assistant"
+        ]
+      },
+      {
+        "heading": "Photo Gallery",
+        "heading_level": 2,
+        "heading_path": [
+          "Photo Gallery"
+        ],
+        "section_id": "section-29",
+        "text_blocks": [
+          "Library at a Glance",
+          "01 / 16",
+          "Auto Scroll",
+          "Library & Information Centre · CHRIST (Deemed to be University)"
+        ]
+      }
+    ],
+    "tables": [],
+    "title": "Knowledge Centre - Central Campus | CHRIST University Library",
+    "warnings": [
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 9 script/style/navigation or hidden 'button' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 7 script/style/navigation or hidden 'script' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 5 script/style/navigation or hidden 'span' element(s)."
+      }
+    ]
+  },
+  "extractor_version": "html_pdf_extractor_v1.0.0",
+  "interpretation_limitations": [
+    "This artifact contains extracted source text and layout only.",
+    "It does not verify infrastructure, approve a source, create candidates, or infer relationships."
+  ],
+  "provenance": {
+    "batch_id": "step3-admin-20261203",
+    "cached_content_sha256": "a37f5da784c28ab2ef3cd1be67903bc81a412394bf34f9005df224f85983c0bc",
+    "campus_id": 69,
+    "college_directory_id": 15,
+    "content_type": "text/html",
+    "final_url": "https://library.christuniversity.in/christ_library/campus-central.php",
+    "institution_name": "Christ University",
+    "original_document_filename": "campus-central.php.html",
+    "source_registry_record_id": "src_ca9ed4aee6012586ebd5bf4b",
+    "source_url": "https://library.christuniversity.in/christ_library/campus-central.php"
+  },
+  "schema_version": "batch_extraction_observation_v1",
+  "status": "succeeded"
+}

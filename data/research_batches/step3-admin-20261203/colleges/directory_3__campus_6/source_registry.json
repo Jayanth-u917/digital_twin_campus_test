@@ -40,7 +40,7 @@
         "retryable": false
       },
       "institution_name": "B.M.S. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:36.815798Z",
+      "last_checked_at": "2026-12-03T08:08:37.239669Z",
       "last_discovered_at": "2026-12-03T07:07:33.675819Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -75,6 +75,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:36.552387Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:37.039765Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -128,7 +143,7 @@
         "retryable": false
       },
       "institution_name": "B.M.S. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:37.111914Z",
+      "last_checked_at": "2026-12-03T08:08:37.523646Z",
       "last_discovered_at": "2026-12-03T07:11:22.456868Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -163,6 +178,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:36.877010Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:37.305434Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -216,7 +246,7 @@
         "retryable": false
       },
       "institution_name": "B.M.S. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:37.620004Z",
+      "last_checked_at": "2026-12-03T08:08:38.532694Z",
       "last_discovered_at": "2026-12-03T07:11:22.540935Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -251,6 +281,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:37.182150Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:37.592460Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -304,7 +349,7 @@
         "retryable": false
       },
       "institution_name": "B.M.S. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:38.235870Z",
+      "last_checked_at": "2026-12-03T08:08:39.515286Z",
       "last_discovered_at": "2026-12-03T07:11:22.660865Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -339,6 +384,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:37.679306Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:38.605122Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -392,7 +452,7 @@
         "retryable": false
       },
       "institution_name": "B.M.S. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:38.635677Z",
+      "last_checked_at": "2026-12-03T08:08:40.510861Z",
       "last_discovered_at": "2026-12-03T07:11:22.764655Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -427,6 +487,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:38.303309Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:39.579586Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -480,7 +555,7 @@
         "retryable": false
       },
       "institution_name": "B.M.S. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:39.161650Z",
+      "last_checked_at": "2026-12-03T08:08:41.515858Z",
       "last_discovered_at": "2026-12-03T07:11:22.866607Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -515,6 +590,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:38.697813Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:40.582492Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -568,7 +658,7 @@
         "retryable": false
       },
       "institution_name": "B.M.S. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:39.770150Z",
+      "last_checked_at": "2026-12-03T08:08:42.512563Z",
       "last_discovered_at": "2026-12-03T07:11:23.000627Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -603,6 +693,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:39.226235Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:41.584071Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -656,7 +761,7 @@
         "retryable": false
       },
       "institution_name": "B.M.S. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:40.185409Z",
+      "last_checked_at": "2026-12-03T08:08:43.543255Z",
       "last_discovered_at": "2026-12-03T07:11:23.112577Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -691,6 +796,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:39.831105Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:42.581258Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -744,7 +864,7 @@
         "retryable": false
       },
       "institution_name": "B.M.S. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:40.694361Z",
+      "last_checked_at": "2026-12-03T08:08:44.526413Z",
       "last_discovered_at": "2026-12-03T07:11:23.199731Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -779,6 +899,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:40.246327Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:43.611599Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -832,7 +967,7 @@
         "retryable": false
       },
       "institution_name": "B.M.S. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:41.216638Z",
+      "last_checked_at": "2026-12-03T08:08:45.452361Z",
       "last_discovered_at": "2026-12-03T07:11:23.288448Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -867,6 +1002,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:40.762758Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:44.607218Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -920,7 +1070,7 @@
         "retryable": false
       },
       "institution_name": "B.M.S. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:41.617660Z",
+      "last_checked_at": "2026-12-03T08:08:46.509164Z",
       "last_discovered_at": "2026-12-03T07:11:23.385033Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -955,6 +1105,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:41.291456Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:45.522654Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -1008,7 +1173,7 @@
         "retryable": false
       },
       "institution_name": "B.M.S. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:42.231736Z",
+      "last_checked_at": "2026-12-03T08:08:47.467158Z",
       "last_discovered_at": "2026-12-03T07:11:23.476519Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -1043,6 +1208,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:41.681452Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:46.575710Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -1096,7 +1276,7 @@
         "retryable": false
       },
       "institution_name": "B.M.S. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:42.641146Z",
+      "last_checked_at": "2026-12-03T08:08:48.524949Z",
       "last_discovered_at": "2026-12-03T07:11:23.568068Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -1131,6 +1311,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:42.298767Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:47.540680Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -1184,7 +1379,7 @@
         "retryable": false
       },
       "institution_name": "B.M.S. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:43.152110Z",
+      "last_checked_at": "2026-12-03T08:08:49.507513Z",
       "last_discovered_at": "2026-12-03T07:11:23.654906Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -1219,6 +1414,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:42.708870Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:48.595694Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -1272,7 +1482,7 @@
         "retryable": false
       },
       "institution_name": "B.M.S. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:43.764581Z",
+      "last_checked_at": "2026-12-03T08:08:50.519830Z",
       "last_discovered_at": "2026-12-03T07:11:23.750215Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -1307,6 +1517,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:43.220365Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:49.576812Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -1360,7 +1585,7 @@
         "retryable": false
       },
       "institution_name": "B.M.S. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:44.179082Z",
+      "last_checked_at": "2026-12-03T08:08:51.511912Z",
       "last_discovered_at": "2026-12-03T07:11:23.853855Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -1395,6 +1620,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:43.830218Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:50.593778Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -1448,7 +1688,7 @@
         "retryable": false
       },
       "institution_name": "B.M.S. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:44.891314Z",
+      "last_checked_at": "2026-12-03T08:08:52.513026Z",
       "last_discovered_at": "2026-12-03T07:11:23.936517Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -1483,6 +1723,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:44.245476Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:51.578173Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -1536,7 +1791,7 @@
         "retryable": false
       },
       "institution_name": "B.M.S. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:45.200218Z",
+      "last_checked_at": "2026-12-03T08:08:53.512814Z",
       "last_discovered_at": "2026-12-03T07:11:24.041216Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -1571,6 +1826,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:44.962456Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:52.583977Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -1624,7 +1894,7 @@
         "retryable": false
       },
       "institution_name": "B.M.S. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:45.718294Z",
+      "last_checked_at": "2026-12-03T08:08:54.511079Z",
       "last_discovered_at": "2026-12-03T07:11:24.149620Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -1659,6 +1929,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:45.269461Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:53.592773Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -1712,7 +1997,7 @@
         "retryable": false
       },
       "institution_name": "B.M.S. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:46.228930Z",
+      "last_checked_at": "2026-12-03T08:08:55.534513Z",
       "last_discovered_at": "2026-12-03T07:11:24.240502Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -1747,6 +2032,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:45.787717Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:54.582168Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -1800,7 +2100,7 @@
         "retryable": false
       },
       "institution_name": "B.M.S. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:46.624808Z",
+      "last_checked_at": "2026-12-03T08:08:55.726698Z",
       "last_discovered_at": "2026-12-03T07:11:24.328425Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -1835,6 +2135,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:46.296181Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:55.606814Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,

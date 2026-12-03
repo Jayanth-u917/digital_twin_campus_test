@@ -1,0 +1,499 @@
+{
+  "artifact_path": "colleges/directory_9__campus_63/extractions/src_5fde78f0d8bb8b51ce498c92__ca969db5268c127e5aaedbacccdd1b4ab272145f5d8fe14acdf164d765f0e9b9__v1.json",
+  "attempt_history": [
+    {
+      "attempted_at": "2026-12-03T08:10:52.492453Z",
+      "content_sha256": "ca969db5268c127e5aaedbacccdd1b4ab272145f5d8fe14acdf164d765f0e9b9",
+      "error_codes": [],
+      "extractor_version": "html_pdf_extractor_v1.0.0",
+      "status": "succeeded"
+    }
+  ],
+  "errors": [],
+  "extracted_at": "2026-12-03T08:10:52.492453Z",
+  "extraction": {
+    "document_type": "html",
+    "errors": [],
+    "page_text": "Skip to content\nNAAC | AICTE- Lite | ARIIA-2021 | IQAC | AQAR | NIRF | Alumni | NISP | Grievance Redressal cell | Library | Return to Group Site\nFacebook Youtube Linkedin Instagram\n*ADMISSIONS OPEN 2026-27* *LIMITED SEATS AVAILABLE*\nFacilities\nThe Department of Computer Science & Engineering is equipped with state-of-the-art infrastructure to facilitate a seamless learning experience, fostering innovation and hands-on expertise. The department houses nine specialized laboratories, nine classrooms, a dedicated library, and multiple faculty halls to support academic excellence.\nLaboratories\nThe department features well-equipped laboratories that cater to various domains of computer science, ensuring students gain hands-on exposure to cutting-edge technologies.\nLab No. | Lab Name | No. of Systems\nLAB-1 | Computer Network Lab / Machine Learning Lab | 30\nLAB-2 | Object-Oriented Programming with Java / Web Programming Lab | 30\nLAB-3 | C Programming Lab – 1 | 25\nLAB-4 | C Programming Lab – 2 | 25\nLAB-5 | Operating Systems Lab / DevOps Lab | 60\nLAB-6 | Digital Design & Computer Organization Lab / Microprocessor & Microcontrollers Lab | 60\nLAB-7 | Mini Project / Web Programming Lab | 47\nLAB-8 | Data Structures Lab / Design & Analysis of Algorithms Lab | 30\nLAB-9 | Web Technology Lab / Cloud Computing Lab | 30\nTotal Number of Labs: 9\nTotal Number of Computer Systems in the Department: 345\nAcademic Facilities\nThe department provides well-furnished classrooms, faculty rooms, and dedicated spaces for research and innovation.\nClassrooms: 9\nFaculty Halls: 5\nHead of Department (HOD) Cabin: 1\nDepartment Library: 1\nOur robust infrastructure, combined with an industry-aligned curriculum, ensures that students are well-prepared to excel in their academic and professional careers.\nInformation about\nInformation for\nQuick Links\nKrishnarajapuram, Bengaluru - 560 036 (View on Maps)\ninfo@cambridge.edu.in\n080-25618798\n080-25618799\nFacebook Twitter Youtube Instagram Linkedin\n(C) Copyright Cambridge Group of Institutions\nAbout this Site Legal Privacy Policy\nDr. G. Indumathi\nPrincipal, Cambridge Institute of Technology\nPh.D. completed during 2012, Dr. M.G.R University Chennai\nM.Tech Industrial Electronics from SJCE Mysore under VTU in the year 2003\nB.E. Electronics and Communication , SJCE Mysore , Mysore University in the year 1987\n“Technical education is not learning of the facts, but the training of the Mind to think”\n— Albert Einstein\nCambridge Institute of Technology focuses on imparting quality education to all. We provide an opportunity to all our students to develop the qualities of global professionals. An academic platform through standardized teaching learning processes assist the students towards achieving academic excellence. At Cambridge Institute of Technology, the students are trained on emerging technologies through Industry collaborative programmes, Real time projects and Internship opportunities through Industry sponsored labs, participate in research activities in advanced research labs. A start up ecosystem is established at the Institute for students and faculty with mentoring, training and infrastructure support to inculcate the start up culture among the young minds. Students have ample opportunities to participate in sports and extra curricular activities. Technical competencies through various clubs at the Departments. Our goal is to develop our students as technocrats who can contribute to the society and build a sustainable eco system.",
+    "sections": [
+      {
+        "heading": "Document content",
+        "heading_level": 0,
+        "heading_path": [],
+        "section_id": "section-1",
+        "text_blocks": [
+          "Skip to content",
+          "NAAC | AICTE- Lite | ARIIA-2021 | IQAC | AQAR | NIRF | Alumni | NISP | Grievance Redressal cell | Library | Return to Group Site",
+          "Facebook Youtube Linkedin Instagram"
+        ]
+      },
+      {
+        "heading": "*ADMISSIONS OPEN 2026-27* *LIMITED SEATS AVAILABLE*",
+        "heading_level": 2,
+        "heading_path": [
+          "*ADMISSIONS OPEN 2026-27* *LIMITED SEATS AVAILABLE*"
+        ],
+        "section_id": "section-2",
+        "text_blocks": []
+      },
+      {
+        "heading": "Facilities",
+        "heading_level": 1,
+        "heading_path": [
+          "Facilities"
+        ],
+        "section_id": "section-3",
+        "text_blocks": [
+          "The Department of Computer Science & Engineering is equipped with state-of-the-art infrastructure to facilitate a seamless learning experience, fostering innovation and hands-on expertise. The department houses nine specialized laboratories, nine classrooms, a dedicated library, and multiple faculty halls to support academic excellence."
+        ]
+      },
+      {
+        "heading": "Laboratories",
+        "heading_level": 4,
+        "heading_path": [
+          "Facilities",
+          "Laboratories"
+        ],
+        "section_id": "section-4",
+        "text_blocks": [
+          "The department features well-equipped laboratories that cater to various domains of computer science, ensuring students gain hands-on exposure to cutting-edge technologies.",
+          "Lab No. | Lab Name | No. of Systems",
+          "LAB-1 | Computer Network Lab / Machine Learning Lab | 30",
+          "LAB-2 | Object-Oriented Programming with Java / Web Programming Lab | 30",
+          "LAB-3 | C Programming Lab – 1 | 25",
+          "LAB-4 | C Programming Lab – 2 | 25",
+          "LAB-5 | Operating Systems Lab / DevOps Lab | 60",
+          "LAB-6 | Digital Design & Computer Organization Lab / Microprocessor & Microcontrollers Lab | 60",
+          "LAB-7 | Mini Project / Web Programming Lab | 47",
+          "LAB-8 | Data Structures Lab / Design & Analysis of Algorithms Lab | 30",
+          "LAB-9 | Web Technology Lab / Cloud Computing Lab | 30",
+          "Total Number of Labs: 9",
+          "Total Number of Computer Systems in the Department: 345"
+        ]
+      },
+      {
+        "heading": "Academic Facilities",
+        "heading_level": 4,
+        "heading_path": [
+          "Facilities",
+          "Academic Facilities"
+        ],
+        "section_id": "section-5",
+        "text_blocks": [
+          "The department provides well-furnished classrooms, faculty rooms, and dedicated spaces for research and innovation.",
+          "Classrooms: 9",
+          "Faculty Halls: 5",
+          "Head of Department (HOD) Cabin: 1",
+          "Department Library: 1",
+          "Our robust infrastructure, combined with an industry-aligned curriculum, ensures that students are well-prepared to excel in their academic and professional careers."
+        ]
+      },
+      {
+        "heading": "Information about",
+        "heading_level": 4,
+        "heading_path": [
+          "Facilities",
+          "Information about"
+        ],
+        "section_id": "section-6",
+        "text_blocks": []
+      },
+      {
+        "heading": "Information for",
+        "heading_level": 4,
+        "heading_path": [
+          "Facilities",
+          "Information for"
+        ],
+        "section_id": "section-7",
+        "text_blocks": []
+      },
+      {
+        "heading": "Quick Links",
+        "heading_level": 4,
+        "heading_path": [
+          "Facilities",
+          "Quick Links"
+        ],
+        "section_id": "section-8",
+        "text_blocks": [
+          "Krishnarajapuram, Bengaluru - 560 036 (View on Maps)",
+          "info@cambridge.edu.in",
+          "080-25618798",
+          "080-25618799",
+          "Facebook Twitter Youtube Instagram Linkedin",
+          "(C) Copyright Cambridge Group of Institutions",
+          "About this Site Legal Privacy Policy"
+        ]
+      },
+      {
+        "heading": "Dr. G. Indumathi",
+        "heading_level": 2,
+        "heading_path": [
+          "Facilities",
+          "Dr. G. Indumathi"
+        ],
+        "section_id": "section-9",
+        "text_blocks": [
+          "Principal, Cambridge Institute of Technology",
+          "Ph.D. completed during 2012, Dr. M.G.R University Chennai",
+          "M.Tech Industrial Electronics from SJCE Mysore under VTU in the year 2003",
+          "B.E. Electronics and Communication , SJCE Mysore , Mysore University in the year 1987",
+          "“Technical education is not learning of the facts, but the training of the Mind to think”",
+          "— Albert Einstein",
+          "Cambridge Institute of Technology focuses on imparting quality education to all. We provide an opportunity to all our students to develop the qualities of global professionals. An academic platform through standardized teaching learning processes assist the students towards achieving academic excellence. At Cambridge Institute of Technology, the students are trained on emerging technologies through Industry collaborative programmes, Real time projects and Internship opportunities through Industry sponsored labs, participate in research activities in advanced research labs. A start up ecosystem is established at the Institute for students and faculty with mentoring, training and infrastructure support to inculcate the start up culture among the young minds. Students have ample opportunities to participate in sports and extra curricular activities. Technical competencies through various clubs at the Departments. Our goal is to develop our students as technocrats who can contribute to the society and build a sustainable eco system."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "caption": null,
+        "headers": [],
+        "heading_path": [
+          "Facilities",
+          "Laboratories"
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Lab No."
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Lab Name"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "No. of Systems"
+              }
+            ],
+            "row_number": 1
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "LAB-1"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Computer Network Lab / Machine Learning Lab"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "30"
+              }
+            ],
+            "row_number": 2
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "LAB-2"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Object-Oriented Programming with Java / Web Programming Lab"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "30"
+              }
+            ],
+            "row_number": 3
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "LAB-3"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "C Programming Lab – 1"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "25"
+              }
+            ],
+            "row_number": 4
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "LAB-4"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "C Programming Lab – 2"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "25"
+              }
+            ],
+            "row_number": 5
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "LAB-5"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Operating Systems Lab / DevOps Lab"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "60"
+              }
+            ],
+            "row_number": 6
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "LAB-6"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Digital Design & Computer Organization Lab / Microprocessor & Microcontrollers Lab"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "60"
+              }
+            ],
+            "row_number": 7
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "LAB-7"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Mini Project / Web Programming Lab"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "47"
+              }
+            ],
+            "row_number": 8
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "LAB-8"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Data Structures Lab / Design & Analysis of Algorithms Lab"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "30"
+              }
+            ],
+            "row_number": 9
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "LAB-9"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Web Technology Lab / Cloud Computing Lab"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "30"
+              }
+            ],
+            "row_number": 10
+          }
+        ],
+        "source_label": null,
+        "table_id": "html-table-1"
+      }
+    ],
+    "title": "CSE_Infrastructure - Cambridge Institute of Technology, CIT",
+    "warnings": [
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'button' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 10 script/style/navigation or hidden 'i' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 12 script/style/navigation or hidden 'nav' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'noscript' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 35 script/style/navigation or hidden 'script' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 6 script/style/navigation or hidden 'style' element(s)."
+      }
+    ]
+  },
+  "extractor_version": "html_pdf_extractor_v1.0.0",
+  "interpretation_limitations": [
+    "This artifact contains extracted source text and layout only.",
+    "It does not verify infrastructure, approve a source, create candidates, or infer relationships."
+  ],
+  "provenance": {
+    "batch_id": "step3-admin-20261203",
+    "cached_content_sha256": "ca969db5268c127e5aaedbacccdd1b4ab272145f5d8fe14acdf164d765f0e9b9",
+    "campus_id": 63,
+    "college_directory_id": 9,
+    "content_type": "text/html",
+    "final_url": "https://engg.cambridge.edu.in/cse_infrastructure/",
+    "institution_name": "Cambridge Institute of Technology",
+    "original_document_filename": "cse_infrastructure.html",
+    "source_registry_record_id": "src_5fde78f0d8bb8b51ce498c92",
+    "source_url": "https://engg.cambridge.edu.in/cse_infrastructure/"
+  },
+  "schema_version": "batch_extraction_observation_v1",
+  "status": "succeeded"
+}

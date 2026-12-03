@@ -1,0 +1,504 @@
+{
+  "artifact_path": "colleges/directory_5__campus_60/extractions/src_3fd6270f971f1fdd1fbbe762__26eccc0b6e427e18971e627bfd1cfc9a8d7184d7696772fa01fbc0405ebd716f__v1.json",
+  "attempt_history": [
+    {
+      "attempted_at": "2026-12-03T08:14:07.071354Z",
+      "content_sha256": "26eccc0b6e427e18971e627bfd1cfc9a8d7184d7696772fa01fbc0405ebd716f",
+      "error_codes": [],
+      "extractor_version": "html_pdf_extractor_v1.0.0",
+      "status": "succeeded"
+    }
+  ],
+  "errors": [],
+  "extracted_at": "2026-12-03T08:14:07.071354Z",
+  "extraction": {
+    "document_type": "html",
+    "errors": [],
+    "page_text": "Dept. of Computer Science & EngineeringGo to PES.edu ↗\nNews White Papers Events Clubs Apply\nPES University · Bengaluru\nDepartment of Computer Science & Engineering\nGlobally competent engineers for the ICT industry — built on a mix of core theory, current electives and hands-on, industry-relevant practice.\nExplore ProgramsSee Our Research\nIndustry-Oriented Research\nFrom a single lab to a hub of ideas.\nStudent and faculty research runs independently and in partnership with outside institutes — funded by government bodies and industry alike.\nResearch CentersExplore Programs\nVibrant Learning Experiences\nClubs, hackathons & a placement pipeline.\nPES Open-Source Community, Student Microsoft Developer, Android Labs and PES.NET keep the department active well outside the classroom.\nDepartment NewsContact Us\n3 Programs\nB.Tech · M.Tech · PhD in CSE\n7 Research Centers\nSpanning cloud, security, ML & more\nPES University\nRing Road Campus, Bengaluru\n4 Student Communities\nOpen-source, dev & Android clubs\nPlacement Ready\nLeading companies recruit on campus every cycle\nGlobal PG Pathways\nGraduates pursue postgraduate study worldwide\nInternship Exposure\nSummer & international internships\nPublished Research\nWork featured in premier conferences & journals\nVibrant Learning Experiences\nEducation built for outcomes, not just credits\nThe knowledge and competence students build here, year after year, brings leading companies to campus regularly for placement offers, while many others go on to postgraduate study at top universities worldwide. Summer and international internships add practical exposure to a professional work environment.\nIndustry-Oriented Research\nStarted with a small group in a single room, department research has grown into a hub where a large number of students work on independent and collaborative projects, funded by government bodies and industry, resulting in publications at premier conferences and journals.\nDynamic Faculty\nStaff committed to academic excellence and to inspiring students to do their best — attracting leading companies in search of top talent, and active in hosting conferences that bring together industry experts and delegates.\nAdvanced Infrastructure\nWell-equipped laboratories for experimental work, lecture halls with audio-visual recording & streaming, a library, faculty lounge, seminar hall and discussion rooms keep the academic environment active around the clock.\nAbout the Department\nBuilding the ICT workforce of tomorrow\nOur programs are designed to create globally competent manpower for the information and communication technology industry, while preparing students equally well for postgraduate education at the best universities across the globe.\nThese twin objectives are met through an optimal mix of fundamental theory and practical, current, industry-relevant subjects. Students build specialist knowledge in applied computer science, with the flexibility to follow their own interests through optional modules, courses and electives.\n✓ Fundamental theory paired with current, industry-relevant electives\n✓ Flexible optional modules & specialised courses\n✓ Direct pathway into PES University's placement network\nPrograms\nThree ways to study Computer Science here\nFrom a four-year undergraduate degree through to doctoral research — each program shares the same lab infrastructure, faculty and research centers.\nUndergraduate\nB.Tech in Computer Science & Engineering\nA four-year engineering degree combining core CS theory with hands-on labs, electives and industry-relevant practice — the department's flagship program.\nPostgraduate\nM.Tech in Computer Science & Engineering\nA postgraduate program for deeper specialisation and applied research, built on the department's research centers and faculty guidance.\nDoctoral\nPhD in Computer Science & Engineering\nFull-time and part-time doctoral research across the department's labs and centers, in collaboration with industry & government-funded projects.\nResearch Centers\nSeven centers, one department\nDepartment research is organised into focused centers, several run jointly with industry partners and spanning multiple disciplines within computing.\nCloud Computing & Big Data\nDistributed systems and large-scale data processing.\nVisit center →\nIntelligent Social Systems\nComputational models of social behaviour and networks.\nVisit center →\nPattern Recognition\nVision, signal processing & pattern analysis.\nVisit center →\nData Science & Applied ML (CDSAML)\nApplied machine learning research & tooling.\nVisit center →\nPESU–Huawei Innovation Lab\nJoint innovation lab with an industry partner.\nVisit center →\nISFCR\nInformation Security, Forensics & Cyber Resilience.\nVisit center →\nResearch in Healthcare\nComputing applied to healthcare challenges.\nVisit center →\nSee all research\nFull write-up of every center in one place.\nGo to Research →\nBeyond the Classroom\nA department kept busy by its own students\nActive clubs, driven by student participation, keep the department buzzing outside lecture hours.\nPES Open-Source Community\nStudent contributors building & maintaining open-source projects.\nStudent Microsoft Developer\nA Microsoft-aligned student developer community.\nAndroid Labs\nMobile app development, workshops & hackathons.\nPES.NET\nThe DotNet Student User Group on campus.\nAdmissions Open\nStart your Computer Science & Engineering journey at PES.\nB.Tech, M.Tech and PhD admissions run through PES University's central entrance process.\nRegister for Admissions Explore Programs Contact the Department\nDepartment of Computer Science & Engineering, PES University — creating globally competent talent for the ICT industry. Concept microsite for cs.pes.edu.\nAcademics\nAbout the Department Programs B.Tech in CSE M.Tech in CSE PhD in CSE Faculty\nDepartment\nResearch Centers White Papers Department News Alumni Contact\nContact\nOuter Ring Road, Banashankari 3rd Stage,\nBengaluru, Karnataka – 560 085\n080-10-297297 admissions@pes.edu Contact Page\n© 2026 PES University, Department of Computer Science & Engineering. Powered by NiTH",
+    "sections": [
+      {
+        "heading": "Document content",
+        "heading_level": 0,
+        "heading_path": [],
+        "section_id": "section-1",
+        "text_blocks": [
+          "Dept. of Computer Science & EngineeringGo to PES.edu ↗",
+          "News White Papers Events Clubs Apply",
+          "PES University · Bengaluru"
+        ]
+      },
+      {
+        "heading": "Department of Computer Science & Engineering",
+        "heading_level": 1,
+        "heading_path": [
+          "Department of Computer Science & Engineering"
+        ],
+        "section_id": "section-2",
+        "text_blocks": [
+          "Globally competent engineers for the ICT industry — built on a mix of core theory, current electives and hands-on, industry-relevant practice.",
+          "Explore ProgramsSee Our Research",
+          "Industry-Oriented Research"
+        ]
+      },
+      {
+        "heading": "From a single lab to a hub of ideas.",
+        "heading_level": 1,
+        "heading_path": [
+          "From a single lab to a hub of ideas."
+        ],
+        "section_id": "section-3",
+        "text_blocks": [
+          "Student and faculty research runs independently and in partnership with outside institutes — funded by government bodies and industry alike.",
+          "Research CentersExplore Programs",
+          "Vibrant Learning Experiences"
+        ]
+      },
+      {
+        "heading": "Clubs, hackathons & a placement pipeline.",
+        "heading_level": 1,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline."
+        ],
+        "section_id": "section-4",
+        "text_blocks": [
+          "PES Open-Source Community, Student Microsoft Developer, Android Labs and PES.NET keep the department active well outside the classroom.",
+          "Department NewsContact Us",
+          "3 Programs",
+          "B.Tech · M.Tech · PhD in CSE",
+          "7 Research Centers",
+          "Spanning cloud, security, ML & more",
+          "PES University",
+          "Ring Road Campus, Bengaluru",
+          "4 Student Communities",
+          "Open-source, dev & Android clubs",
+          "Placement Ready",
+          "Leading companies recruit on campus every cycle",
+          "Global PG Pathways",
+          "Graduates pursue postgraduate study worldwide",
+          "Internship Exposure",
+          "Summer & international internships",
+          "Published Research",
+          "Work featured in premier conferences & journals",
+          "Vibrant Learning Experiences"
+        ]
+      },
+      {
+        "heading": "Education built for outcomes, not just credits",
+        "heading_level": 2,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "Education built for outcomes, not just credits"
+        ],
+        "section_id": "section-5",
+        "text_blocks": [
+          "The knowledge and competence students build here, year after year, brings leading companies to campus regularly for placement offers, while many others go on to postgraduate study at top universities worldwide. Summer and international internships add practical exposure to a professional work environment."
+        ]
+      },
+      {
+        "heading": "Industry-Oriented Research",
+        "heading_level": 3,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "Education built for outcomes, not just credits",
+          "Industry-Oriented Research"
+        ],
+        "section_id": "section-6",
+        "text_blocks": [
+          "Started with a small group in a single room, department research has grown into a hub where a large number of students work on independent and collaborative projects, funded by government bodies and industry, resulting in publications at premier conferences and journals."
+        ]
+      },
+      {
+        "heading": "Dynamic Faculty",
+        "heading_level": 3,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "Education built for outcomes, not just credits",
+          "Dynamic Faculty"
+        ],
+        "section_id": "section-7",
+        "text_blocks": [
+          "Staff committed to academic excellence and to inspiring students to do their best — attracting leading companies in search of top talent, and active in hosting conferences that bring together industry experts and delegates."
+        ]
+      },
+      {
+        "heading": "Advanced Infrastructure",
+        "heading_level": 3,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "Education built for outcomes, not just credits",
+          "Advanced Infrastructure"
+        ],
+        "section_id": "section-8",
+        "text_blocks": [
+          "Well-equipped laboratories for experimental work, lecture halls with audio-visual recording & streaming, a library, faculty lounge, seminar hall and discussion rooms keep the academic environment active around the clock.",
+          "About the Department"
+        ]
+      },
+      {
+        "heading": "Building the ICT workforce of tomorrow",
+        "heading_level": 2,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "Building the ICT workforce of tomorrow"
+        ],
+        "section_id": "section-9",
+        "text_blocks": [
+          "Our programs are designed to create globally competent manpower for the information and communication technology industry, while preparing students equally well for postgraduate education at the best universities across the globe.",
+          "These twin objectives are met through an optimal mix of fundamental theory and practical, current, industry-relevant subjects. Students build specialist knowledge in applied computer science, with the flexibility to follow their own interests through optional modules, courses and electives.",
+          "✓ Fundamental theory paired with current, industry-relevant electives",
+          "✓ Flexible optional modules & specialised courses",
+          "✓ Direct pathway into PES University's placement network",
+          "Programs"
+        ]
+      },
+      {
+        "heading": "Three ways to study Computer Science here",
+        "heading_level": 2,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "Three ways to study Computer Science here"
+        ],
+        "section_id": "section-10",
+        "text_blocks": [
+          "From a four-year undergraduate degree through to doctoral research — each program shares the same lab infrastructure, faculty and research centers.",
+          "Undergraduate"
+        ]
+      },
+      {
+        "heading": "B.Tech in Computer Science & Engineering",
+        "heading_level": 3,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "Three ways to study Computer Science here",
+          "B.Tech in Computer Science & Engineering"
+        ],
+        "section_id": "section-11",
+        "text_blocks": [
+          "A four-year engineering degree combining core CS theory with hands-on labs, electives and industry-relevant practice — the department's flagship program.",
+          "Postgraduate"
+        ]
+      },
+      {
+        "heading": "M.Tech in Computer Science & Engineering",
+        "heading_level": 3,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "Three ways to study Computer Science here",
+          "M.Tech in Computer Science & Engineering"
+        ],
+        "section_id": "section-12",
+        "text_blocks": [
+          "A postgraduate program for deeper specialisation and applied research, built on the department's research centers and faculty guidance.",
+          "Doctoral"
+        ]
+      },
+      {
+        "heading": "PhD in Computer Science & Engineering",
+        "heading_level": 3,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "Three ways to study Computer Science here",
+          "PhD in Computer Science & Engineering"
+        ],
+        "section_id": "section-13",
+        "text_blocks": [
+          "Full-time and part-time doctoral research across the department's labs and centers, in collaboration with industry & government-funded projects.",
+          "Research Centers"
+        ]
+      },
+      {
+        "heading": "Seven centers, one department",
+        "heading_level": 2,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "Seven centers, one department"
+        ],
+        "section_id": "section-14",
+        "text_blocks": [
+          "Department research is organised into focused centers, several run jointly with industry partners and spanning multiple disciplines within computing."
+        ]
+      },
+      {
+        "heading": "Cloud Computing & Big Data",
+        "heading_level": 4,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "Seven centers, one department",
+          "Cloud Computing & Big Data"
+        ],
+        "section_id": "section-15",
+        "text_blocks": [
+          "Distributed systems and large-scale data processing.",
+          "Visit center →"
+        ]
+      },
+      {
+        "heading": "Intelligent Social Systems",
+        "heading_level": 4,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "Seven centers, one department",
+          "Intelligent Social Systems"
+        ],
+        "section_id": "section-16",
+        "text_blocks": [
+          "Computational models of social behaviour and networks.",
+          "Visit center →"
+        ]
+      },
+      {
+        "heading": "Pattern Recognition",
+        "heading_level": 4,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "Seven centers, one department",
+          "Pattern Recognition"
+        ],
+        "section_id": "section-17",
+        "text_blocks": [
+          "Vision, signal processing & pattern analysis.",
+          "Visit center →"
+        ]
+      },
+      {
+        "heading": "Data Science & Applied ML (CDSAML)",
+        "heading_level": 4,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "Seven centers, one department",
+          "Data Science & Applied ML (CDSAML)"
+        ],
+        "section_id": "section-18",
+        "text_blocks": [
+          "Applied machine learning research & tooling.",
+          "Visit center →"
+        ]
+      },
+      {
+        "heading": "PESU–Huawei Innovation Lab",
+        "heading_level": 4,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "Seven centers, one department",
+          "PESU–Huawei Innovation Lab"
+        ],
+        "section_id": "section-19",
+        "text_blocks": [
+          "Joint innovation lab with an industry partner.",
+          "Visit center →"
+        ]
+      },
+      {
+        "heading": "ISFCR",
+        "heading_level": 4,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "Seven centers, one department",
+          "ISFCR"
+        ],
+        "section_id": "section-20",
+        "text_blocks": [
+          "Information Security, Forensics & Cyber Resilience.",
+          "Visit center →"
+        ]
+      },
+      {
+        "heading": "Research in Healthcare",
+        "heading_level": 4,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "Seven centers, one department",
+          "Research in Healthcare"
+        ],
+        "section_id": "section-21",
+        "text_blocks": [
+          "Computing applied to healthcare challenges.",
+          "Visit center →"
+        ]
+      },
+      {
+        "heading": "See all research",
+        "heading_level": 4,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "Seven centers, one department",
+          "See all research"
+        ],
+        "section_id": "section-22",
+        "text_blocks": [
+          "Full write-up of every center in one place.",
+          "Go to Research →",
+          "Beyond the Classroom"
+        ]
+      },
+      {
+        "heading": "A department kept busy by its own students",
+        "heading_level": 2,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "A department kept busy by its own students"
+        ],
+        "section_id": "section-23",
+        "text_blocks": [
+          "Active clubs, driven by student participation, keep the department buzzing outside lecture hours."
+        ]
+      },
+      {
+        "heading": "PES Open-Source Community",
+        "heading_level": 4,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "A department kept busy by its own students",
+          "PES Open-Source Community"
+        ],
+        "section_id": "section-24",
+        "text_blocks": [
+          "Student contributors building & maintaining open-source projects."
+        ]
+      },
+      {
+        "heading": "Student Microsoft Developer",
+        "heading_level": 4,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "A department kept busy by its own students",
+          "Student Microsoft Developer"
+        ],
+        "section_id": "section-25",
+        "text_blocks": [
+          "A Microsoft-aligned student developer community."
+        ]
+      },
+      {
+        "heading": "Android Labs",
+        "heading_level": 4,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "A department kept busy by its own students",
+          "Android Labs"
+        ],
+        "section_id": "section-26",
+        "text_blocks": [
+          "Mobile app development, workshops & hackathons."
+        ]
+      },
+      {
+        "heading": "PES.NET",
+        "heading_level": 4,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "A department kept busy by its own students",
+          "PES.NET"
+        ],
+        "section_id": "section-27",
+        "text_blocks": [
+          "The DotNet Student User Group on campus.",
+          "Admissions Open"
+        ]
+      },
+      {
+        "heading": "Start your Computer Science & Engineering journey at PES.",
+        "heading_level": 2,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "Start your Computer Science & Engineering journey at PES."
+        ],
+        "section_id": "section-28",
+        "text_blocks": [
+          "B.Tech, M.Tech and PhD admissions run through PES University's central entrance process.",
+          "Register for Admissions Explore Programs Contact the Department",
+          "Department of Computer Science & Engineering, PES University — creating globally competent talent for the ICT industry. Concept microsite for cs.pes.edu."
+        ]
+      },
+      {
+        "heading": "Academics",
+        "heading_level": 4,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "Start your Computer Science & Engineering journey at PES.",
+          "Academics"
+        ],
+        "section_id": "section-29",
+        "text_blocks": [
+          "About the Department Programs B.Tech in CSE M.Tech in CSE PhD in CSE Faculty"
+        ]
+      },
+      {
+        "heading": "Department",
+        "heading_level": 4,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "Start your Computer Science & Engineering journey at PES.",
+          "Department"
+        ],
+        "section_id": "section-30",
+        "text_blocks": [
+          "Research Centers White Papers Department News Alumni Contact"
+        ]
+      },
+      {
+        "heading": "Contact",
+        "heading_level": 4,
+        "heading_path": [
+          "Clubs, hackathons & a placement pipeline.",
+          "Start your Computer Science & Engineering journey at PES.",
+          "Contact"
+        ],
+        "section_id": "section-31",
+        "text_blocks": [
+          "Outer Ring Road, Banashankari 3rd Stage,",
+          "Bengaluru, Karnataka – 560 085",
+          "080-10-297297 admissions@pes.edu Contact Page",
+          "© 2026 PES University, Department of Computer Science & Engineering. Powered by NiTH"
+        ]
+      }
+    ],
+    "tables": [],
+    "title": "Department of Computer Science & Engineering | PES University",
+    "warnings": [
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 2 script/style/navigation or hidden 'button' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'div' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'nav' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 3 script/style/navigation or hidden 'script' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'style' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 17 script/style/navigation or hidden 'svg' element(s)."
+      }
+    ]
+  },
+  "extractor_version": "html_pdf_extractor_v1.0.0",
+  "interpretation_limitations": [
+    "This artifact contains extracted source text and layout only.",
+    "It does not verify infrastructure, approve a source, create candidates, or infer relationships."
+  ],
+  "provenance": {
+    "batch_id": "step3-admin-20261203",
+    "cached_content_sha256": "26eccc0b6e427e18971e627bfd1cfc9a8d7184d7696772fa01fbc0405ebd716f",
+    "campus_id": 60,
+    "college_directory_id": 5,
+    "content_type": "text/html",
+    "final_url": "https://cs.pes.edu/",
+    "institution_name": "PES University",
+    "original_document_filename": "document.html",
+    "source_registry_record_id": "src_3fd6270f971f1fdd1fbbe762",
+    "source_url": "https://cs.pes.edu/"
+  },
+  "schema_version": "batch_extraction_observation_v1",
+  "status": "succeeded"
+}

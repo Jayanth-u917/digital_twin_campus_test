@@ -40,7 +40,7 @@
         "retryable": true
       },
       "institution_name": "Bangalore Institute of Technology",
-      "last_checked_at": "2026-12-03T07:20:51.572934Z",
+      "last_checked_at": "2026-12-03T08:09:03.803981Z",
       "last_discovered_at": "2026-12-03T07:07:33.963951Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -75,6 +75,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:49.665928Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:01.229715Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -128,7 +143,7 @@
         "retryable": true
       },
       "institution_name": "Bangalore Institute of Technology",
-      "last_checked_at": "2026-12-03T07:20:53.683542Z",
+      "last_checked_at": "2026-12-03T08:09:06.099751Z",
       "last_discovered_at": "2026-12-03T07:11:24.845029Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -163,6 +178,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:51.633835Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:03.888744Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -216,7 +246,7 @@
         "retryable": true
       },
       "institution_name": "Bangalore Institute of Technology",
-      "last_checked_at": "2026-12-03T07:20:55.918282Z",
+      "last_checked_at": "2026-12-03T08:09:09.175718Z",
       "last_discovered_at": "2026-12-03T07:11:24.939523Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -251,6 +281,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:53.747303Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:06.159872Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,

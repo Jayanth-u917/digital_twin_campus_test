@@ -1,0 +1,270 @@
+{
+  "artifact_path": "colleges/directory_9__campus_63/extractions/src_b4d0e32c5d49c13d9165f5ed__f984923c6a7c130fc09a06a2fd59f376d12488722780eee43eb1b2a378f46fb1__v1.json",
+  "attempt_history": [
+    {
+      "attempted_at": "2026-12-03T08:10:51.234680Z",
+      "content_sha256": "f984923c6a7c130fc09a06a2fd59f376d12488722780eee43eb1b2a378f46fb1",
+      "error_codes": [],
+      "extractor_version": "html_pdf_extractor_v1.0.0",
+      "status": "succeeded"
+    }
+  ],
+  "errors": [],
+  "extracted_at": "2026-12-03T08:10:51.234680Z",
+  "extraction": {
+    "document_type": "html",
+    "errors": [],
+    "page_text": "Skip to content\nNAAC | AICTE- Lite | ARIIA-2021 | IQAC | AQAR | NIRF | Alumni | NISP | Grievance Redressal cell | Library | Return to Group Site\nFacebook Youtube Linkedin Instagram\nContact Cambridge Institute of Technology\nCambridge Institute of Technology - Main Campus\nAdmission Enquiry\nKR Puram, Bengaluru - 560 036 (View on Maps)\nadmissions@cambridge.edu.in\n+91-9731998888\n+91-9880801188\nPrincipal\nDr. B V Ravishankar\nprincipal@cambridge.edu.in\nAdmissions\nMr. karthik\nadmissions@cambridge.edu.in\n+91-9731998888\n+91-9880801188\nRegistrar\nMr. Ganesh\nregistrar@cambridge.edu.in\nPlacements\nP. Bhanurekha Reddy - Director\ndirector.tp@cambridge.edu.in\nFor Feedback\nstudent-feedback@cambridge.edu.in\nfaculty-feedback@cambridge.edu.in\nInformation about\nInformation for\nQuick Links\nKrishnarajapuram, Bengaluru - 560 036 (View on Maps)\ninfo@cambridge.edu.in\n080-25618798\n080-25618799\nFacebook Twitter Youtube Instagram Linkedin\n(C) Copyright Cambridge Group of Institutions\nAbout this Site Legal Privacy Policy\nDr. G. Indumathi\nPrincipal, Cambridge Institute of Technology\nPh.D. completed during 2012, Dr. M.G.R University Chennai\nM.Tech Industrial Electronics from SJCE Mysore under VTU in the year 2003\nB.E. Electronics and Communication , SJCE Mysore , Mysore University in the year 1987\n“Technical education is not learning of the facts, but the training of the Mind to think”\n— Albert Einstein\nCambridge Institute of Technology focuses on imparting quality education to all. We provide an opportunity to all our students to develop the qualities of global professionals. An academic platform through standardized teaching learning processes assist the students towards achieving academic excellence. At Cambridge Institute of Technology, the students are trained on emerging technologies through Industry collaborative programmes, Real time projects and Internship opportunities through Industry sponsored labs, participate in research activities in advanced research labs. A start up ecosystem is established at the Institute for students and faculty with mentoring, training and infrastructure support to inculcate the start up culture among the young minds. Students have ample opportunities to participate in sports and extra curricular activities. Technical competencies through various clubs at the Departments. Our goal is to develop our students as technocrats who can contribute to the society and build a sustainable eco system.",
+    "sections": [
+      {
+        "heading": "Document content",
+        "heading_level": 0,
+        "heading_path": [],
+        "section_id": "section-1",
+        "text_blocks": [
+          "Skip to content",
+          "NAAC | AICTE- Lite | ARIIA-2021 | IQAC | AQAR | NIRF | Alumni | NISP | Grievance Redressal cell | Library | Return to Group Site",
+          "Facebook Youtube Linkedin Instagram"
+        ]
+      },
+      {
+        "heading": "Contact Cambridge Institute of Technology",
+        "heading_level": 1,
+        "heading_path": [
+          "Contact Cambridge Institute of Technology"
+        ],
+        "section_id": "section-2",
+        "text_blocks": []
+      },
+      {
+        "heading": "Cambridge Institute of Technology - Main Campus",
+        "heading_level": 2,
+        "heading_path": [
+          "Contact Cambridge Institute of Technology",
+          "Cambridge Institute of Technology - Main Campus"
+        ],
+        "section_id": "section-3",
+        "text_blocks": [
+          "Admission Enquiry",
+          "KR Puram, Bengaluru - 560 036 (View on Maps)",
+          "admissions@cambridge.edu.in",
+          "+91-9731998888",
+          "+91-9880801188"
+        ]
+      },
+      {
+        "heading": "Principal",
+        "heading_level": 2,
+        "heading_path": [
+          "Contact Cambridge Institute of Technology",
+          "Principal"
+        ],
+        "section_id": "section-4",
+        "text_blocks": []
+      },
+      {
+        "heading": "Dr. B V Ravishankar",
+        "heading_level": 2,
+        "heading_path": [
+          "Contact Cambridge Institute of Technology",
+          "Dr. B V Ravishankar"
+        ],
+        "section_id": "section-5",
+        "text_blocks": [
+          "principal@cambridge.edu.in"
+        ]
+      },
+      {
+        "heading": "Admissions",
+        "heading_level": 2,
+        "heading_path": [
+          "Contact Cambridge Institute of Technology",
+          "Admissions"
+        ],
+        "section_id": "section-6",
+        "text_blocks": []
+      },
+      {
+        "heading": "Mr. karthik",
+        "heading_level": 2,
+        "heading_path": [
+          "Contact Cambridge Institute of Technology",
+          "Mr. karthik"
+        ],
+        "section_id": "section-7",
+        "text_blocks": [
+          "admissions@cambridge.edu.in",
+          "+91-9731998888",
+          "+91-9880801188"
+        ]
+      },
+      {
+        "heading": "Registrar",
+        "heading_level": 2,
+        "heading_path": [
+          "Contact Cambridge Institute of Technology",
+          "Registrar"
+        ],
+        "section_id": "section-8",
+        "text_blocks": []
+      },
+      {
+        "heading": "Mr. Ganesh",
+        "heading_level": 2,
+        "heading_path": [
+          "Contact Cambridge Institute of Technology",
+          "Mr. Ganesh"
+        ],
+        "section_id": "section-9",
+        "text_blocks": [
+          "registrar@cambridge.edu.in"
+        ]
+      },
+      {
+        "heading": "Placements",
+        "heading_level": 2,
+        "heading_path": [
+          "Contact Cambridge Institute of Technology",
+          "Placements"
+        ],
+        "section_id": "section-10",
+        "text_blocks": []
+      },
+      {
+        "heading": "P. Bhanurekha Reddy - Director",
+        "heading_level": 2,
+        "heading_path": [
+          "Contact Cambridge Institute of Technology",
+          "P. Bhanurekha Reddy - Director"
+        ],
+        "section_id": "section-11",
+        "text_blocks": [
+          "director.tp@cambridge.edu.in"
+        ]
+      },
+      {
+        "heading": "For Feedback",
+        "heading_level": 2,
+        "heading_path": [
+          "Contact Cambridge Institute of Technology",
+          "For Feedback"
+        ],
+        "section_id": "section-12",
+        "text_blocks": [
+          "student-feedback@cambridge.edu.in",
+          "faculty-feedback@cambridge.edu.in"
+        ]
+      },
+      {
+        "heading": "Information about",
+        "heading_level": 4,
+        "heading_path": [
+          "Contact Cambridge Institute of Technology",
+          "For Feedback",
+          "Information about"
+        ],
+        "section_id": "section-13",
+        "text_blocks": []
+      },
+      {
+        "heading": "Information for",
+        "heading_level": 4,
+        "heading_path": [
+          "Contact Cambridge Institute of Technology",
+          "For Feedback",
+          "Information for"
+        ],
+        "section_id": "section-14",
+        "text_blocks": []
+      },
+      {
+        "heading": "Quick Links",
+        "heading_level": 4,
+        "heading_path": [
+          "Contact Cambridge Institute of Technology",
+          "For Feedback",
+          "Quick Links"
+        ],
+        "section_id": "section-15",
+        "text_blocks": [
+          "Krishnarajapuram, Bengaluru - 560 036 (View on Maps)",
+          "info@cambridge.edu.in",
+          "080-25618798",
+          "080-25618799",
+          "Facebook Twitter Youtube Instagram Linkedin",
+          "(C) Copyright Cambridge Group of Institutions",
+          "About this Site Legal Privacy Policy"
+        ]
+      },
+      {
+        "heading": "Dr. G. Indumathi",
+        "heading_level": 2,
+        "heading_path": [
+          "Contact Cambridge Institute of Technology",
+          "Dr. G. Indumathi"
+        ],
+        "section_id": "section-16",
+        "text_blocks": [
+          "Principal, Cambridge Institute of Technology",
+          "Ph.D. completed during 2012, Dr. M.G.R University Chennai",
+          "M.Tech Industrial Electronics from SJCE Mysore under VTU in the year 2003",
+          "B.E. Electronics and Communication , SJCE Mysore , Mysore University in the year 1987",
+          "“Technical education is not learning of the facts, but the training of the Mind to think”",
+          "— Albert Einstein",
+          "Cambridge Institute of Technology focuses on imparting quality education to all. We provide an opportunity to all our students to develop the qualities of global professionals. An academic platform through standardized teaching learning processes assist the students towards achieving academic excellence. At Cambridge Institute of Technology, the students are trained on emerging technologies through Industry collaborative programmes, Real time projects and Internship opportunities through Industry sponsored labs, participate in research activities in advanced research labs. A start up ecosystem is established at the Institute for students and faculty with mentoring, training and infrastructure support to inculcate the start up culture among the young minds. Students have ample opportunities to participate in sports and extra curricular activities. Technical competencies through various clubs at the Departments. Our goal is to develop our students as technocrats who can contribute to the society and build a sustainable eco system."
+        ]
+      }
+    ],
+    "tables": [],
+    "title": "Contact Cambridge Institute of Technology Bengaluru | CIT",
+    "warnings": [
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'button' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 21 script/style/navigation or hidden 'i' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'iframe' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 11 script/style/navigation or hidden 'nav' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'noscript' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 32 script/style/navigation or hidden 'script' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 6 script/style/navigation or hidden 'style' element(s)."
+      }
+    ]
+  },
+  "extractor_version": "html_pdf_extractor_v1.0.0",
+  "interpretation_limitations": [
+    "This artifact contains extracted source text and layout only.",
+    "It does not verify infrastructure, approve a source, create candidates, or infer relationships."
+  ],
+  "provenance": {
+    "batch_id": "step3-admin-20261203",
+    "cached_content_sha256": "f984923c6a7c130fc09a06a2fd59f376d12488722780eee43eb1b2a378f46fb1",
+    "campus_id": 63,
+    "college_directory_id": 9,
+    "content_type": "text/html",
+    "final_url": "https://engg.cambridge.edu.in/contact-us/",
+    "institution_name": "Cambridge Institute of Technology",
+    "original_document_filename": "contact-us.html",
+    "source_registry_record_id": "src_b4d0e32c5d49c13d9165f5ed",
+    "source_url": "https://engg.cambridge.edu.in/contact-us/"
+  },
+  "schema_version": "batch_extraction_observation_v1",
+  "status": "succeeded"
+}

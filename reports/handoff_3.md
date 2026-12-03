@@ -1,30 +1,21 @@
 # Step 3 Handoff
 
-**Status: FAIL (administrator review completed for 16/24; eight campus identities still require clarification; discovery coverage is incomplete).**
+**Status: FAIL for complete discovery coverage; administrator identity review is complete for all 24 colleges.**
 
-## Administrator review completed
+## Administrator identity decisions
 
-- Reviewer identity/role recorded by the existing batch workflow: `Jayanth-u917`, `Administrator`.
-- Identity decisions: `{'confirmed_for_research': 16, 'needs_clarification': 8}`.
-- Confirmed decisions are research-only and bind to the `campus_id` resolved from `campuses`; they do not approve candidates or authorize imports.
-- Existing source-domain review records were added using the source registry workflow for reviewed public sources. A DSCE URL metadata conflict caused the existing registry quarantine behavior; that record was left quarantined and excluded.
-- Eight ambiguous identities remain blocked; no campus was guessed:
-  - 5: PES University (campus_id 60)
-  - 9: Cambridge Institute of Technology (campus_id 63)
-  - 15: Christ University (campus_id 69)
-  - 16: Jain University (campus_id 45)
-  - 18: St. Joseph's University (campus_id 71)
-  - 21: Vijaya College (campus_id 73)
-  - 22: National College (campus_id 74)
-  - 24: Seshadripuram College (campus_id 51)
+- Reviewer identity/role: `Jayanth-u917`, `Administrator`.
+- Identity gate: `{'confirmed_for_research': 24}`. All decisions use the `campus_id` linked from the `campuses` collection; no directory ID is used as a campus ID.
+- The eight former identity blockers now have source-backed, research-only scope notes. See the identity section in [coverage_matrix.md](coverage_matrix.md). Address discrepancies and physical parent relationships remain visible for candidate-level human review; none is silently reconciled.
+- Review decisions only enable official-source research. They do not set `Verified`, approve candidates, or authorize MongoDB imports.
 
-## Discovery and candidate summary
+## Discovery and candidate results
 
-- Existing flow used: source registry ? SafeFetcher ? BatchContentExtractor ? InfrastructureCandidateNormalizer. No workflow or application code was changed.
-- Source records: 92 total; 38 latest retrievals succeeded, 53 failed, and 1 was not attempted. Latest failure reasons: 48 `robots_unavailable`, 3 `robots_denied`, 1 `response_too_large`, 1 `dns_failed`.
-- Extraction: 27 successfully extracted HTML documents. One HTML source returned failed extraction. A PDF extraction stalled in the existing parser and was stopped; no PDF-derived current extraction candidate was produced from that attempt.
-- Normalizer summary: `{"blocked_campus_association": 8, "candidate_count": 6003, "failed": 8, "partial": 1, "succeeded": 15}`.
-- Existing review statuses were preserved. No candidate approvals or imports were performed.
+- Existing flow used: source registry ? SafeFetcher ? BatchContentExtractor ? InfrastructureCandidateNormalizer. Application code and architecture were not changed.
+- Source registry: **118 records**; latest statuses `{'succeeded': 50, 'blocked_robots': 61, 'not_retrieved': 1, 'failed': 6}`; latest failed-attempt reasons `{'robots_denied': 3, 'robots_unavailable': 58, 'response_too_large': 1, 'dns_failed': 5}`.
+- Extraction artifacts: `{('succeeded', 'text/html'): 38, ('succeeded', 'application/pdf'): 7, ('failed', 'text/html'): 4}`. Extraction used the existing parser; HTML/PDF outputs are source-bound and versioned.
+- Normalizer summary: `{"blocked_campus_association": 0, "candidate_count": 7193, "failed": 0, "partial": 1, "succeeded": 23}`.
+- Candidate review-status counts: `{'Candidate for Import': 19, 'Needs Review': 6832, 'Parent Relationship Unconfirmed': 303, 'Source Conflict': 39}`. Existing statuses were preserved; no candidate was approved or imported.
 
 | Directory ID | College | campus_id | Candidate count |
 |---:|---|---:|---:|
@@ -32,34 +23,34 @@
 | 2 | R.V. College of Engineering | 5 | 0 |
 | 3 | B.M.S. College of Engineering | 6 | 198 |
 | 4 | Ramaiah Institute of Technology | 59 | 207 |
-| 5 | PES University | 60 | 0 |
+| 5 | PES University | 60 | 162 |
 | 6 | Bangalore Institute of Technology | 61 | 0 |
 | 7 | Dayananda Sagar College of Engineering | 62 | 0 |
 | 8 | Nitte Meenakshi Institute of Technology | 9 | 577 |
-| 9 | Cambridge Institute of Technology | 63 | 0 |
+| 9 | Cambridge Institute of Technology | 63 | 244 |
 | 10 | MVJ College of Engineering | 64 | 0 |
 | 11 | New Horizon College of Engineering | 65 | 369 |
 | 12 | CMR Institute of Technology | 66 | 0 |
 | 13 | Dr. Ambedkar Institute of Technology | 67 | 0 |
 | 14 | IIIT Bangalore | 68 | 0 |
-| 15 | Christ University | 69 | 0 |
-| 16 | Jain University | 45 | 0 |
+| 15 | Christ University | 69 | 58 |
+| 16 | Jain University | 45 | 216 |
 | 17 | Bangalore University | 70 | 0 |
 | 18 | St. Joseph's University | 71 | 0 |
 | 19 | Mount Carmel College | 46 | 0 |
 | 20 | NMKRV College for Women | 72 | 248 |
-| 21 | Vijaya College | 73 | 0 |
+| 21 | Vijaya College | 73 | 66 |
 | 22 | National College | 74 | 0 |
 | 23 | MES College | 75 | 77 |
-| 24 | Seshadripuram College | 51 | 0 |
+| 24 | Seshadripuram College | 51 | 444 |
 
-The field-by-field matrix is in [coverage_matrix.md](coverage_matrix.md). It distinguishes typed candidates, text-only `Needs Review` observations, `Source Conflict`, and `not_found`. Generic page text is not counted as a normalized room, lab, or equipment record.
+Coverage is recorded field by field in [coverage_matrix.md](coverage_matrix.md). It marks typed candidates, text-only observations, unresolved conflicts, and `not_found` separately. `not_found` means no candidate evidence was produced, not that a facility does not exist.
 
 ## Database and tests
 
-- Authoritative MongoDB collections changed: **0**. DB access remained read-only after the preflight `mongodump` of `smart_campus`.
+- Authoritative MongoDB collections changed: **0**. The database was accessed read-only after the preflight mongodump.
 - Candidate/quarantine/source-registry tests: **43 passed, 2 subtests passed** (`tests/test_infrastructure_candidate_format.py`, `tests/test_step24_quarantine.py`, `tests/test_source_registry.py`).
-- Application code changed: **none**. Research-batch state, source review records, extraction artifacts, normalized candidates, and these reports are under the existing artifact/report paths.
-- Remaining blockers: resolve the eight campus identities; retry sources only where the existing SafeFetcher permits it; review the stalled PDF with the existing extractor; then regenerate coverage and rerun tests. Do not import until the separate human review gate is completed.
+- No application code was changed. Research-batch artifacts and these reports use the existing paths and schemas.
+- Remaining completion criteria: collect permitted official sources for the records blocked by robots/TLS/DNS/size policy; add structured extraction evidence for `not_found` fields; manually review source conflicts and physical parent links. Until then this handoff stays FAIL.
 
-Work branch: `step3-admin-review`. No push was performed.
+Work branch: `step3-admin-resolution`. No push was performed.

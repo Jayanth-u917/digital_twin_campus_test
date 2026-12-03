@@ -40,7 +40,7 @@
         "retryable": true
       },
       "institution_name": "MVJ College of Engineering",
-      "last_checked_at": "2026-12-03T07:21:35.779461Z",
+      "last_checked_at": "2026-12-03T08:09:12.642927Z",
       "last_discovered_at": "2026-12-03T07:07:34.348017Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -75,6 +75,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:21:33.560984Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:10.422480Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -128,7 +143,7 @@
         "retryable": true
       },
       "institution_name": "MVJ College of Engineering",
-      "last_checked_at": "2026-12-03T07:21:38.231347Z",
+      "last_checked_at": "2026-12-03T08:09:15.725905Z",
       "last_discovered_at": "2026-12-03T07:12:36.165482Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -163,6 +178,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:21:35.889560Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:12.720978Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -216,7 +246,7 @@
         "retryable": true
       },
       "institution_name": "MVJ College of Engineering",
-      "last_checked_at": "2026-12-03T07:21:40.814125Z",
+      "last_checked_at": "2026-12-03T08:09:18.816041Z",
       "last_discovered_at": "2026-12-03T07:12:36.257796Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -251,6 +281,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:21:38.281241Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Network request failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)",
+            "retryable": true
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:15.794231Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,

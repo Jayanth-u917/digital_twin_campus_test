@@ -200,7 +200,7 @@
         "retryable": false
       },
       "institution_name": "Nitte Meenakshi Institute of Technology",
-      "last_checked_at": "2026-12-03T07:20:58.088744Z",
+      "last_checked_at": "2026-12-03T08:09:10.351147Z",
       "last_discovered_at": "2026-12-03T07:12:35.904994Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -235,6 +235,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:57.769924Z",
+          "attempts": 1,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "response_too_large",
+            "message": "Response Content-Length exceeds 12582912 bytes.",
+            "retryable": false
+          },
+          "final_url": "https://nitte.edu.in/nmit/img/pdf/mandatory/Mandatory_Disclosure_2026.pdf",
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:09.234166Z",
           "attempts": 1,
           "content_sha256": null,
           "content_type": null,

@@ -1,0 +1,68 @@
+{
+  "artifact_path": "colleges/directory_8__campus_9/extractions/src_0779f65f3e2d34da09bb8188__61d300c510cd0c8a97d702ae524791c76ba265eb6c37b0c56cac980970e13e4f__v1__r4.json",
+  "attempt_history": [
+    {
+      "attempted_at": "2026-12-03T07:31:21.819673Z",
+      "content_sha256": "61d300c510cd0c8a97d702ae524791c76ba265eb6c37b0c56cac980970e13e4f",
+      "error_codes": [
+        "extraction_error"
+      ],
+      "extractor_version": "html_pdf_extractor_v1.0.0",
+      "status": "failed"
+    },
+    {
+      "attempted_at": "2026-12-03T07:31:34.935198Z",
+      "content_sha256": "61d300c510cd0c8a97d702ae524791c76ba265eb6c37b0c56cac980970e13e4f",
+      "error_codes": [
+        "extraction_error"
+      ],
+      "extractor_version": "html_pdf_extractor_v1.0.0",
+      "status": "failed"
+    },
+    {
+      "attempted_at": "2026-12-03T07:32:15.668081Z",
+      "content_sha256": "61d300c510cd0c8a97d702ae524791c76ba265eb6c37b0c56cac980970e13e4f",
+      "error_codes": [
+        "extraction_error"
+      ],
+      "extractor_version": "html_pdf_extractor_v1.0.0",
+      "status": "failed"
+    },
+    {
+      "attempted_at": "2026-12-03T08:14:07.195974Z",
+      "content_sha256": "61d300c510cd0c8a97d702ae524791c76ba265eb6c37b0c56cac980970e13e4f",
+      "error_codes": [
+        "extraction_error"
+      ],
+      "extractor_version": "html_pdf_extractor_v1.0.0",
+      "status": "failed"
+    }
+  ],
+  "errors": [
+    {
+      "code": "extraction_error",
+      "message": "list index out of range"
+    }
+  ],
+  "extracted_at": "2026-12-03T08:14:07.195974Z",
+  "extraction": null,
+  "extractor_version": "html_pdf_extractor_v1.0.0",
+  "interpretation_limitations": [
+    "No infrastructure claim was verified or approved.",
+    "No parent relationships or candidate records were generated."
+  ],
+  "provenance": {
+    "batch_id": "step3-admin-20261203",
+    "cached_content_sha256": "61d300c510cd0c8a97d702ae524791c76ba265eb6c37b0c56cac980970e13e4f",
+    "campus_id": 9,
+    "college_directory_id": 8,
+    "content_type": "text/html",
+    "final_url": "https://nitte.edu.in/nmit/contact-nmit.php/index.php",
+    "institution_name": "Nitte Meenakshi Institute of Technology",
+    "original_document_filename": "index.php.html",
+    "source_registry_record_id": "src_0779f65f3e2d34da09bb8188",
+    "source_url": "https://nitte.edu.in/nmit/contact-nmit.php/index.php"
+  },
+  "schema_version": "batch_extraction_observation_v1",
+  "status": "failed"
+}

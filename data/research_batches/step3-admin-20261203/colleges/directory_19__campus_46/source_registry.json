@@ -40,7 +40,7 @@
         "retryable": false
       },
       "institution_name": "Mount Carmel College",
-      "last_checked_at": "2026-12-03T07:22:42.756828Z",
+      "last_checked_at": "2026-12-03T08:10:03.465871Z",
       "last_discovered_at": "2026-12-03T07:07:35.060107Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -75,6 +75,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:22:42.622532Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Domain mountcarmeluniversity.edu.in is not on the explicit allowlist.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:10:03.375268Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -128,7 +143,7 @@
         "retryable": false
       },
       "institution_name": "Mount Carmel College",
-      "last_checked_at": "2026-12-03T07:22:43.188737Z",
+      "last_checked_at": "2026-12-03T08:10:04.465787Z",
       "last_discovered_at": "2026-12-03T07:12:38.526490Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -163,6 +178,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:22:42.819990Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Domain mountcarmeluniversity.edu.in is not on the explicit allowlist.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:10:03.543073Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -216,7 +246,7 @@
         "retryable": false
       },
       "institution_name": "Mount Carmel College",
-      "last_checked_at": "2026-12-03T07:22:43.780170Z",
+      "last_checked_at": "2026-12-03T08:10:05.474670Z",
       "last_discovered_at": "2026-12-03T07:12:38.609459Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -251,6 +281,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:22:43.247381Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Domain mountcarmeluniversity.edu.in is not on the explicit allowlist.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:10:04.524493Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -304,7 +349,7 @@
         "retryable": false
       },
       "institution_name": "Mount Carmel College",
-      "last_checked_at": "2026-12-03T07:22:44.282887Z",
+      "last_checked_at": "2026-12-03T08:10:06.487046Z",
       "last_discovered_at": "2026-12-03T07:12:38.707658Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -339,6 +384,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:22:43.837486Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: Domain mountcarmeluniversity.edu.in is not on the explicit allowlist.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:10:05.538417Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,

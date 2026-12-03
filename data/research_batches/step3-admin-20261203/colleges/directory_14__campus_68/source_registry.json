@@ -40,7 +40,7 @@
         "retryable": false
       },
       "institution_name": "IIIT Bangalore",
-      "last_checked_at": "2026-12-03T07:22:36.944006Z",
+      "last_checked_at": "2026-12-03T08:09:45.579479Z",
       "last_discovered_at": "2026-12-03T07:07:34.833129Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -75,6 +75,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:22:36.148497Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:44.342589Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -128,7 +143,7 @@
         "retryable": false
       },
       "institution_name": "IIIT Bangalore",
-      "last_checked_at": "2026-12-03T07:22:38.045948Z",
+      "last_checked_at": "2026-12-03T08:09:47.579345Z",
       "last_discovered_at": "2026-12-03T07:12:38.074114Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -163,6 +178,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:22:36.997298Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:45.645481Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -216,7 +246,7 @@
         "retryable": false
       },
       "institution_name": "IIIT Bangalore",
-      "last_checked_at": "2026-12-03T07:22:38.912599Z",
+      "last_checked_at": "2026-12-03T08:09:49.567544Z",
       "last_discovered_at": "2026-12-03T07:12:38.157326Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -251,6 +281,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:22:38.112066Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:47.646234Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -304,7 +349,7 @@
         "retryable": false
       },
       "institution_name": "IIIT Bangalore",
-      "last_checked_at": "2026-12-03T07:22:39.887825Z",
+      "last_checked_at": "2026-12-03T08:09:51.614485Z",
       "last_discovered_at": "2026-12-03T07:12:38.245046Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -339,6 +384,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:22:38.974539Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:49.631438Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -392,7 +452,7 @@
         "retryable": false
       },
       "institution_name": "IIIT Bangalore",
-      "last_checked_at": "2026-12-03T07:22:40.932801Z",
+      "last_checked_at": "2026-12-03T08:09:53.583339Z",
       "last_discovered_at": "2026-12-03T07:12:38.343164Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -427,6 +487,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:22:39.952365Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:51.694920Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,

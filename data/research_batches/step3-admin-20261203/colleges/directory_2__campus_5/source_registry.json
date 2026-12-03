@@ -40,7 +40,7 @@
         "retryable": false
       },
       "institution_name": "R.V. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:36.379705Z",
+      "last_checked_at": "2026-12-03T08:08:36.866528Z",
       "last_discovered_at": "2026-12-03T07:07:33.557339Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -75,6 +75,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:35.104989Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_denied",
+            "message": "robots.txt disallows https://rvce.edu.in/sites/default/files/MDP-2024-RVCE.pdf.",
+            "retryable": false
+          },
+          "final_url": "https://rvce.edu.in/sites/default/files/MDP-2024-RVCE.pdf",
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:35.911923Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -128,7 +143,7 @@
         "retryable": false
       },
       "institution_name": "R.V. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:36.440964Z",
+      "last_checked_at": "2026-12-03T08:08:36.928915Z",
       "last_discovered_at": "2026-12-03T07:11:22.269395Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -163,6 +178,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:36.439651Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_denied",
+            "message": "robots.txt disallows https://rvce.edu.in/sites/default/files/RVCE-Mandatory-Disclosure-2024.pdf.",
+            "retryable": false
+          },
+          "final_url": "https://rvce.edu.in/sites/default/files/RVCE-Mandatory-Disclosure-2024.pdf",
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:36.927787Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -216,7 +246,7 @@
         "retryable": false
       },
       "institution_name": "R.V. College of Engineering",
-      "last_checked_at": "2026-12-03T07:20:36.498992Z",
+      "last_checked_at": "2026-12-03T08:08:36.991866Z",
       "last_discovered_at": "2026-12-03T07:11:22.365687Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -251,6 +281,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:20:36.497576Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_denied",
+            "message": "robots.txt disallows https://rvce.edu.in/sites/default/files/Final%20submitted%20SSR_28%20June%202024_latest.pdf.",
+            "retryable": false
+          },
+          "final_url": "https://rvce.edu.in/sites/default/files/Final%20submitted%20SSR_28%20June%202024_latest.pdf",
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:08:36.990714Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,

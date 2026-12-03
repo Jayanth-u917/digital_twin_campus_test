@@ -40,7 +40,7 @@
         "retryable": false
       },
       "institution_name": "Dr. Ambedkar Institute of Technology",
-      "last_checked_at": "2026-12-03T07:22:27.588804Z",
+      "last_checked_at": "2026-12-03T08:09:37.630439Z",
       "last_discovered_at": "2026-12-03T07:07:34.720380Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -75,6 +75,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:22:26.015551Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:36.411225Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -128,7 +143,7 @@
         "retryable": false
       },
       "institution_name": "Dr. Ambedkar Institute of Technology",
-      "last_checked_at": "2026-12-03T07:22:29.213679Z",
+      "last_checked_at": "2026-12-03T08:09:38.861311Z",
       "last_discovered_at": "2026-12-03T07:12:37.603059Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -163,6 +178,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:22:27.662253Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:37.671612Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -216,7 +246,7 @@
         "retryable": false
       },
       "institution_name": "Dr. Ambedkar Institute of Technology",
-      "last_checked_at": "2026-12-03T07:22:30.749752Z",
+      "last_checked_at": "2026-12-03T08:09:40.192168Z",
       "last_discovered_at": "2026-12-03T07:12:37.689713Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -251,6 +281,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:22:29.279887Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:38.921108Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -304,7 +349,7 @@
         "retryable": false
       },
       "institution_name": "Dr. Ambedkar Institute of Technology",
-      "last_checked_at": "2026-12-03T07:22:32.610678Z",
+      "last_checked_at": "2026-12-03T08:09:41.548000Z",
       "last_discovered_at": "2026-12-03T07:12:37.775727Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -339,6 +384,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:22:30.807225Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:40.261565Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -392,7 +452,7 @@
         "retryable": false
       },
       "institution_name": "Dr. Ambedkar Institute of Technology",
-      "last_checked_at": "2026-12-03T07:22:34.186318Z",
+      "last_checked_at": "2026-12-03T08:09:42.918729Z",
       "last_discovered_at": "2026-12-03T07:12:37.860591Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -427,6 +487,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:22:32.692441Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:41.615378Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,
@@ -480,7 +555,7 @@
         "retryable": false
       },
       "institution_name": "Dr. Ambedkar Institute of Technology",
-      "last_checked_at": "2026-12-03T07:22:36.088006Z",
+      "last_checked_at": "2026-12-03T08:09:44.290903Z",
       "last_discovered_at": "2026-12-03T07:12:37.947462Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -515,6 +590,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:22:34.244154Z",
+          "attempts": 0,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "robots_unavailable",
+            "message": "Cannot establish robots.txt policy: robots.txt was not served as plain text.",
+            "retryable": false
+          },
+          "final_url": null,
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:42.979585Z",
           "attempts": 0,
           "content_sha256": null,
           "content_type": null,

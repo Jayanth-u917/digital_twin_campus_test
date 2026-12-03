@@ -40,7 +40,7 @@
         "retryable": true
       },
       "institution_name": "Bangalore University",
-      "last_checked_at": "2026-12-03T07:22:42.565495Z",
+      "last_checked_at": "2026-12-03T08:10:01.163901Z",
       "last_discovered_at": "2026-12-03T07:07:34.948108Z",
       "last_final_url": null,
       "last_http_status": null,
@@ -75,6 +75,21 @@
         },
         {
           "attempted_at": "2026-12-03T07:22:40.997992Z",
+          "attempts": 3,
+          "content_sha256": null,
+          "content_type": null,
+          "error": {
+            "code": "dns_failed",
+            "message": "Could not resolve eng.bangaloreuniversity.ac.in: [Errno 11001] getaddrinfo failed",
+            "retryable": true
+          },
+          "final_url": "https://eng.bangaloreuniversity.ac.in/",
+          "http_status": null,
+          "redirects": [],
+          "status": "failed"
+        },
+        {
+          "attempted_at": "2026-12-03T08:09:59.649548Z",
           "attempts": 3,
           "content_sha256": null,
           "content_type": null,

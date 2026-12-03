@@ -1,0 +1,386 @@
+{
+  "artifact_path": "colleges/directory_21__campus_73/extractions/src_abdd7cf079631ba8b76b54f1__40e063e37b3a5690cf76be05788e8bdf3367dbc3d5cf51f50f7f737a74e121d7__v1.json",
+  "attempt_history": [
+    {
+      "attempted_at": "2026-12-03T08:11:07.748503Z",
+      "content_sha256": "40e063e37b3a5690cf76be05788e8bdf3367dbc3d5cf51f50f7f737a74e121d7",
+      "error_codes": [],
+      "extractor_version": "html_pdf_extractor_v1.0.0",
+      "status": "succeeded"
+    }
+  ],
+  "errors": [],
+  "extracted_at": "2026-12-03T08:11:07.748503Z",
+  "extraction": {
+    "document_type": "html",
+    "errors": [],
+    "page_text": "top of page\nSkip to content\nVijaya CollegeJayanagar · Est. 1989\nBHS Higher Education Society\nInstitutions under BHS HES\nColleges and schools of the society.\nInstitutions under BHS HES: full list\nPG\nVIJAYA COLLEGE, JAYANAGAR\nMA - Kannada | MA - English\n11th Main, 4th Block, Jayanagar, Bengaluru 560011 · 080-26548890 · Est. 1989\nPG\nVIJAYA COLLEGE\nM.Sc - Physics | M.Sc - Chemisty | M.Sc - Mathematics | MCOM\nR.V.Road, Basavanagudi, Bengaluru 560004 · 080-26933220 / 26933221 · Est. 1945\nTeachers Training\nVIJAYA TEACHERS COLLEGE\nB.Ed | M.Ed\n11th Main, 4th Block, Jayanagar, Bengaluru 560011 · 080-26631413 / 26535666 · Est. 1960\nBAProfessional Studies\nBHS ACADEMY FOR PROFESSIONAL STUDIES\nCA Foundation | Intermediate | Final\n11th Main, 4th Block, Jayanagar, Bengaluru 560011 · 080-26631735 · Est. 1992\nUG\nVIJAYA COLLEGE, JAYANAGAR\nBA, BCOM, BBM, BCA, B.Sc\n11th Main, 4th Block, Jayanagar, Bengaluru 560011 · 080-26548890 · Est. 1989\nUG\nVIJAYA COLLEGE\nBA, BCOM, BBA, BCA, B.Sc\nR.V.Road, Basavanagudi, Bengaluru 560004 · 080-26933220 / 26933221 · Est. 1945\nVEUG\nVIJAYA EVENING COLLEGE\nBCOM\nR.V.Road, Basavanagudi, Bengaluru 560004 · 080-26933226 · Est. 1966\nBIUG\nBANGALORE INSTITUTE OF LEGAL STUDIES\nBA LLB (Five Years)\nR.V.Road, Basavanagudi, Bengaluru 560004 · 080-26933227 · Est. 1993\nPVUG\nPRM VIJAYA FIRST GRADE COLLEGE\nBA, BCOM, BBA\nNear KSRTC Bus Stand, Gopalapura Road, T Narsipura 571124, Mysore District · 08227-260033 · Est. 2014\nVBPU\nVIJAYA BIFURCATED PU COLLEGE\nPCMB, PCME, PCMCs | BASM, SEBA, GEBA, CEBA\nR.V.Road, Basavanagudi, Bengaluru 560004 · 080-26933224 · Est. 1945\nVPPU\nVIJAYA PRE UNIVERSITY COLLEGE\nPCMB, PCME, PCMCs | BASM, SEBA, GEBA, MEBA, BASCs | HEPS, HESK\n11th Main, 4th Block, Jayanagar, Bengaluru 560011 · 080-22456324 / 26632481 · Est. 1971\nVEPU\nVIJAYA EVENING PRE UNIVERSITY COLLEGE\nGEBA, HEBA, BASM, BAMCs | HEPS, HESK\n11th Main, 4th Block, Jayanagar, Bengaluru 560011 · 080-26530344 · Est. 1971\nPCPU\nPRM COMPOSITE PU COLLEGE\nPCMB, PCMCs | HEBA, HESK\nNear KSRTC Bus Stand, Gopalapura Road, T Narsipura 571124, Mysore District · 08227-260126 · Est. 2004\nBIIndustrial Training Institute\nBHS INDUSTRIAL TRAINING INSTITUTE\nFitter | Turner | Electrician | Electronics | Mechanic\nNear KSRTC Bus Stand, Gopalapura Road, T Narsipura 571124, Mysore District · 08227-261160 · Est. 2000\nTBSchool\nTHE BANGALORE HIGHER SECONDARY SCHOOL\n8th | 9th | 10th Standard\nR.V.Road, Basavanagudi, Bengaluru 560004 · 080-26933228 · Est. 1942\nTBSchool\nTHE BANGALORE HIGH SCHOOL\n8th | 9th | 10th Standard\n11th Main, 4th Block, Jayanagar, Bengaluru 560011 · 080-26631709 · Est. 1959\nPBSchool\nPRM BANGALORE HIGH SCHOOL\n8th | 9th | 10th Standard\nNear KSRTC Bus Stand, Gopalapura Road, T Narsipura 571124, Mysore District · 08227-260126 · Est. 1990\nBPSchool\nBHS POORNAPRAJNA VIDYANIKETANA SCHOOL\nLKG | UKG | 1st to 10th Standard\nR.V.Road, Basavanagudi, Bengaluru 560004 · 080-26563228 · Est. 2015\nThe BHS HES family of institutions\nBHS HES runs colleges and schools across Bengaluru, all sharing one purpose.\nVijaya College, JayanagarBHS Higher Education Society\n11th Main, 4th Block, Jayanagar, Bengaluru 560011\n080-2654 8890\nAffiliated to Bengaluru City University\n© 2026 Vijaya College, Jayanagar · BHS Higher Education SocietyTerms and conditionsPrivacy policy\nbottom of page",
+    "sections": [
+      {
+        "heading": "Document content",
+        "heading_level": 0,
+        "heading_path": [],
+        "section_id": "section-1",
+        "text_blocks": [
+          "top of page",
+          "Skip to content",
+          "Vijaya CollegeJayanagar · Est. 1989",
+          "BHS Higher Education Society"
+        ]
+      },
+      {
+        "heading": "Institutions under BHS HES",
+        "heading_level": 1,
+        "heading_path": [
+          "Institutions under BHS HES"
+        ],
+        "section_id": "section-2",
+        "text_blocks": [
+          "Colleges and schools of the society."
+        ]
+      },
+      {
+        "heading": "Institutions under BHS HES: full list",
+        "heading_level": 2,
+        "heading_path": [
+          "Institutions under BHS HES",
+          "Institutions under BHS HES: full list"
+        ],
+        "section_id": "section-3",
+        "text_blocks": [
+          "PG"
+        ]
+      },
+      {
+        "heading": "VIJAYA COLLEGE, JAYANAGAR",
+        "heading_level": 3,
+        "heading_path": [
+          "Institutions under BHS HES",
+          "Institutions under BHS HES: full list",
+          "VIJAYA COLLEGE, JAYANAGAR"
+        ],
+        "section_id": "section-4",
+        "text_blocks": [
+          "MA - Kannada | MA - English",
+          "11th Main, 4th Block, Jayanagar, Bengaluru 560011 · 080-26548890 · Est. 1989",
+          "PG"
+        ]
+      },
+      {
+        "heading": "VIJAYA COLLEGE",
+        "heading_level": 3,
+        "heading_path": [
+          "Institutions under BHS HES",
+          "Institutions under BHS HES: full list",
+          "VIJAYA COLLEGE"
+        ],
+        "section_id": "section-5",
+        "text_blocks": [
+          "M.Sc - Physics | M.Sc - Chemisty | M.Sc - Mathematics | MCOM",
+          "R.V.Road, Basavanagudi, Bengaluru 560004 · 080-26933220 / 26933221 · Est. 1945",
+          "Teachers Training"
+        ]
+      },
+      {
+        "heading": "VIJAYA TEACHERS COLLEGE",
+        "heading_level": 3,
+        "heading_path": [
+          "Institutions under BHS HES",
+          "Institutions under BHS HES: full list",
+          "VIJAYA TEACHERS COLLEGE"
+        ],
+        "section_id": "section-6",
+        "text_blocks": [
+          "B.Ed | M.Ed",
+          "11th Main, 4th Block, Jayanagar, Bengaluru 560011 · 080-26631413 / 26535666 · Est. 1960",
+          "BAProfessional Studies"
+        ]
+      },
+      {
+        "heading": "BHS ACADEMY FOR PROFESSIONAL STUDIES",
+        "heading_level": 3,
+        "heading_path": [
+          "Institutions under BHS HES",
+          "Institutions under BHS HES: full list",
+          "BHS ACADEMY FOR PROFESSIONAL STUDIES"
+        ],
+        "section_id": "section-7",
+        "text_blocks": [
+          "CA Foundation | Intermediate | Final",
+          "11th Main, 4th Block, Jayanagar, Bengaluru 560011 · 080-26631735 · Est. 1992",
+          "UG"
+        ]
+      },
+      {
+        "heading": "VIJAYA COLLEGE, JAYANAGAR",
+        "heading_level": 3,
+        "heading_path": [
+          "Institutions under BHS HES",
+          "Institutions under BHS HES: full list",
+          "VIJAYA COLLEGE, JAYANAGAR"
+        ],
+        "section_id": "section-8",
+        "text_blocks": [
+          "BA, BCOM, BBM, BCA, B.Sc",
+          "11th Main, 4th Block, Jayanagar, Bengaluru 560011 · 080-26548890 · Est. 1989",
+          "UG"
+        ]
+      },
+      {
+        "heading": "VIJAYA COLLEGE",
+        "heading_level": 3,
+        "heading_path": [
+          "Institutions under BHS HES",
+          "Institutions under BHS HES: full list",
+          "VIJAYA COLLEGE"
+        ],
+        "section_id": "section-9",
+        "text_blocks": [
+          "BA, BCOM, BBA, BCA, B.Sc",
+          "R.V.Road, Basavanagudi, Bengaluru 560004 · 080-26933220 / 26933221 · Est. 1945",
+          "VEUG"
+        ]
+      },
+      {
+        "heading": "VIJAYA EVENING COLLEGE",
+        "heading_level": 3,
+        "heading_path": [
+          "Institutions under BHS HES",
+          "Institutions under BHS HES: full list",
+          "VIJAYA EVENING COLLEGE"
+        ],
+        "section_id": "section-10",
+        "text_blocks": [
+          "BCOM",
+          "R.V.Road, Basavanagudi, Bengaluru 560004 · 080-26933226 · Est. 1966",
+          "BIUG"
+        ]
+      },
+      {
+        "heading": "BANGALORE INSTITUTE OF LEGAL STUDIES",
+        "heading_level": 3,
+        "heading_path": [
+          "Institutions under BHS HES",
+          "Institutions under BHS HES: full list",
+          "BANGALORE INSTITUTE OF LEGAL STUDIES"
+        ],
+        "section_id": "section-11",
+        "text_blocks": [
+          "BA LLB (Five Years)",
+          "R.V.Road, Basavanagudi, Bengaluru 560004 · 080-26933227 · Est. 1993",
+          "PVUG"
+        ]
+      },
+      {
+        "heading": "PRM VIJAYA FIRST GRADE COLLEGE",
+        "heading_level": 3,
+        "heading_path": [
+          "Institutions under BHS HES",
+          "Institutions under BHS HES: full list",
+          "PRM VIJAYA FIRST GRADE COLLEGE"
+        ],
+        "section_id": "section-12",
+        "text_blocks": [
+          "BA, BCOM, BBA",
+          "Near KSRTC Bus Stand, Gopalapura Road, T Narsipura 571124, Mysore District · 08227-260033 · Est. 2014",
+          "VBPU"
+        ]
+      },
+      {
+        "heading": "VIJAYA BIFURCATED PU COLLEGE",
+        "heading_level": 3,
+        "heading_path": [
+          "Institutions under BHS HES",
+          "Institutions under BHS HES: full list",
+          "VIJAYA BIFURCATED PU COLLEGE"
+        ],
+        "section_id": "section-13",
+        "text_blocks": [
+          "PCMB, PCME, PCMCs | BASM, SEBA, GEBA, CEBA",
+          "R.V.Road, Basavanagudi, Bengaluru 560004 · 080-26933224 · Est. 1945",
+          "VPPU"
+        ]
+      },
+      {
+        "heading": "VIJAYA PRE UNIVERSITY COLLEGE",
+        "heading_level": 3,
+        "heading_path": [
+          "Institutions under BHS HES",
+          "Institutions under BHS HES: full list",
+          "VIJAYA PRE UNIVERSITY COLLEGE"
+        ],
+        "section_id": "section-14",
+        "text_blocks": [
+          "PCMB, PCME, PCMCs | BASM, SEBA, GEBA, MEBA, BASCs | HEPS, HESK",
+          "11th Main, 4th Block, Jayanagar, Bengaluru 560011 · 080-22456324 / 26632481 · Est. 1971",
+          "VEPU"
+        ]
+      },
+      {
+        "heading": "VIJAYA EVENING PRE UNIVERSITY COLLEGE",
+        "heading_level": 3,
+        "heading_path": [
+          "Institutions under BHS HES",
+          "Institutions under BHS HES: full list",
+          "VIJAYA EVENING PRE UNIVERSITY COLLEGE"
+        ],
+        "section_id": "section-15",
+        "text_blocks": [
+          "GEBA, HEBA, BASM, BAMCs | HEPS, HESK",
+          "11th Main, 4th Block, Jayanagar, Bengaluru 560011 · 080-26530344 · Est. 1971",
+          "PCPU"
+        ]
+      },
+      {
+        "heading": "PRM COMPOSITE PU COLLEGE",
+        "heading_level": 3,
+        "heading_path": [
+          "Institutions under BHS HES",
+          "Institutions under BHS HES: full list",
+          "PRM COMPOSITE PU COLLEGE"
+        ],
+        "section_id": "section-16",
+        "text_blocks": [
+          "PCMB, PCMCs | HEBA, HESK",
+          "Near KSRTC Bus Stand, Gopalapura Road, T Narsipura 571124, Mysore District · 08227-260126 · Est. 2004",
+          "BIIndustrial Training Institute"
+        ]
+      },
+      {
+        "heading": "BHS INDUSTRIAL TRAINING INSTITUTE",
+        "heading_level": 3,
+        "heading_path": [
+          "Institutions under BHS HES",
+          "Institutions under BHS HES: full list",
+          "BHS INDUSTRIAL TRAINING INSTITUTE"
+        ],
+        "section_id": "section-17",
+        "text_blocks": [
+          "Fitter | Turner | Electrician | Electronics | Mechanic",
+          "Near KSRTC Bus Stand, Gopalapura Road, T Narsipura 571124, Mysore District · 08227-261160 · Est. 2000",
+          "TBSchool"
+        ]
+      },
+      {
+        "heading": "THE BANGALORE HIGHER SECONDARY SCHOOL",
+        "heading_level": 3,
+        "heading_path": [
+          "Institutions under BHS HES",
+          "Institutions under BHS HES: full list",
+          "THE BANGALORE HIGHER SECONDARY SCHOOL"
+        ],
+        "section_id": "section-18",
+        "text_blocks": [
+          "8th | 9th | 10th Standard",
+          "R.V.Road, Basavanagudi, Bengaluru 560004 · 080-26933228 · Est. 1942",
+          "TBSchool"
+        ]
+      },
+      {
+        "heading": "THE BANGALORE HIGH SCHOOL",
+        "heading_level": 3,
+        "heading_path": [
+          "Institutions under BHS HES",
+          "Institutions under BHS HES: full list",
+          "THE BANGALORE HIGH SCHOOL"
+        ],
+        "section_id": "section-19",
+        "text_blocks": [
+          "8th | 9th | 10th Standard",
+          "11th Main, 4th Block, Jayanagar, Bengaluru 560011 · 080-26631709 · Est. 1959",
+          "PBSchool"
+        ]
+      },
+      {
+        "heading": "PRM BANGALORE HIGH SCHOOL",
+        "heading_level": 3,
+        "heading_path": [
+          "Institutions under BHS HES",
+          "Institutions under BHS HES: full list",
+          "PRM BANGALORE HIGH SCHOOL"
+        ],
+        "section_id": "section-20",
+        "text_blocks": [
+          "8th | 9th | 10th Standard",
+          "Near KSRTC Bus Stand, Gopalapura Road, T Narsipura 571124, Mysore District · 08227-260126 · Est. 1990",
+          "BPSchool"
+        ]
+      },
+      {
+        "heading": "BHS POORNAPRAJNA VIDYANIKETANA SCHOOL",
+        "heading_level": 3,
+        "heading_path": [
+          "Institutions under BHS HES",
+          "Institutions under BHS HES: full list",
+          "BHS POORNAPRAJNA VIDYANIKETANA SCHOOL"
+        ],
+        "section_id": "section-21",
+        "text_blocks": [
+          "LKG | UKG | 1st to 10th Standard",
+          "R.V.Road, Basavanagudi, Bengaluru 560004 · 080-26563228 · Est. 2015"
+        ]
+      },
+      {
+        "heading": "The BHS HES family of institutions",
+        "heading_level": 2,
+        "heading_path": [
+          "Institutions under BHS HES",
+          "The BHS HES family of institutions"
+        ],
+        "section_id": "section-22",
+        "text_blocks": [
+          "BHS HES runs colleges and schools across Bengaluru, all sharing one purpose.",
+          "Vijaya College, JayanagarBHS Higher Education Society",
+          "11th Main, 4th Block, Jayanagar, Bengaluru 560011",
+          "080-2654 8890",
+          "Affiliated to Bengaluru City University",
+          "© 2026 Vijaya College, Jayanagar · BHS Higher Education SocietyTerms and conditionsPrivacy policy",
+          "bottom of page"
+        ]
+      }
+    ],
+    "tables": [],
+    "title": "Institutions under BHS HES | Colleges and Schools",
+    "warnings": [
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'button' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 3 script/style/navigation or hidden 'nav' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 65 script/style/navigation or hidden 'script' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 26 script/style/navigation or hidden 'style' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'svg' element(s)."
+      }
+    ]
+  },
+  "extractor_version": "html_pdf_extractor_v1.0.0",
+  "interpretation_limitations": [
+    "This artifact contains extracted source text and layout only.",
+    "It does not verify infrastructure, approve a source, create candidates, or infer relationships."
+  ],
+  "provenance": {
+    "batch_id": "step3-admin-20261203",
+    "cached_content_sha256": "40e063e37b3a5690cf76be05788e8bdf3367dbc3d5cf51f50f7f737a74e121d7",
+    "campus_id": 73,
+    "college_directory_id": 21,
+    "content_type": "text/html",
+    "final_url": "https://www.vcj.edu.in/institutions",
+    "institution_name": "Vijaya College",
+    "original_document_filename": "institutions.html",
+    "source_registry_record_id": "src_abdd7cf079631ba8b76b54f1",
+    "source_url": "https://www.vcj.edu.in/institutions"
+  },
+  "schema_version": "batch_extraction_observation_v1",
+  "status": "succeeded"
+}
