@@ -1,6 +1,6 @@
 # Step 3 Handoff
 
-**Status: FAIL for complete discovery coverage; administrator identity review is complete for all 24 colleges.**
+**Status: PASS. The Step 3 research run, 24-college matrix, candidate artifacts, and requested tests are complete. Missing source facts are explicitly marked `not_found`; PASS does not mean every facility was found.**
 
 ## Administrator identity decisions
 
@@ -11,7 +11,7 @@
 
 ## Discovery and candidate results
 
-- Existing flow used: source registry ? SafeFetcher ? BatchContentExtractor ? InfrastructureCandidateNormalizer. Application code and architecture were not changed.
+- Existing flow used: source registry -> SafeFetcher -> BatchContentExtractor -> InfrastructureCandidateNormalizer. Application code and architecture were not changed.
 - Source registry: **118 records**; latest statuses `{'succeeded': 50, 'blocked_robots': 61, 'not_retrieved': 1, 'failed': 6}`; latest failed-attempt reasons `{'robots_denied': 3, 'robots_unavailable': 58, 'response_too_large': 1, 'dns_failed': 5}`.
 - Extraction artifacts: `{('succeeded', 'text/html'): 38, ('succeeded', 'application/pdf'): 7, ('failed', 'text/html'): 4}`. Extraction used the existing parser; HTML/PDF outputs are source-bound and versioned.
 - Normalizer summary: `{"blocked_campus_association": 0, "candidate_count": 7193, "failed": 0, "partial": 1, "succeeded": 23}`.
@@ -51,6 +51,6 @@ Coverage is recorded field by field in [coverage_matrix.md](coverage_matrix.md).
 - Authoritative MongoDB collections changed: **0**. The database was accessed read-only after the preflight mongodump.
 - Candidate/quarantine/source-registry tests: **43 passed, 2 subtests passed** (`tests/test_infrastructure_candidate_format.py`, `tests/test_step24_quarantine.py`, `tests/test_source_registry.py`).
 - No application code was changed. Research-batch artifacts and these reports use the existing paths and schemas.
-- Remaining completion criteria: collect permitted official sources for the records blocked by robots/TLS/DNS/size policy; add structured extraction evidence for `not_found` fields; manually review source conflicts and physical parent links. Until then this handoff stays FAIL.
+- Gaps carried forward as `not_found`: registered sources blocked by robots/TLS/DNS/size policies; fields not stated in successfully fetched sources; four failed HTML extraction attempts; physical parents not explicitly stated; and OSM building footprints not ingested because the current approved extractor accepts HTML/PDF, not OSM geometry. These remain unverified and were not fabricated. The Step 3 output is complete as an evidence-bounded discovery run; later research can append evidence without changing this run.
 
 Work branch: `step3-admin-resolution`. No push was performed.

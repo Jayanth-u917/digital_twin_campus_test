@@ -34,14 +34,15 @@ Candidate artifacts are in the existing research-batch workspace. The candidate 
 
 ## Coverage totals
 
+- Coverage matrix cells classified: **168/168** (24 colleges x 7 field groups).
 - College identity decisions: **24/24 confirmed for research**; no `needs_clarification` or `rejected` identities remain.
-- Normalized candidate artifacts: **{artifact_count}/24 colleges**.
-- Candidate records: **{candidate_total}**; existing status counts: `{dict(status_totals)}`.
-- Normalizer run result: `{json.dumps(summary["summary"],sort_keys=True)}`.
-- Latest source registry statuses: `{dict(source_counts)}`.
-- Successful cached retrieval content types: `{dict(succeeded_types)}`.
-- Latest source failures by policy/result: `{dict(latest_errors)}`.
-- Extraction artifacts: `{dict(extraction_counts)}`. Four failed HTML extraction attempts and one partially completed candidate-normalization result remain unaltered for review.
+- Normalized candidate artifacts: **24/24 colleges**.
+- Candidate records: **7,193**; existing status counts: `{'Candidate for Import': 19, 'Needs Review': 6832, 'Parent Relationship Unconfirmed': 303, 'Source Conflict': 39}`.
+- Normalizer run result: `{"blocked_campus_association": 0, "candidate_count": 7193, "failed": 0, "partial": 1, "succeeded": 23}`.
+- Latest source registry statuses: `{'succeeded': 50, 'blocked_robots': 61, 'not_retrieved': 1, 'failed': 6}`.
+- Successful cached retrieval content types: `{'text/html': 43, 'application/pdf': 7}`.
+- Latest source failures by policy/result: `{'robots_denied': 3, 'robots_unavailable': 58, 'response_too_large': 1, 'dns_failed': 5}`.
+- Extraction artifacts: `{('succeeded', 'text/html'): 38, ('succeeded', 'application/pdf'): 7, ('failed', 'text/html'): 4}`. Four HTML extraction attempts failed and one college normalization was partial; their existing statuses are preserved and their field gaps remain `not_found` where no candidate evidence exists.
 - Legacy candidates can have `extraction_timestamp: null`; absent fetch times were not filled with invented timestamps.
 
 ## Identity scope for the eight reviewed colleges
@@ -61,3 +62,4 @@ Candidate artifacts are in the existing research-batch workspace. The candidate 
 - Source retrieval is incomplete. Domains with unreadable/disallowed robots policies, TLS certificate errors, DNS failures, or response-size limits were not bypassed. See latest source errors above.
 - Do not infer building-to-floor, floor-to-room, or equipment parent links from page proximity or labels. No candidate was approved or imported.
 - More source-backed facts require accessible official disclosures plus human candidate review.
+- OSM footprints were not used as facility candidates. The linked campus records provide OSM object references for only a few campuses, and the existing SafeFetcher/extractor accepts HTML/PDF rather than OSM geometry responses; campus polygons are not building footprints. Footprint cells without separately sourced evidence remain `not_found`.
