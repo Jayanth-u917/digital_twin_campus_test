@@ -408,10 +408,10 @@
         fieldsHost.className = 'candidate-import-fields';
         reviewForm.append(fieldsHost);
         const fieldDefinitions = {
-          building: [['name', 'Building name', true], ['category', 'Building category', true]],
-          floor: [['building_ref', 'Approved building candidate reference', false], ['building_id', 'Existing Verified building ID', false], ['floor_number', 'Explicit floor number', true], ['name', 'Floor name', true]],
-          room: [['building_ref', 'Approved building candidate reference', false], ['building_id', 'Existing Verified building ID', false], ['floor_ref', 'Approved floor candidate reference', false], ['floor_id', 'Existing Verified floor ID', false], ['room_number', 'Room number', true], ['name', 'Room or laboratory name', true], ['room_type', 'Room type', true], ['department', 'Department (if sourced)', false], ['capacity', 'Capacity (if sourced)', false]],
-          equipment: [['building_ref', 'Approved building candidate reference', false], ['building_id', 'Existing Verified building ID', false], ['floor_ref', 'Approved floor candidate reference', false], ['floor_id', 'Existing Verified floor ID', false], ['room_ref', 'Approved room candidate reference', false], ['room_id', 'Existing Verified room ID', false], ['name', 'Equipment name', true], ['equipment_type', 'Equipment type', true], ['quantity', 'Source-stated quantity', true], ['source_record_id', 'Source-assigned asset ID (if present)', false]],
+          building: [['name', 'Building name', true], ['category', 'Building category', true], ['confidence', 'Evidence confidence from 0 to 1 (if available)', false]],
+          floor: [['building_ref', 'Approved building candidate reference', false], ['building_id', 'Existing Verified building ID', false], ['floor_number', 'Explicit floor number', true], ['name', 'Floor name', true], ['confidence', 'Evidence confidence from 0 to 1 (if available)', false]],
+          room: [['building_ref', 'Approved building candidate reference', false], ['building_id', 'Existing Verified building ID', false], ['floor_ref', 'Approved floor candidate reference', false], ['floor_id', 'Existing Verified floor ID', false], ['room_number', 'Room number', true], ['name', 'Room or laboratory name', true], ['room_type', 'Room type', true], ['type', 'Normalized room type (if source-backed)', false], ['department', 'Department (if sourced)', false], ['capacity', 'Capacity (if sourced)', false], ['confidence', 'Evidence confidence from 0 to 1 (if available)', false]],
+          equipment: [['building_ref', 'Approved building candidate reference', false], ['building_id', 'Existing Verified building ID', false], ['floor_ref', 'Approved floor candidate reference', false], ['floor_id', 'Existing Verified floor ID', false], ['room_ref', 'Approved room candidate reference', false], ['room_id', 'Existing Verified room ID', false], ['name', 'Equipment name', true], ['equipment_type', 'Equipment type', true], ['quantity', 'Source-stated quantity (if available)', false], ['source_record_id', 'Source-assigned asset ID (if present)', false], ['confidence', 'Evidence confidence from 0 to 1 (if available)', false]],
         };
         const direct = candidate.structured_observation || {};
         function renderRecordFields() {
@@ -420,9 +420,23 @@
           for (const [field, labelText, required] of fieldDefinitions[selectedType] || []) {
             const label = document.createElement('label');
             label.textContent = labelText;
-            const input = document.createElement('input');
+            const input = field === 'type' ? document.createElement('select') : document.createElement('input');
             input.name = field;
-            input.type = field.includes('_id') || field.endsWith('_number') || field === 'quantity' || field === 'capacity' ? 'text' : 'text';
+            if (field === 'type') {
+              input.add(new Option('Not supplied', ''));
+              for (const value of ['classroom', 'lab', 'seminar_hall', 'study_room', 'other']) input.add(new Option(value, value));
+            } else {
+              input.type = field === 'confidence' ? 'number' : 'text';
+              if (field === 'confidence') {
+                input.min = '0';
+                input.max = '1';
+                input.step = 'any';
+              }
+              if (field === 'quantity') {
+                input.min = '1';
+                input.step = '1';
+              }
+            }
             input.required = required;
             input.autocomplete = 'off';
             input.value = previousRecord?.fields?.[field] ?? direct[field] ?? '';
@@ -489,7 +503,7 @@
           const fields = {};
           for (const [field] of fieldDefinitions[typeSelect.value] || []) {
             const value = String(formData.get(field) ?? '').trim();
-            if (value !== '') fields[field] = value;
+            if (value !== '') fields[field] = ['confidence', 'quantity'].includes(field) ? Number(value) : value;
           }
           saveCandidateReview(candidate, {
             decision: 'approved_for_import',

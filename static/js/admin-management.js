@@ -563,7 +563,9 @@ document.addEventListener('DOMContentLoaded', () => {
 			floor_id: form.get('floor_id') || null,
 			name: form.get('name'),
 			room_type: form.get('room_type'),
+			type: form.get('type') || null,
 			capacity: form.get('capacity') || null,
+			confidence: form.get('confidence') ? Number(form.get('confidence')) : null,
 		},
 	}));
 	bindCreateForm('equipment-create-form', form => ({
@@ -572,6 +574,8 @@ document.addEventListener('DOMContentLoaded', () => {
 			room_id: form.get('room_id') || null,
 			name: form.get('name'),
 			equipment_type: form.get('equipment_type'),
+			quantity: form.get('quantity') ? Number(form.get('quantity')) : null,
+			confidence: form.get('confidence') ? Number(form.get('confidence')) : null,
 		},
 	}));
 	bindCreateForm('user-create-form', form => {

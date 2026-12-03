@@ -18,6 +18,11 @@ from urllib.parse import urlsplit
 
 from services.college_batch_state import CollegeBatch, ManifestValidationError
 from services.source_registry import SourceRecordError, SourceRegistry
+from services.infrastructure_optional_fields import (
+    validate_confidence,
+    validate_quantity,
+    validate_room_type,
+)
 
 
 _BATCH_ID = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,95}$")
@@ -358,10 +363,10 @@ def save_candidate_review(
             raise WorkflowFileError("An approved record must include its reviewed, structured infrastructure fields.")
         record_type = approved_record.get("record_type")
         field_sets = {
-            "building": {"name", "category"},
-            "floor": {"building_ref", "building_id", "floor_number", "name"},
-            "room": {"building_ref", "building_id", "floor_ref", "floor_id", "room_number", "name", "room_type", "capacity", "department"},
-            "equipment": {"building_ref", "building_id", "floor_ref", "floor_id", "room_ref", "room_id", "name", "equipment_type", "quantity", "source_record_id"},
+            "building": {"name", "category", "confidence"},
+            "floor": {"building_ref", "building_id", "floor_number", "name", "confidence"},
+            "room": {"building_ref", "building_id", "floor_ref", "floor_id", "room_number", "name", "room_type", "type", "capacity", "department", "confidence"},
+            "equipment": {"building_ref", "building_id", "floor_ref", "floor_id", "room_ref", "room_id", "name", "equipment_type", "quantity", "source_record_id", "confidence"},
         }
         fields = approved_record.get("fields")
         if record_type not in field_sets or not isinstance(fields, dict):
@@ -370,6 +375,15 @@ def save_candidate_review(
             raise WorkflowFileError("Approved record contains fields unsupported by the existing MongoDB schema.")
         if not fields:
             raise WorkflowFileError("Approved record has no structured infrastructure fields.")
+        try:
+            if "confidence" in fields:
+                validate_confidence(fields["confidence"])
+            if record_type == "room" and "type" in fields:
+                validate_room_type(fields["type"])
+            if record_type == "equipment" and "quantity" in fields:
+                validate_quantity(fields["quantity"])
+        except ValueError as error:
+            raise WorkflowFileError(str(error)) from error
         if verification_method not in {"official_documentation", "campus_verified"}:
             raise WorkflowFileError("A human-approved record requires an explicit verification method.")
         if reviewer_independent is not True:

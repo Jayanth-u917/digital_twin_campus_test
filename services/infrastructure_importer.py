@@ -15,6 +15,14 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
+from services.infrastructure_optional_fields import (
+    ROOM_TYPES,
+    reviewed_source_entry,
+    validate_confidence,
+    validate_quantity,
+    validate_room_type,
+)
+
 
 COLLECTIONS_BY_TYPE = {
     "building": "buildings",
@@ -505,6 +513,10 @@ class InfrastructureImporter:
             "created_at": now,
             "updated_at": now,
         }
+        source_entry = reviewed_source_entry(row)
+        metadata["sources"] = [source_entry] if source_entry else []
+        if "confidence" in row:
+            metadata["confidence"] = validate_confidence(row["confidence"])
         if record_type == "building":
             name = self._required_text(row, "name", 120)
             return {
@@ -535,6 +547,10 @@ class InfrastructureImporter:
                 "room_type": self._required_text(row, "room_type", 80),
                 "capacity": capacity,
             }
+            if "type" in row:
+                room_type_value = validate_room_type(row["type"])
+                if room_type_value is not None:
+                    document["type"] = room_type_value
             department = str(row.get("department", "")).strip()
             if department:
                 document["department"] = department
@@ -549,13 +565,15 @@ class InfrastructureImporter:
                 "name": name,
                 "name_key": normalize_name(name),
                 "equipment_type": equipment_type,
-                "quantity": _as_int(row.get("quantity"), "quantity", minimum=1),
                 "import_key": import_key,
                 "device_id": f"IMP-{import_key[:16].upper()}",
                 "status": "Unknown",
                 "status_data_source": "No authorized live equipment source recorded",
                 "maintenance_status": "Not assessed",
             }
+            if row.get("quantity") not in (None, ""):
+                quantity = _as_int(row["quantity"], "quantity", minimum=1)
+                document["quantity"] = validate_quantity(quantity)
             source_record_id = str(row.get("source_record_id", "")).strip()
             if source_record_id:
                 document["source_record_id"] = source_record_id

@@ -39,7 +39,9 @@
     <label>Floor<select name="floor_id" data-floor-options><option value="">No floor assigned</option></select></label>
     <label>Name<input name="name" maxlength="100" required></label>
     <label>Room type<input name="room_type" maxlength="80" placeholder="Classroom, Lab, Library" required></label>
+    <label>Normalized type<select name="type"><option value="">Not supplied</option><option value="classroom">Classroom</option><option value="lab">Lab</option><option value="seminar_hall">Seminar hall</option><option value="study_room">Study room</option><option value="other">Other</option></select></label>
     <label>Capacity<input name="capacity" type="number" min="1" step="1"></label>
+    <label>Confidence (0 to 1, if available)<input name="confidence" type="number" min="0" max="1" step="any"></label>
     <button class="primary-button" type="submit">Save room</button>
   </form>
   <section class="panel management-table-panel"><div class="panel-head"><div><p class="eyebrow">Campus inventory</p><h2>Rooms &amp; Classrooms</h2></div></div><div class="table-wrap"><table><thead><tr><th>Name</th><th>Building</th><th>Floor</th><th>Type</th><th>Capacity</th><th>Actions</th></tr></thead><tbody id="management-rooms"></tbody></table></div></section>
@@ -51,6 +53,8 @@
     <label>Room<select name="room_id" data-room-options><option value="">No room assigned</option></select></label>
     <label>Device name<input name="name" maxlength="120" required></label>
     <label>Category<input name="equipment_type" maxlength="80" placeholder="Sensor, HVAC, Projector" required></label>
+    <label>Quantity (if source-backed)<input name="quantity" type="number" min="1" step="1"></label>
+    <label>Confidence (0 to 1, if available)<input name="confidence" type="number" min="0" max="1" step="any"></label>
     <button class="primary-button" type="submit">Save device</button>
   </form>
   <section class="panel management-table-panel"><div class="panel-head"><div><p class="eyebrow">Campus inventory</p><h2>Equipment &amp; Devices</h2></div></div><div class="table-wrap"><table><thead><tr><th>Device</th><th>Category</th><th>Building</th><th>Room</th><th>Status</th><th>Actions</th></tr></thead><tbody id="management-equipment"></tbody></table></div></section>

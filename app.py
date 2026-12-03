@@ -58,6 +58,7 @@ from services.infrastructure_import_workflow import (
     workspace_for as infrastructure_workspace_for,
 )
 from services.infrastructure_importer import InfrastructureImporter
+from services.infrastructure_optional_fields import optional_fields_from_payload
 from scripts.import_infrastructure import import_indexes_ready
 from services.notification_service import send_alert_email
 from services.osm_college_directory import (
@@ -287,6 +288,11 @@ def _registered_entity_query(query=None):
 
 def _entity_name_key(value):
     return " ".join(value.casefold().split())
+
+
+def _optional_infrastructure_response_fields(record, field_names):
+    """Append only optional infrastructure fields already present in a record."""
+    return {field: record[field] for field in field_names if field in record}
 
 
 def _emit_campus_stats_updated(campus_id):
@@ -1038,6 +1044,7 @@ def _demo_campus_twin_data(summary):
                 "verification_status": "Demo only",
                 "occupancy": round(room["occupancy"]) if isinstance(room.get("occupancy"), (int, float)) else None,
                 "capacity": room.get("capacity"),
+                **_optional_infrastructure_response_fields(room, ("type", "sources", "confidence")),
                 "fans_on": None,
                 "lights_on": None,
                 "projector_on": None,
@@ -1238,6 +1245,7 @@ def campus_twin_data(campus_id):
                 "verification_status": "Verified" if room_verified else "Unverified",
                 "occupancy": occupancy_value,
                 "capacity": room.get("capacity") if room_verified else None,
+                **_optional_infrastructure_response_fields(room, ("type", "sources", "confidence")),
                 **{
                     field: (
                         bool(next(
@@ -4620,12 +4628,17 @@ def admin_add_building_api(campus_id):
         not isinstance(category, str) or len(category.strip()) > 80
     ):
         return jsonify({"error": "category must be a string of at most 80 characters."}), 400
+    try:
+        optional_fields = optional_fields_from_payload(payload, "building")
+    except ValueError as error:
+        return jsonify({"error": str(error)}), 400
     now = datetime.now(timezone.utc).isoformat()
     record = {
         "campus_id": campus_id,
         "name": name,
         "name_key": name_key,
         **_admin_management_record_metadata(campus_id),
+        **optional_fields,
         "created_by": session["user"],
         "created_at": now,
         "updated_at": now,
@@ -4730,6 +4743,10 @@ def admin_update_building_api(building_id):
             updates["category"] = category.strip()
         else:
             updates["$unset"] = {"category": ""}
+    try:
+        updates.update(optional_fields_from_payload(payload, "building"))
+    except ValueError as error:
+        return jsonify({"error": str(error)}), 400
     if not updates:
         return jsonify({"error": "Provide a building name or category to update."}), 400
     updates["updated_at"] = datetime.now(timezone.utc).isoformat()
@@ -4787,12 +4804,17 @@ def admin_add_floor_api(building_id):
         not isinstance(floor_name, str) or len(floor_name.strip()) > 80
     ):
         return jsonify({"error": "Floor name must be a string of at most 80 characters."}), 400
+    try:
+        optional_fields = optional_fields_from_payload(payload, "floor")
+    except ValueError as error:
+        return jsonify({"error": str(error)}), 400
     now = datetime.now(timezone.utc).isoformat()
     record = {
         "campus_id": building["campus_id"],
         "building_id": building_id,
         "floor_number": floor_number,
         **_admin_management_record_metadata(building["campus_id"]),
+        **optional_fields,
         "created_by": session["user"],
         "created_at": now,
         "updated_at": now,
@@ -4840,6 +4862,10 @@ def admin_update_floor_api(floor_id):
         if duplicate:
             return jsonify({"error": "This floor number is already registered for the building."}), 409
         updates["floor_number"] = number
+    try:
+        updates.update(optional_fields_from_payload(payload, "floor"))
+    except ValueError as error:
+        return jsonify({"error": str(error)}), 400
     if not updates:
         return jsonify({"error": "Provide a floor name or floor_number to update."}), 400
     updates["updated_at"] = datetime.now(timezone.utc).isoformat()
@@ -4912,6 +4938,10 @@ def admin_add_room_api(building_id):
             return jsonify({"error": "Room capacity must be a positive integer."}), 400
     else:
         capacity = None
+    try:
+        optional_fields = optional_fields_from_payload(payload, "room")
+    except ValueError as error:
+        return jsonify({"error": str(error)}), 400
     now = datetime.now(timezone.utc).isoformat()
     record = {
         "campus_id": building["campus_id"],
@@ -4922,6 +4952,7 @@ def admin_add_room_api(building_id):
         "room_type": str(payload.get("room_type") or "Unspecified").strip()[:80],
         "capacity": capacity,
         **_admin_management_record_metadata(building["campus_id"]),
+        **optional_fields,
         "created_by": session["user"],
         "created_at": now,
         "updated_at": now,
@@ -4985,6 +5016,10 @@ def admin_update_room_api(room_id):
         if not floor:
             return jsonify({"error": "The selected floor does not belong to this building."}), 400
         updates["floor_id"] = floor_id
+    try:
+        updates.update(optional_fields_from_payload(payload, "room"))
+    except ValueError as error:
+        return jsonify({"error": str(error)}), 400
     if not updates:
         return jsonify({"error": "Provide a room name, type, capacity, or floor to update."}), 400
     updates["updated_at"] = datetime.now(timezone.utc).isoformat()
@@ -5046,6 +5081,10 @@ def admin_add_equipment_api(building_id):
             return jsonify({"error": "The selected room does not belong to this building."}), 400
     else:
         room_id = None
+    try:
+        optional_fields = optional_fields_from_payload(payload, "equipment")
+    except ValueError as error:
+        return jsonify({"error": str(error)}), 400
     now = datetime.now(timezone.utc).isoformat()
     record = {
         "campus_id": building["campus_id"],
@@ -5054,6 +5093,7 @@ def admin_add_equipment_api(building_id):
         "floor_id": room.get("floor_id") if room_id is not None else None,
         "name": name.strip(),
         "equipment_type": equipment_type.strip(),
+        **optional_fields,
         "device_id": f"REG-{uuid4().hex[:16].upper()}",
         "status": "Unknown",
         "status_data_source": "No authorized live equipment source recorded",
@@ -5099,6 +5139,10 @@ def admin_update_equipment_api(equipment_id):
             return jsonify({"error": "The selected room does not belong to this building."}), 400
         updates["room_id"] = room_id
         updates["floor_id"] = room.get("floor_id")
+    try:
+        updates.update(optional_fields_from_payload(payload, "equipment"))
+    except ValueError as error:
+        return jsonify({"error": str(error)}), 400
     if not updates:
         return jsonify({"error": "Provide an equipment name, type, or room to update."}), 400
     updates["updated_at"] = datetime.now(timezone.utc).isoformat()
