@@ -1,0 +1,371 @@
+{
+  "artifact_path": "colleges/directory_1__campus_11/extractions/src_7ede4528605ed5a0e49921ff__c830ba3a10603395798e94148c5501bc9b224c4b9d8bf3017d000aff9a5e81b0__v1.json",
+  "attempt_history": [
+    {
+      "attempted_at": "2026-12-03T07:30:04.274711Z",
+      "content_sha256": "c830ba3a10603395798e94148c5501bc9b224c4b9d8bf3017d000aff9a5e81b0",
+      "error_codes": [],
+      "extractor_version": "html_pdf_extractor_v1.0.0",
+      "status": "succeeded"
+    }
+  ],
+  "errors": [],
+  "extracted_at": "2026-12-03T07:30:04.274711Z",
+  "extraction": {
+    "document_type": "pdf",
+    "errors": [],
+    "metadata": {
+      "ModDate": "D:20250516180048Z",
+      "Producer": "iLovePDF"
+    },
+    "pages": [
+      {
+        "image_count": 1,
+        "page_number": 1,
+        "tables": [],
+        "text": "Sir M. Visvesvaraya Institute of Technology\nBangalore – 562 157\nINDEX SHEET\nReport on Environmental promotional activities conducted beyond campus\nCRITERIA NO.: 7 SUBCRITERIA NO.: 7.12\nALTERNATE SOURCES OF ENERGY",
+        "text_status": "extractable",
+        "warnings": []
+      },
+      {
+        "image_count": 3,
+        "page_number": 2,
+        "tables": [
+          {
+            "caption": null,
+            "extraction_method": "pdfplumber_default_table_finder",
+            "header_status": "not_inferred",
+            "headers": [],
+            "page_number": 2,
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "column_index": 0,
+                    "value": "Venue"
+                  },
+                  {
+                    "column_index": 1,
+                    "value": "Actual power required per month (kwh)"
+                  },
+                  {
+                    "column_index": 2,
+                    "value": "Solar Power generated per month (kwh)"
+                  },
+                  {
+                    "column_index": 3,
+                    "value": "Power drawn from KEB per month (kwh)"
+                  },
+                  {
+                    "column_index": 4,
+                    "value": "Total Power consumed (kwh)"
+                  }
+                ],
+                "row_number": 1
+              },
+              {
+                "cells": [
+                  {
+                    "column_index": 0,
+                    "value": "College"
+                  },
+                  {
+                    "column_index": 1,
+                    "value": "40579"
+                  },
+                  {
+                    "column_index": 2,
+                    "value": "7200"
+                  },
+                  {
+                    "column_index": 3,
+                    "value": "33379"
+                  },
+                  {
+                    "column_index": 4,
+                    "value": "40579"
+                  }
+                ],
+                "row_number": 2
+              },
+              {
+                "cells": [
+                  {
+                    "column_index": 0,
+                    "value": "Men’s Hostel"
+                  },
+                  {
+                    "column_index": 1,
+                    "value": "98756"
+                  },
+                  {
+                    "column_index": 2,
+                    "value": "42120"
+                  },
+                  {
+                    "column_index": 3,
+                    "value": "56636"
+                  },
+                  {
+                    "column_index": 4,
+                    "value": "98756"
+                  }
+                ],
+                "row_number": 3
+              },
+              {
+                "cells": [
+                  {
+                    "column_index": 0,
+                    "value": "Ladies Hostel"
+                  },
+                  {
+                    "column_index": 1,
+                    "value": "41653"
+                  },
+                  {
+                    "column_index": 2,
+                    "value": "12960"
+                  },
+                  {
+                    "column_index": 3,
+                    "value": "15733"
+                  },
+                  {
+                    "column_index": 4,
+                    "value": "28693"
+                  }
+                ],
+                "row_number": 4
+              }
+            ],
+            "source_label": null,
+            "table_id": "pdf-page-2-table-1"
+          },
+          {
+            "caption": null,
+            "extraction_method": "pdfplumber_default_table_finder",
+            "header_status": "not_inferred",
+            "headers": [],
+            "page_number": 2,
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "column_index": 0,
+                    "value": "Venue"
+                  },
+                  {
+                    "column_index": 1,
+                    "value": "Actual power required annually (kwh)"
+                  },
+                  {
+                    "column_index": 2,
+                    "value": "Solar Power generated annually (kwh)"
+                  },
+                  {
+                    "column_index": 3,
+                    "value": "Power drawn from KEB annually (kwh)"
+                  },
+                  {
+                    "column_index": 4,
+                    "value": "Total Power consumed annually (kwh)"
+                  }
+                ],
+                "row_number": 1
+              },
+              {
+                "cells": [
+                  {
+                    "column_index": 0,
+                    "value": "College"
+                  },
+                  {
+                    "column_index": 1,
+                    "value": "486948"
+                  },
+                  {
+                    "column_index": 2,
+                    "value": "86400"
+                  },
+                  {
+                    "column_index": 3,
+                    "value": "400548"
+                  },
+                  {
+                    "column_index": 4,
+                    "value": "486948"
+                  }
+                ],
+                "row_number": 2
+              },
+              {
+                "cells": [
+                  {
+                    "column_index": 0,
+                    "value": "Men’s Hostel"
+                  },
+                  {
+                    "column_index": 1,
+                    "value": "1185072"
+                  },
+                  {
+                    "column_index": 2,
+                    "value": "505440"
+                  },
+                  {
+                    "column_index": 3,
+                    "value": "679632"
+                  },
+                  {
+                    "column_index": 4,
+                    "value": "1185072"
+                  }
+                ],
+                "row_number": 3
+              },
+              {
+                "cells": [
+                  {
+                    "column_index": 0,
+                    "value": "Ladies Hostel"
+                  },
+                  {
+                    "column_index": 1,
+                    "value": "499836"
+                  },
+                  {
+                    "column_index": 2,
+                    "value": "155520"
+                  },
+                  {
+                    "column_index": 3,
+                    "value": "188796"
+                  },
+                  {
+                    "column_index": 4,
+                    "value": "344316"
+                  }
+                ],
+                "row_number": 4
+              },
+              {
+                "cells": [
+                  {
+                    "column_index": 0,
+                    "value": "Total annual Power"
+                  },
+                  {
+                    "column_index": 1,
+                    "value": "2171856"
+                  },
+                  {
+                    "column_index": 2,
+                    "value": "747360"
+                  },
+                  {
+                    "column_index": 3,
+                    "value": "1268976"
+                  },
+                  {
+                    "column_index": 4,
+                    "value": "2016336"
+                  }
+                ],
+                "row_number": 5
+              }
+            ],
+            "source_label": null,
+            "table_id": "pdf-page-2-table-2"
+          }
+        ],
+        "text": "SOLAR ENERGY\nAs a part of the green measures, the campus is equipped with solar panels and solar\nwater heaters at various locations. Solar panels are installed on the rooftop of the new block.\nThe power rating of the solar power plant installed is 10kW. The power output of the panels is\nutilized by one of the electronics laboratory in the new block.\nIn addition, the campus has solar water heaters installed at various locations like men’s\nhostel (Unit I- 18 kW, Unit II- 36 kW, V – 36 kW, mess (unit IV) – 9 kW and PG block (Unit\nIII) – 18 kW), ladies hostel (Block II – 18 kW and III – 18 kW) with a total installed capacity\nof 153 kW.\nThe details of the power requirement for the entire campus are as follows:\nActual power Solar Power drawn Total\nVenue required per Power from KEB per Power\nmonth generated month consumed\n(kwh) per month (kwh) (kwh)\n(kwh)\nCollege 40579 7200 33379 40579\nMen’s Hostel 98756 42120 56636 98756\nLadies Hostel 41653 12960 15733 28693\nActual power Solar Power Power drawn Total Power\nrequired generated from KEB consumed\nVenue annually (kwh) annually annually annually\n(kwh) (kwh) (kwh)\nCollege 486948 86400 400548 486948\nMen’s Hostel 1185072 505440 679632 1185072\nLadies Hostel 499836 155520 188796 344316\nTotal annual\n2171856 747360 1268976 2016336\nPower\nTotal annual power requirement = 21,71,856 kwh\nTotal power supplied from solar = 7,47,360 kwh\nTotal power drawn from KEB = 12,68,976 kwh\nTotal power requirement met by solar energy is 34.4 % of the total load requirement.",
+        "text_status": "extractable",
+        "warnings": []
+      },
+      {
+        "image_count": 3,
+        "page_number": 3,
+        "tables": [],
+        "text": "MEN’S HOSTEL UNIT I - SOLAR WATER HEATERS",
+        "text_status": "extractable",
+        "warnings": []
+      },
+      {
+        "image_count": 3,
+        "page_number": 4,
+        "tables": [],
+        "text": "MEN’S HOSTEL UNIT II - SOLAR WATER HEATERS",
+        "text_status": "extractable",
+        "warnings": []
+      },
+      {
+        "image_count": 3,
+        "page_number": 5,
+        "tables": [],
+        "text": "MEN’S HOSTEL UNIT V - SOLAR WATER HEATERS",
+        "text_status": "extractable",
+        "warnings": []
+      },
+      {
+        "image_count": 3,
+        "page_number": 6,
+        "tables": [],
+        "text": "LADIES HOSTEL SOLAR WATER HEATERS",
+        "text_status": "extractable",
+        "warnings": [
+          {
+            "code": "possible_scanned_page",
+            "message": "Page has images and little extractable text; it may be scanned or only partly text-readable."
+          }
+        ]
+      },
+      {
+        "image_count": 3,
+        "page_number": 7,
+        "tables": [],
+        "text": "SOLAR PANELS INSTALLED AT NEW BLOCK",
+        "text_status": "extractable",
+        "warnings": [
+          {
+            "code": "possible_scanned_page",
+            "message": "Page has images and little extractable text; it may be scanned or only partly text-readable."
+          }
+        ]
+      }
+    ],
+    "processed_pages": 7,
+    "total_pages": 7,
+    "warnings": [
+      {
+        "code": "possible_scanned_page",
+        "message": "Page has images and little extractable text; it may be scanned or only partly text-readable.",
+        "page_number": 6
+      },
+      {
+        "code": "possible_scanned_page",
+        "message": "Page has images and little extractable text; it may be scanned or only partly text-readable.",
+        "page_number": 7
+      }
+    ]
+  },
+  "extractor_version": "html_pdf_extractor_v1.0.0",
+  "interpretation_limitations": [
+    "This artifact contains extracted source text and layout only.",
+    "It does not verify infrastructure, approve a source, create candidates, or infer relationships."
+  ],
+  "provenance": {
+    "batch_id": "step3-admin-20261203",
+    "cached_content_sha256": "c830ba3a10603395798e94148c5501bc9b224c4b9d8bf3017d000aff9a5e81b0",
+    "campus_id": 11,
+    "college_directory_id": 1,
+    "content_type": "application/pdf",
+    "final_url": "https://www.sirmvit.edu/wp-content/uploads/2025/05/7.1.2_geotag.pdf",
+    "institution_name": "Sir M. Visvesvaraya Institute of Technology (Sir MVIT)",
+    "original_document_filename": "7.1.2_geotag.pdf",
+    "source_registry_record_id": "src_7ede4528605ed5a0e49921ff",
+    "source_url": "https://www.sirmvit.edu/wp-content/uploads/2025/05/7.1.2_geotag.pdf"
+  },
+  "schema_version": "batch_extraction_observation_v1",
+  "status": "succeeded"
+}

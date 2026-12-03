@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Ramaiah Institute of Technology, Bengaluru</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ramaiah Institute of Technology. Official Website">
+    <meta name="author" content="Weloft Labs, www.weloftlabs.com">
+    <link rel="stylesheet" href="../css/bootstrap.css" media="all" />
+    <link rel="stylesheet" href="../css/bootstrap.min.css" media="all" />
+    <link rel="stylesheet" href="../css/font-awesome.min.css" media="all" />
+    <link rel="stylesheet" href="../css/superfish.css" media="all" />
+    <link rel="stylesheet" href="../css/owl.carousel.css" media="all" />
+    <link rel="stylesheet" href="../css/owl.theme.css" media="all" />
+    <link rel="stylesheet" href="../css/jquery.navgoco.css" />
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../custom.css">
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <link rel="stylesheet" href="../css/jquery-ui-1.10.3.custom.css" />
+    <link rel="stylesheet" href="../css/magnific-popup.css" media="all" />
+    <link rel="stylesheet" href="../css/modified.css" />
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:200,200i,300,300i,400,400i,500,500i,600,600i,700,700i|Titillium+Web" rel="stylesheet">
+    <link href='http://fonts.googleapis.com/css?family=Source+Sans+Pro:400,300,300italic,400italic,600,600italic,700italic,700' rel='stylesheet' type='text/css'>
+    <link href='http://fonts.googleapis.com/css?family=Raleway:400,300,500,600,700,800' rel='stylesheet' type='text/css'>
+
+    <script src="../js/modernizr.custom.js"></script>
+
+    <!-- Le fav and touch icons -->
+    <link rel="shortcut icon" href="../img/favicon.ico">
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="../img/apple-touch-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="../img/apple-touch-icon-114x114.png">
+
+</head>
+
+<body class="wel-home-1">
+    <div id="wel-page-header">
+        <div id="wel-header-top">
+            <div class="container" style="max-height: 86px;">
+                <div class="row">
+                    <div class="col-md-3 col-sm-3 col-xs-12">
+                        <div id="logo-image" class="pull-left">
+                            <a href="../index.html"> <img src="http://d2e9h3gjmozu47.cloudfront.net/brand.png" style="max-height: 78px;" alt="">
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- row -->
+            </div>
+        </div>
+        <!-- container -->
+
+    </div>
+    <!-- wel-header-top -->
+
+    <div id="my-nav"></div>
+
+    <div id="main-content">
+
+        <script id="slider-template" type="text/x-handlebars-template">
+            <section class="container-fluid">
+                <div class="home-slider home-slider-1">
+                    <div class="owl-carousel owl-carousel-1">
+                        <div class="item">
+                            <article class="entry-item">
+                                <div class="entry-thumb">
+                                    <img src='{{banner-url}}' style="height: 425px;" alt="">
+                                    <div class="mask"></div>
+                                </div>
+                                <div class="entry-content">
+                                    <div class="container">
+                                        <div class="row">
+                                            <div class="col-md-12 col-sm-12 col-xs-12">
+                                                <h2 class="ban-head text-center" style="font-size: 3.2rem;padding-top:50px;"><a href="#">{{branch}}</a></h2>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <div class="loading">
+                        <i class="fa fa-refresh fa-spin"></i>
+                    </div>
+                </div>
+            </section>
+            <!-- container-fluid -->
+        </script>
+
+        <div class="slider-placeholder"></div>
+
+        <script id="quick-facts-template" type="text/x-handlebars-template">
+            <section id="quick-facts" style="background-color: #F5F5F5; ">
+                <div class="block" style="padding: 0px">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-md-10 col-md-offset-1 col-xs-12" style="padding:0px;">
+                                <div class="section-content sec-aboutbg">
+                                    <div class="logo col-xs-12 col-sm-2 col-md-2">
+                                        <br>
+                                        <h3 class="center" style="color:#fff; ">Quick Facts</h3>
+                                        <h4 class="center">
+                                            <br>
+                                        </h4>
+                                    </div>
+                                    <div class="logo col-xs-12 col-sm-2 col-md-2">
+                                        <h1 class="center quick-facts">{{f1}}</sup>
+                                        </h1>
+                                        <h5 class="center quick-facts">{{t1}}</h2>
+                                    </div>
+                                    <div class="logo col-xs-12 col-sm-2 col-md-2">
+                                        <h1 class="center quick-facts">{{f2}}</sup>
+                                        </h1>
+                                        <h5 class="center quick-facts">{{t2}}</h5>
+                                    </div>
+                                    <div class="logo col-xs-12 col-sm-2 col-md-2">
+                                        <h1 class="center quick-facts">{{f3}}</h1>
+                                        <h5 class="center quick-facts">{{t3}}</h5>
+
+                                    </div>
+                                    <div class="logo col-xs-12 col-sm-2 col-md-2">
+                                        <h1 class="center quick-facts">{{f4}}</h1>
+                                        <h5 class="center quick-facts">{{t4}}</h5>
+
+                                    </div>
+                                    <div class="logo col-xs-12 col-sm-2 col-md-2">
+                                        <h1 class="center quick-facts">{{f5}}</h1>
+                                        <h5 class="center quick-facts">{{t5}}</h5>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- /.row -->
+                    </div>
+                    <!-- /.container -->
+                    <div class="background background-color-grey-background"></div>
+                </div>
+            </section>
+        </script>
+
+        <div class="quick-facts-placeholder"></div>
+
+        <script id="sticky-template" type="text/x-handlebars-template">
+            <div id="sticky-anchor"></div>
+            <div id="sticky" style="background-color: #242A52;">
+
+            </div>
+        </script>
+        <div class="sticky-placeholder"></div>
+
+        <section class="wel-area wel-area-15" style="padding-bottom: 80px; background-color: #FDF9FD" id="programs-offered">
+
+            <div class="container">
+
+                <div class="row">
+
+                    <div class="col-md-12 col-sm-12 col-xs-12">
+
+                        <div class="widget wel-service-1-widget">
+
+                            <div class="widget-title widget-title-s5 text-center">
+                                <span></span>
+                                <h2>Lab Programs</h2>
+                            </div>
+
+                            <!-- widget-title -->
+                            <div class="widget-content">
+                                <div class="row">
+                                    <div class="col-md-8 col-sm-8 col-xs-12" style="margin-bottom: 0px; padding-bottom: 0px;">
+
+                                        <div class="" style="margin-bottom: 0px; padding-bottom: 0px;">
+                                            <table class="table table-bordered">
+                                                <tbody>
+                                                    <tr>
+                                                        <td><strong>SEM</strong></td>
+                                                        <td><strong>Subject code</strong></td>
+                                                        <td><strong>Subject Name</strong></td>
+                                                        <td><strong>Description</strong></td>
+                                                        <td><strong>Link</strong></td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>4<sup>th</sup></td>
+                                                        <td>IS42</td>
+                                                        <td>Operating System</td>
+                                                        <td>Theory Study Materials</td>
+                                                        <td><a href="https://msrit-bucket.s3-us-west-2.amazonaws.com/Lab_Programs/ise/IS42-OS-ppts-Units_1to4.pdf">Link</a></td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>6</td>
+                                                        <td>IS63</td>
+                                                        <td>Java &amp; J2EE</td>
+                                                        <td>Lab Programs</td>
+                                                        <td><a href="https://msrit-bucket.s3-us-west-2.amazonaws.com/Lab_Programs/ise/Java_J2EE_lab_programs_19-20.pdf">Link</a></td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            <!-- entry-content -->
+                                        </div>
+                                        <!-- entry-box -->
+                                    </div>
+
+                                    <!--  Sidebar-->
+
+                                    <div class="col-md-4 col-sm-4 col-xs-12">
+                                        <!--  Department News-->
+                                        <div class="widget wel-nothumb-2-widget">
+                                            <div class="">
+                                                <div class="pull-left">
+                                                    <span></span>
+                                                </div>
+                                                <h4 class="pull-left arc-title">LATEST NEWS</h4>
+
+                                            </div>
+                                            <!-- widget-title-s2	 -->
+
+                                            <div class="widget-content">
+                                                <div class="loading" id="side-event-loader" style="min-height: 100px">
+                                                    <i class="fa fa-refresh fa-spin"></i>
+                                                </div>
+
+                                                <div class="row" id="side-event-content">
+
+                                                    <script id="side-event-template" type="text/x-handlebars-template">
+                                                        <div class="col-md-12 col-sm-12 col-xs-12">
+                                                            <article class="entry-item clearfix" style="padding: 15px;">
+                                                                <div class="entry-date pull-left">
+                                                                    <p>
+                                                                        {{cells.Event_Year}}
+                                                                    </p>
+                                                                    <strong>{{cells.Event_Day}}</strong>
+                                                                    <span>{{cells.Event_Month}}</span>
+                                                                </div>
+                                                                <div class="entry-content">
+                                                                    <h5 class="entry-title" style="font-size: 12px;"><a href="{{cells.More_Info}}">{{cells.Title}}</a></h5>
+
+                                                                </div>
+                                                            </article>
+                                                        </div>
+                                                    </script>
+                                                </div>
+                                                <!-- row -->
+
+                                            </div>
+                                            <!-- widget-content -->
+
+                                            <div class="more-right see-more pull-right">
+                                                <a href="../news.html">See more</a>
+                                            </div>
+                                        </div>
+                                        <!-- wel-nothumb-widget -->
+
+                                        <!--  Syllabus-->
+                                        <div class="widget wel-nothumb-2-widget">
+                                            <div class="">
+                                                <div class="pull-left">
+                                                    <span></span>
+                                                </div>
+                                                <h4 class="arc-title pull-left">SYLLABUS</h4>
+
+                                            </div>
+                                            <!-- widget-title-s2	 -->
+
+                                            <div class="arc-right">
+                                                <div class="row">
+                                                    <div class="col-md-12 col-sm-12 col-xs-12">
+                                                        <article>
+                                                            <div class="wel-div-2">
+                                                                <ul>
+
+                                                                    <li><a href="https://msrit-bucket.s3-us-west-2.amazonaws.com/Departments/A-First-Year-Syllabus/UG_First_Year_Syllabus.pdf" target="_blank">UG First Year</a></li>
+                                                                    <li><a href="https://s3-us-west-2.amazonaws.com/msrit-bucket/Departments/ME/Syllabus/UG_2nd_Year_Syllabus-Mechanical.pdf" target="_blank">UG Third-Fourth Semester</a></li>
+                                                                    <li><a href="https://s3-us-west-2.amazonaws.com/msrit-bucket/Departments/ME/Syllabus/UG_3rd_Year_Syllabus-Mechanical.pdf" target="_blank">UG Fifth-Sixth Semester</a></li>
+                                                                    <li><a href="https://s3-us-west-2.amazonaws.com/msrit-bucket/Departments/ME/Syllabus/UG_4th_Year_Syllabus-Mechanical.pdf" target="_blank">UG Seventh-Eighth Semester</a></li>
+                                                                    <li><a href="https://s3-us-west-2.amazonaws.com/msrit-bucket/Departments/ME/Syllabus/MSE-Syllabus-2018+-+2019+Batch.pdf" target="_blank">M.Tech MSE</a></li>
+                                                                    <li><a href="https://s3-us-west-2.amazonaws.com/msrit-bucket/Departments/ME/Syllabus/CIM-Syllabus-2018+-2019+Batch.pdf" target="_blank">M.Tech CIM</a></li>
+                                                                </ul>
+                                                            </div>
+                                                        </article>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- row -->
+
+                                        </div>
+                                        <!-- widget-content -->
+
+                                        <!--  Syllabus-->
+                                        <div class="widget wel-nothumb-2-widget">
+                                            <div class="">
+                                                <div class="pull-left">
+                                                    <span></span>
+                                                </div>
+                                                <h4 class="arc-title pull-left">Lab Programs</h4>
+
+                                            </div>
+                                            <!-- widget-title-s2	 -->
+
+                                            <div class="arc-right">
+                                                <div class="row">
+                                                    <div class="col-md-12 col-sm-12 col-xs-12">
+                                                        <article>
+                                                            <div class="wel-div-2">
+                                                                <ul>
+                                                                    <li><a href="lab-programs/me.html" target="_blank">Click
+																			here for Lab Programs</a></li>
+                                                                </ul>
+                                                            </div>
+                                                        </article>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- row -->
+
+                                        </div>
+                                        <!-- widget-content -->
+
+                                    </div>
+                                </div>
+                                <!-- col-md-8 -->
+
+                            </div>
+                            <!-- row -->
+                        </div>
+                    </div>
+                    <!-- widget -->
+                </div>
+                <!-- col-md-12 -->
+            </div>
+        </section>
+
+        <section class="wel-area-dark wel-area-1">
+
+            <div class="container">
+
+                <div class="row">
+
+                    <div class="col-md-12 col-sm-12 col-xs-12">
+
+                        <div class="widget wel-nothumb-widget">
+
+                            <div class="widget-title widget-title-s2 clearfix">
+
+                                <div class="pull-left">
+                                    <span></span>
+                                </div>
+
+                                <h4 class="pull-left">LATEST NEWS</h4>
+
+                                <span class="see-more pull-right"> <a href="../news.html">See
+										more</a>
+								</span>
+
+                            </div>
+                            <!-- widget-title-s2	 -->
+
+                            <div class="widget-content">
+                                <div class="loading" id="news-loader" style="min-height: 50px">
+                                    <i class="fa fa-refresh fa-spin"></i>
+                                </div>
+
+                                <div class="row" id="news-content">
+                                    <script id="news-template" type="text/x-handlebars-template">
+                                        <div class="col-md-4 col-sm-6 col-xs-12">
+                                            <article class="entry-item clearfix">
+                                                <div class="entry-date pull-left">
+                                                    <p align="center" style="margin-top: 3px; color: #ffffff">
+                                                        {{cells.Published_Year}}
+                                                    </p>
+                                                    <strong>{{cells.Published_Day}}</strong>
+                                                    <span>{{cells.Published_Month}}</span>
+                                                </div>
+
+                                                <div class="entry-content">
+                                                    <h5 class="entry-title"><a href='{{cells.More_Info}}'>{{cells.Title}}</a></h5>
+                                                    <p>
+
+                                                    </p>
+                                                    <a href='{{cells.More_Info}}' class="more-link clearfix"><span class="pull-left">Read more</span><i class="fa fa-angle-right pull-left"></i></a>
+                                                </div>
+                                            </article>
+                                        </div>
+                                        <!-- col-md-6 -->
+                                    </script>
+
+                                </div>
+                                <!-- row -->
+
+                            </div>
+                            <!-- widget-content -->
+
+                        </div>
+                        <!-- wel-nothumb-widget -->
+
+                    </div>
+                    <!-- col-md-8 -->
+
+                </div>
+                <!-- row -->
+
+            </div>
+            <!-- container -->
+
+        </section>
+        <!-- wel-area-dark -->
+
+        <section class="wel-area wel-area-1">
+
+            <div class="container">
+
+                <div class="row">
+
+                    <div class="col-md-12 col-sm-12 col-xs-12">
+
+                        <div class="widget wel-nothumb-2-widget">
+
+                            <div class="widget-title widget-title-s2 clearfix">
+
+                                <div class="pull-left">
+                                    <span></span>
+                                </div>
+
+                                <h4 class="pull-left" style="color: #17376E">LATEST EVENTS</h4>
+
+                                <span class="see-more pull-right"> <a
+									href="../events.html">See more</a>
+								</span>
+
+                            </div>
+                            <!-- widget-title-s2	 -->
+
+                            <div class="widget-content">
+                                <div class="loading" id="event-loader" style="min-height: 50px">
+                                    <i class="fa fa-refresh fa-spin"></i>
+                                </div>
+
+                                <div class="row" id="event-content">
+                                    <script id="event-template" type="text/x-handlebars-template">
+                                        <div class="col-md-4 col-sm-6 col-xs-12">
+                                            <article class="entry-item clearfix">
+                                                <div class="entry-date pull-left">
+                                                    <p>
+                                                        {{cells.Event_Year}}
+                                                    </p>
+                                                    <strong>{{cells.Event_Day}}</strong>
+                                                    <span>{{cells.Event_Month}}</span>
+                                                </div>
+                                                <div class="entry-content">
+                                                    <header class="clearfix">
+                                                        <span class="entry-time pull-left">At {{cells.Location}} | From {{cells.Duration}} </span>
+
+                                                    </header>
+                                                    <h5 class="entry-title" style="font-size: 15px;"><a href='{{cells.More_Info}}'>{{cells.Title}}</a></h5>
+                                                    <p>
+
+                                                    </p>
+                                                    <a href='{{cells.More_Info}}' class="more-link clearfix"><span class="pull-left">Read more</span><i class="fa fa-angle-right pull-left"></i></a>
+                                                </div>
+                                            </article>
+                                        </div>
+                                    </script>
+                                    <!-- col-md-4 -->
+
+                                </div>
+                                <!-- row -->
+
+                            </div>
+                            <!-- widget-content -->
+
+                        </div>
+                        <!-- wel-nothumb-widget -->
+
+                    </div>
+                    <!-- col-md-8 -->
+
+                </div>
+                <!-- row -->
+
+            </div>
+            <!-- container -->
+
+        </section>
+
+        <section id='quick-menu' style="min-height: 90px; background: url('../images/icons/circle.png') repeat; margin-top: 5px;">
+            <div class='block footertopblock' style="padding-top: 20px;">
+                <div class='container'>
+                    <div class='row'>
+                        <div class=" col-xs-6  col-md-2 col-md-offset-2 ftop">
+                            <a href='../support/proctorial-system.html' class="footerExplore">
+                                <img alt='Explore MSRIT' class='footerExploreImg' src='../images/icons/explore.png'> Explore MSRIT
+                            </a>
+                        </div>
+                        <div class="col-xs-6  col-md-2 ftop">
+                            <a href='../admissions.html' class="footerExplore"> <img alt='Apply MSRIT' class='footerExploreImg' src='../images/icons/apply.png'> Apply
+                            </a>
+                        </div>
+                        <div class="col-xs-6  col-md-2 ftop">
+                            <a href='../placement.html' class="footerExplore"> <img alt='Placement MSRIT' class='footerExploreImg' src='../images/icons/placement.png'>Placement
+                            </a>
+                        </div>
+                        <div class="col-xs-6  col-md-2 ftop">
+                            <a href='../examination.html' class="footerExplore"> <img alt='Examination MSRIT' class='footerExploreImg' src='../images/icons/academics.png'> Examination
+                            </a>
+                        </div>
+                        <div class="col-xs-6  col-md-2"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <!-- main-content -->
+
+    <div id="my-footer"></div>
+    <!-- bottom-sidebar -->
+
+    <footer id="wel-page-footer">
+
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-md-6 col-sm-6 col-xs-12">
+                    <p id="copyright" class="text-left">
+                        2017 &copy; <strong>Ramaiah Institute of Technology</strong>, All Rights Reserved.
+                    </p>
+
+                </div>
+
+                <div class="col-md-6 col-sm-6 col-xs-12">
+                    <p id="copyright" class="text-right">
+                        <!-- <a href="http://www.weloftlabs.com" alt="Fastest Mobile Development Company in Silicon Valley." target="_blank">Developed with ♥ by
+								<strong>Weloft Labs</strong>.</a> -->
+                    </p>
+
+                </div>
+
+            </div>
+            <!-- row -->
+
+        </div>
+        <!-- container -->
+
+        <p id="back-top">
+            <a href="#top"> <i class="fa fa-arrow-up"></i>
+            </a>
+        </p>
+
+    </footer>
+    <!-- wel-page-footer -->
+
+    <script src="../js/jquery-1.11.1.min.js"></script>
+    <script src="../js/bootstrap.min.js"></script>
+    <script src="../js/custom.js" charset="utf-8"></script>
+    <script src="../js/nav-footer.js" charset="utf-8"></script>
+    <script type="text/javascript" src="../js/secondary-nav.js"></script>
+
+    <script src="../js/sheetrock.js"></script>
+    <script type="text/javascript" src="../js/dept.js"></script>
+    <script type="text/javascript" src="../js/quick-facts.js"></script>
+    <script type="text/javascript" src="../js/events.js"></script>
+</body>
+
+</html>

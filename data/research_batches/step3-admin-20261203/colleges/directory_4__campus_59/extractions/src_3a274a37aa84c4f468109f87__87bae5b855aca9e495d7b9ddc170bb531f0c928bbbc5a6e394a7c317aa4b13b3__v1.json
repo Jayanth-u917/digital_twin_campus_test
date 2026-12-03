@@ -1,0 +1,326 @@
+{
+  "artifact_path": "colleges/directory_4__campus_59/extractions/src_3a274a37aa84c4f468109f87__87bae5b855aca9e495d7b9ddc170bb531f0c928bbbc5a6e394a7c317aa4b13b3__v1.json",
+  "attempt_history": [
+    {
+      "attempted_at": "2026-12-03T07:31:21.515700Z",
+      "content_sha256": "87bae5b855aca9e495d7b9ddc170bb531f0c928bbbc5a6e394a7c317aa4b13b3",
+      "error_codes": [],
+      "extractor_version": "html_pdf_extractor_v1.0.0",
+      "status": "succeeded"
+    }
+  ],
+  "errors": [],
+  "extracted_at": "2026-12-03T07:31:21.515700Z",
+  "extraction": {
+    "document_type": "html",
+    "errors": [],
+    "page_text": "Contact us\nADMISSIONS OPEN\nAdmissions open. Contact Admissions section for more details.\nApply Now\nGet in touch\nWe will be available from Monday to Saturday between 9AM to 4.30PM. Kindly contact us if you have any queries which are not cleared through our website.\nContact info\nRamaiah Institute of Technology\nMSR Nagar, MSRIT Post\nBangalore, PIN- 560 054\nKarnataka\nINDIA\n+91-80-23600822/23606939\nPrincipal\nprincipal@msrit.edu\n+91 - 80 - 23600822 Ext: 304\nAdmission\nadmn@msrit.edu\n+91-80-23607902\nBOYS HOSTEL\nM S Ramaiah Boys Hostels (Engg.)\nTimings - 9.00 AM to 4.30 PM\nDirect Line(Office) : +91-80-23600003\nMobile : 7829134223\nRIT - EPABX : +91 - 80 - 23600822 / 23603122 Ext: 208, 205\nhostel@msrit.edu\n2022 © Ramaiah Institute of Technology, All Rights Reserved.",
+    "sections": [
+      {
+        "heading": "Contact us",
+        "heading_level": 1,
+        "heading_path": [
+          "Contact us"
+        ],
+        "section_id": "section-1",
+        "text_blocks": []
+      },
+      {
+        "heading": "ADMISSIONS OPEN",
+        "heading_level": 2,
+        "heading_path": [
+          "Contact us",
+          "ADMISSIONS OPEN"
+        ],
+        "section_id": "section-2",
+        "text_blocks": [
+          "Admissions open. Contact Admissions section for more details.",
+          "Apply Now"
+        ]
+      },
+      {
+        "heading": "Get in touch",
+        "heading_level": 2,
+        "heading_path": [
+          "Contact us",
+          "Get in touch"
+        ],
+        "section_id": "section-3",
+        "text_blocks": [
+          "We will be available from Monday to Saturday between 9AM to 4.30PM. Kindly contact us if you have any queries which are not cleared through our website."
+        ]
+      },
+      {
+        "heading": "Contact info",
+        "heading_level": 2,
+        "heading_path": [
+          "Contact us",
+          "Contact info"
+        ],
+        "section_id": "section-4",
+        "text_blocks": []
+      },
+      {
+        "heading": "Ramaiah Institute of Technology",
+        "heading_level": 4,
+        "heading_path": [
+          "Contact us",
+          "Contact info",
+          "Ramaiah Institute of Technology"
+        ],
+        "section_id": "section-5",
+        "text_blocks": []
+      },
+      {
+        "heading": "MSR Nagar, MSRIT Post",
+        "heading_level": 6,
+        "heading_path": [
+          "Contact us",
+          "Contact info",
+          "Ramaiah Institute of Technology",
+          "MSR Nagar, MSRIT Post"
+        ],
+        "section_id": "section-6",
+        "text_blocks": []
+      },
+      {
+        "heading": "Bangalore, PIN- 560 054",
+        "heading_level": 6,
+        "heading_path": [
+          "Contact us",
+          "Contact info",
+          "Ramaiah Institute of Technology",
+          "Bangalore, PIN- 560 054"
+        ],
+        "section_id": "section-7",
+        "text_blocks": []
+      },
+      {
+        "heading": "Karnataka",
+        "heading_level": 6,
+        "heading_path": [
+          "Contact us",
+          "Contact info",
+          "Ramaiah Institute of Technology",
+          "Karnataka"
+        ],
+        "section_id": "section-8",
+        "text_blocks": []
+      },
+      {
+        "heading": "INDIA",
+        "heading_level": 6,
+        "heading_path": [
+          "Contact us",
+          "Contact info",
+          "Ramaiah Institute of Technology",
+          "INDIA"
+        ],
+        "section_id": "section-9",
+        "text_blocks": []
+      },
+      {
+        "heading": "+91-80-23600822/23606939",
+        "heading_level": 6,
+        "heading_path": [
+          "Contact us",
+          "Contact info",
+          "Ramaiah Institute of Technology",
+          "+91-80-23600822/23606939"
+        ],
+        "section_id": "section-10",
+        "text_blocks": []
+      },
+      {
+        "heading": "Principal",
+        "heading_level": 4,
+        "heading_path": [
+          "Contact us",
+          "Contact info",
+          "Principal"
+        ],
+        "section_id": "section-11",
+        "text_blocks": []
+      },
+      {
+        "heading": "principal@msrit.edu",
+        "heading_level": 6,
+        "heading_path": [
+          "Contact us",
+          "Contact info",
+          "Principal",
+          "principal@msrit.edu"
+        ],
+        "section_id": "section-12",
+        "text_blocks": []
+      },
+      {
+        "heading": "+91 - 80 - 23600822 Ext: 304",
+        "heading_level": 6,
+        "heading_path": [
+          "Contact us",
+          "Contact info",
+          "Principal",
+          "+91 - 80 - 23600822 Ext: 304"
+        ],
+        "section_id": "section-13",
+        "text_blocks": []
+      },
+      {
+        "heading": "Admission",
+        "heading_level": 4,
+        "heading_path": [
+          "Contact us",
+          "Contact info",
+          "Admission"
+        ],
+        "section_id": "section-14",
+        "text_blocks": []
+      },
+      {
+        "heading": "admn@msrit.edu",
+        "heading_level": 6,
+        "heading_path": [
+          "Contact us",
+          "Contact info",
+          "Admission",
+          "admn@msrit.edu"
+        ],
+        "section_id": "section-15",
+        "text_blocks": []
+      },
+      {
+        "heading": "+91-80-23607902",
+        "heading_level": 6,
+        "heading_path": [
+          "Contact us",
+          "Contact info",
+          "Admission",
+          "+91-80-23607902"
+        ],
+        "section_id": "section-16",
+        "text_blocks": []
+      },
+      {
+        "heading": "BOYS HOSTEL",
+        "heading_level": 4,
+        "heading_path": [
+          "Contact us",
+          "Contact info",
+          "BOYS HOSTEL"
+        ],
+        "section_id": "section-17",
+        "text_blocks": []
+      },
+      {
+        "heading": "M S Ramaiah Boys Hostels (Engg.)",
+        "heading_level": 6,
+        "heading_path": [
+          "Contact us",
+          "Contact info",
+          "BOYS HOSTEL",
+          "M S Ramaiah Boys Hostels (Engg.)"
+        ],
+        "section_id": "section-18",
+        "text_blocks": []
+      },
+      {
+        "heading": "Timings - 9.00 AM to 4.30 PM",
+        "heading_level": 6,
+        "heading_path": [
+          "Contact us",
+          "Contact info",
+          "BOYS HOSTEL",
+          "Timings - 9.00 AM to 4.30 PM"
+        ],
+        "section_id": "section-19",
+        "text_blocks": []
+      },
+      {
+        "heading": "Direct Line(Office) : +91-80-23600003",
+        "heading_level": 6,
+        "heading_path": [
+          "Contact us",
+          "Contact info",
+          "BOYS HOSTEL",
+          "Direct Line(Office) : +91-80-23600003"
+        ],
+        "section_id": "section-20",
+        "text_blocks": []
+      },
+      {
+        "heading": "Mobile : 7829134223",
+        "heading_level": 6,
+        "heading_path": [
+          "Contact us",
+          "Contact info",
+          "BOYS HOSTEL",
+          "Mobile : 7829134223"
+        ],
+        "section_id": "section-21",
+        "text_blocks": []
+      },
+      {
+        "heading": "RIT - EPABX : +91 - 80 - 23600822 / 23603122 Ext: 208, 205",
+        "heading_level": 6,
+        "heading_path": [
+          "Contact us",
+          "Contact info",
+          "BOYS HOSTEL",
+          "RIT - EPABX : +91 - 80 - 23600822 / 23603122 Ext: 208, 205"
+        ],
+        "section_id": "section-22",
+        "text_blocks": []
+      },
+      {
+        "heading": "hostel@msrit.edu",
+        "heading_level": 6,
+        "heading_path": [
+          "Contact us",
+          "Contact info",
+          "BOYS HOSTEL",
+          "hostel@msrit.edu"
+        ],
+        "section_id": "section-23",
+        "text_blocks": [
+          "2022 © Ramaiah Institute of Technology, All Rights Reserved."
+        ]
+      }
+    ],
+    "tables": [],
+    "title": "Contact | Ramaiah Institute of Technology, Bengaluru",
+    "warnings": [
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'form' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'iframe' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 7 script/style/navigation or hidden 'script' element(s)."
+      }
+    ]
+  },
+  "extractor_version": "html_pdf_extractor_v1.0.0",
+  "interpretation_limitations": [
+    "This artifact contains extracted source text and layout only.",
+    "It does not verify infrastructure, approve a source, create candidates, or infer relationships."
+  ],
+  "provenance": {
+    "batch_id": "step3-admin-20261203",
+    "cached_content_sha256": "87bae5b855aca9e495d7b9ddc170bb531f0c928bbbc5a6e394a7c317aa4b13b3",
+    "campus_id": 59,
+    "college_directory_id": 4,
+    "content_type": "text/html",
+    "final_url": "https://www.msrit.edu/contact-us.html",
+    "institution_name": "Ramaiah Institute of Technology",
+    "original_document_filename": "contact-us.html",
+    "source_registry_record_id": "src_3a274a37aa84c4f468109f87",
+    "source_url": "https://www.msrit.edu/contact-us.html"
+  },
+  "schema_version": "batch_extraction_observation_v1",
+  "status": "succeeded"
+}

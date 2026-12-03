@@ -1,0 +1,11 @@
+{
+  "batch_id": "step3-admin-20261203",
+  "campus_id": 74,
+  "college_directory_id": 22,
+  "conflict_head_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "conflicts": [],
+  "institution_name": "National College",
+  "quarantine_schema_version": "source_conflict_quarantine_v1",
+  "schema_version": "college_source_registry_v1",
+  "sources": []
+}

@@ -1,0 +1,352 @@
+{
+  "artifact_path": "colleges/directory_4__campus_59/extractions/src_d6f392f3dc24d95e17232500__81c6e3abcbdff761d559d0a9c7f1203ed87bb4d4b3d033dd31ec93a3d073baf4__v1.json",
+  "attempt_history": [
+    {
+      "attempted_at": "2026-12-03T07:31:21.570970Z",
+      "content_sha256": "81c6e3abcbdff761d559d0a9c7f1203ed87bb4d4b3d033dd31ec93a3d073baf4",
+      "error_codes": [],
+      "extractor_version": "html_pdf_extractor_v1.0.0",
+      "status": "succeeded"
+    }
+  ],
+  "errors": [],
+  "extracted_at": "2026-12-03T07:31:21.570970Z",
+  "extraction": {
+    "document_type": "html",
+    "errors": [],
+    "page_text": "CLOSE ×\nAlert: INVITATION FOR EMPANELMENT OF MANPOWER SERVICE AGENCIES REQUIREMENT FOR SENIOR COUNSELLOR - WELLNESS CENTRE First Year Syllabus 2026 - click here \"First year Syllabus book - 2025\" \"REGULATIONS FOR B.E / B.Arch DEGREE PROGRAMMES 2024-2025\" \"Admissions for all UG courses (2026-27) is now open under Management, NRI, PIO, FN (Foreign National) Quota. For more information contact Admission section at admn@msrit.edu or 080-23607902.\" \"Queries regarding Antiragging can be posted to grievances@msrit.edu and can be contacted at 080 - 23608445 (Registrar Administration)\"\nBEST INFRASTRUCTURE\nWe got the one of the best and advanced infrastructure among the private colleges in India.\nApply Now\nQuick Facts\n75 th\nRank in India (Engineering)\n31 st\nRank in India (Architecture)\nBest\namong Engg. & Architecture Institutions under VTU\n60\nIndustrial collaborations\n700\nAvg. Publications Per Year\nExcellent Placement Opportunity\nOUR BEST FEATURES\nWe are constantly improvising to be at the top\nTop Ranked\nWe are ranked No. 75 among 1584 Engineering & No. 31 among 131 Architecture and band 101-150 overall rank among 4045 Institutions and Universities across the country as per NIRF, MOE, Govt. of India, 2025\nRead more\nIndustry Collaborations\nWe are collaborated with 46 Industries so far.\nWe have an average of 350 Publications per year.\nWe have an excellent placement opportunity.\nRead more\nNAAC Accreditated with 'A' grade\nWe are accredited by NAAC with 'A+' grade with score of 3.28.\nAll of our academic departments are accredited by NBA under new process.\nRead more\nOUR VALUES\nQUALITY & EXCELLENCE\nWe are devoted to provide quality education and excellence in all our endeavors.\nRESEARCH & INNOVATION\nWe are committed to provide infrastructure and other support for quality research and product development.\nFREEDOM OF EXPRESSION\nWe are dedicated to the free exchange of ideas in a constructive environment, academic freedom in research, teaching and outreach.\nETHICS IN ENGINEERING\nWe are committed for imbibing codes of ethics, which can provide valuable information and insight for evolving a system of values for engineering career.\nCONSTANTLY UPDATED CURRICULUM\nWith the fastly changing technologies, we constantly adopt our curriculum to stay ahead in the race.\nEVER-IMPROVING INFRASTRUCTURE\nEven though we have the best infrastructure, we constantly improvise it to be at the top.\nLATEST NEWS\nSee more\nLATEST EVENTS\nSee more\nA Tribute to Dr. M. S. Ramaiah\n'What we have done for ourselves alone dies with us. What we have done for others and the world remains and is immortal.'\nExplore Board of Management\nExplore MSRIT\nApply\nPlacement\nExamination\n2022 © Ramaiah Institute of Technology, All Rights Reserved.",
+    "sections": [
+      {
+        "heading": "Document content",
+        "heading_level": 0,
+        "heading_path": [],
+        "section_id": "section-1",
+        "text_blocks": [
+          "CLOSE ×",
+          "Alert: INVITATION FOR EMPANELMENT OF MANPOWER SERVICE AGENCIES REQUIREMENT FOR SENIOR COUNSELLOR - WELLNESS CENTRE First Year Syllabus 2026 - click here \"First year Syllabus book - 2025\" \"REGULATIONS FOR B.E / B.Arch DEGREE PROGRAMMES 2024-2025\" \"Admissions for all UG courses (2026-27) is now open under Management, NRI, PIO, FN (Foreign National) Quota. For more information contact Admission section at admn@msrit.edu or 080-23607902.\" \"Queries regarding Antiragging can be posted to grievances@msrit.edu and can be contacted at 080 - 23608445 (Registrar Administration)\""
+        ]
+      },
+      {
+        "heading": "BEST INFRASTRUCTURE",
+        "heading_level": 2,
+        "heading_path": [
+          "BEST INFRASTRUCTURE"
+        ],
+        "section_id": "section-2",
+        "text_blocks": [
+          "We got the one of the best and advanced infrastructure among the private colleges in India.",
+          "Apply Now"
+        ]
+      },
+      {
+        "heading": "Quick Facts",
+        "heading_level": 3,
+        "heading_path": [
+          "BEST INFRASTRUCTURE",
+          "Quick Facts"
+        ],
+        "section_id": "section-3",
+        "text_blocks": []
+      },
+      {
+        "heading": "75 th",
+        "heading_level": 1,
+        "heading_path": [
+          "75 th"
+        ],
+        "section_id": "section-4",
+        "text_blocks": []
+      },
+      {
+        "heading": "Rank in India (Engineering)",
+        "heading_level": 5,
+        "heading_path": [
+          "75 th",
+          "Rank in India (Engineering)"
+        ],
+        "section_id": "section-5",
+        "text_blocks": []
+      },
+      {
+        "heading": "31 st",
+        "heading_level": 1,
+        "heading_path": [
+          "31 st"
+        ],
+        "section_id": "section-6",
+        "text_blocks": []
+      },
+      {
+        "heading": "Rank in India (Architecture)",
+        "heading_level": 5,
+        "heading_path": [
+          "31 st",
+          "Rank in India (Architecture)"
+        ],
+        "section_id": "section-7",
+        "text_blocks": []
+      },
+      {
+        "heading": "Best",
+        "heading_level": 1,
+        "heading_path": [
+          "Best"
+        ],
+        "section_id": "section-8",
+        "text_blocks": []
+      },
+      {
+        "heading": "among Engg. & Architecture Institutions under VTU",
+        "heading_level": 5,
+        "heading_path": [
+          "Best",
+          "among Engg. & Architecture Institutions under VTU"
+        ],
+        "section_id": "section-9",
+        "text_blocks": []
+      },
+      {
+        "heading": "60",
+        "heading_level": 1,
+        "heading_path": [
+          "60"
+        ],
+        "section_id": "section-10",
+        "text_blocks": []
+      },
+      {
+        "heading": "Industrial collaborations",
+        "heading_level": 5,
+        "heading_path": [
+          "60",
+          "Industrial collaborations"
+        ],
+        "section_id": "section-11",
+        "text_blocks": []
+      },
+      {
+        "heading": "700",
+        "heading_level": 1,
+        "heading_path": [
+          "700"
+        ],
+        "section_id": "section-12",
+        "text_blocks": []
+      },
+      {
+        "heading": "Avg. Publications Per Year",
+        "heading_level": 5,
+        "heading_path": [
+          "700",
+          "Avg. Publications Per Year"
+        ],
+        "section_id": "section-13",
+        "text_blocks": []
+      },
+      {
+        "heading": "Excellent Placement Opportunity",
+        "heading_level": 5,
+        "heading_path": [
+          "700",
+          "Excellent Placement Opportunity"
+        ],
+        "section_id": "section-14",
+        "text_blocks": []
+      },
+      {
+        "heading": "OUR BEST FEATURES",
+        "heading_level": 2,
+        "heading_path": [
+          "700",
+          "OUR BEST FEATURES"
+        ],
+        "section_id": "section-15",
+        "text_blocks": [
+          "We are constantly improvising to be at the top",
+          "Top Ranked",
+          "We are ranked No. 75 among 1584 Engineering & No. 31 among 131 Architecture and band 101-150 overall rank among 4045 Institutions and Universities across the country as per NIRF, MOE, Govt. of India, 2025",
+          "Read more",
+          "Industry Collaborations",
+          "We are collaborated with 46 Industries so far.",
+          "We have an average of 350 Publications per year.",
+          "We have an excellent placement opportunity.",
+          "Read more",
+          "NAAC Accreditated with 'A' grade",
+          "We are accredited by NAAC with 'A+' grade with score of 3.28.",
+          "All of our academic departments are accredited by NBA under new process.",
+          "Read more"
+        ]
+      },
+      {
+        "heading": "OUR VALUES",
+        "heading_level": 2,
+        "heading_path": [
+          "700",
+          "OUR VALUES"
+        ],
+        "section_id": "section-16",
+        "text_blocks": []
+      },
+      {
+        "heading": "QUALITY & EXCELLENCE",
+        "heading_level": 5,
+        "heading_path": [
+          "700",
+          "OUR VALUES",
+          "QUALITY & EXCELLENCE"
+        ],
+        "section_id": "section-17",
+        "text_blocks": [
+          "We are devoted to provide quality education and excellence in all our endeavors."
+        ]
+      },
+      {
+        "heading": "RESEARCH & INNOVATION",
+        "heading_level": 5,
+        "heading_path": [
+          "700",
+          "OUR VALUES",
+          "RESEARCH & INNOVATION"
+        ],
+        "section_id": "section-18",
+        "text_blocks": [
+          "We are committed to provide infrastructure and other support for quality research and product development."
+        ]
+      },
+      {
+        "heading": "FREEDOM OF EXPRESSION",
+        "heading_level": 5,
+        "heading_path": [
+          "700",
+          "OUR VALUES",
+          "FREEDOM OF EXPRESSION"
+        ],
+        "section_id": "section-19",
+        "text_blocks": [
+          "We are dedicated to the free exchange of ideas in a constructive environment, academic freedom in research, teaching and outreach."
+        ]
+      },
+      {
+        "heading": "ETHICS IN ENGINEERING",
+        "heading_level": 5,
+        "heading_path": [
+          "700",
+          "OUR VALUES",
+          "ETHICS IN ENGINEERING"
+        ],
+        "section_id": "section-20",
+        "text_blocks": [
+          "We are committed for imbibing codes of ethics, which can provide valuable information and insight for evolving a system of values for engineering career."
+        ]
+      },
+      {
+        "heading": "CONSTANTLY UPDATED CURRICULUM",
+        "heading_level": 5,
+        "heading_path": [
+          "700",
+          "OUR VALUES",
+          "CONSTANTLY UPDATED CURRICULUM"
+        ],
+        "section_id": "section-21",
+        "text_blocks": [
+          "With the fastly changing technologies, we constantly adopt our curriculum to stay ahead in the race."
+        ]
+      },
+      {
+        "heading": "EVER-IMPROVING INFRASTRUCTURE",
+        "heading_level": 5,
+        "heading_path": [
+          "700",
+          "OUR VALUES",
+          "EVER-IMPROVING INFRASTRUCTURE"
+        ],
+        "section_id": "section-22",
+        "text_blocks": [
+          "Even though we have the best infrastructure, we constantly improvise it to be at the top."
+        ]
+      },
+      {
+        "heading": "LATEST NEWS",
+        "heading_level": 4,
+        "heading_path": [
+          "700",
+          "OUR VALUES",
+          "LATEST NEWS"
+        ],
+        "section_id": "section-23",
+        "text_blocks": [
+          "See more"
+        ]
+      },
+      {
+        "heading": "LATEST EVENTS",
+        "heading_level": 4,
+        "heading_path": [
+          "700",
+          "OUR VALUES",
+          "LATEST EVENTS"
+        ],
+        "section_id": "section-24",
+        "text_blocks": [
+          "See more"
+        ]
+      },
+      {
+        "heading": "A Tribute to Dr. M. S. Ramaiah",
+        "heading_level": 1,
+        "heading_path": [
+          "A Tribute to Dr. M. S. Ramaiah"
+        ],
+        "section_id": "section-25",
+        "text_blocks": [
+          "'What we have done for ourselves alone dies with us. What we have done for others and the world remains and is immortal.'",
+          "Explore Board of Management",
+          "Explore MSRIT",
+          "Apply",
+          "Placement",
+          "Examination",
+          "2022 © Ramaiah Institute of Technology, All Rights Reserved."
+        ]
+      }
+    ],
+    "tables": [],
+    "title": "Ramaiah Institute of Technology, Bengaluru",
+    "warnings": [
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'button' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'iframe' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 15 script/style/navigation or hidden 'script' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'style' element(s)."
+      }
+    ]
+  },
+  "extractor_version": "html_pdf_extractor_v1.0.0",
+  "interpretation_limitations": [
+    "This artifact contains extracted source text and layout only.",
+    "It does not verify infrastructure, approve a source, create candidates, or infer relationships."
+  ],
+  "provenance": {
+    "batch_id": "step3-admin-20261203",
+    "cached_content_sha256": "81c6e3abcbdff761d559d0a9c7f1203ed87bb4d4b3d033dd31ec93a3d073baf4",
+    "campus_id": 59,
+    "college_directory_id": 4,
+    "content_type": "text/html",
+    "final_url": "https://www.msrit.edu/index.html",
+    "institution_name": "Ramaiah Institute of Technology",
+    "original_document_filename": "index.html",
+    "source_registry_record_id": "src_d6f392f3dc24d95e17232500",
+    "source_url": "https://www.msrit.edu/index.html"
+  },
+  "schema_version": "batch_extraction_observation_v1",
+  "status": "succeeded"
+}

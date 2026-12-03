@@ -1,0 +1,810 @@
+{
+  "artifact_path": "colleges/directory_20__campus_72/extractions/src_ed55099086417f23a71ec50d__494c43b64265a48e019b4103a3634624bfe703a565473bf39ee0c59294d79b5c__v1.json",
+  "attempt_history": [
+    {
+      "attempted_at": "2026-12-03T07:32:16.225597Z",
+      "content_sha256": "494c43b64265a48e019b4103a3634624bfe703a565473bf39ee0c59294d79b5c",
+      "error_codes": [],
+      "extractor_version": "html_pdf_extractor_v1.0.0",
+      "status": "succeeded"
+    }
+  ],
+  "errors": [],
+  "extracted_at": "2026-12-03T07:32:16.225597Z",
+  "extraction": {
+    "document_type": "html",
+    "errors": [],
+    "page_text": "Skip to content\nMenu\nMenu\nHome » Library\nLibrary\nOur library, as any other, is a living cultural institution that enriches our knowledge, strengthens our values and empowers our autonomy. NMKRV library has an incredible amount of resources for you. Resources available include in-person help and virtual reference services. The library collection includes thousands of print volumes as well as electronic resources. There are wonderful study spaces here for you. The library has DELNET and INFLIBNET for students and staff to access E- data required for classroom preparation, project work as well as research work. The library supports differently-abled students with provision of Braille software. There is also a ramp at the entrance for their convenience. The Library has internet facilities available both to the students and the faculty. The library has a good number of magazines, journals, a wide range of daily newspapers, CDs, E-journals and project reports, dissertations, Thesis. The E-library is equipped with computers, educational CD’s which are used by students & teachers.\nINFLIBNET- N-list : http://nlist.inflibnet.ac.in/\nDELNET : http://delnet.nic.in/\nOPAC : An OPAC (Online Public Access Catalog) is an online bibliography of a library collection that is available to the library users\n“JAWS” And “NVDA” (Non Visual Desktop Access) Softwares for Physically challenged Students\nLibrary statistics\nTotal Collection of Books – 60097 (as on today)\nReference Books – 7530\nBook Bank Books(SC/ST) – 2021\nBraille Books-135\nCD/DVD’s – 422\nNewspapers – 13\nJournals – 16\nMagazines – 30\nLibrary Area – 3993.29 Sq.Ft.\nTotal Staff – 03\nLibrary Services & facilities\nOnline Public Access Catalogue (OPAC)\n(Available For Students and Staff)\nChaithanya, Sc/St Book Bank Service.\nDELNET, INFLIBNET & E-books Facility\nBook Circulation Services\nReference Service\nScientific and Technical Journals\nAccess and Issue of CDs & DVDs\nNewspapers & General Magazines\nNew Arrivals display\nReprographic services\nReading Hall facility\nSC/ST Book Bank Service\nOver-night issue (Reference Books)\nOur faculty uses the library regularly. They can also borrow 15 books at a time. Students are allowed to borrow 2 books at a time. There is a separate facility for SC/ST students. The new arrivals are displayed at the entrance.\nThe physically challenged are supplied the books that they want through their departments. For the visually challenged, audio- visual facilities is available.\nThe library is well–equipped with comfortable furniture. The books are classified and displayed clearly. It is well lit and ventilated. Internet and photocopying facilities are available through the working hours. Safe potable water is provided in the library. The library makes arrangements for the differently-abled students to utilize the facilities.\nLibrary Advisory Committee Members\nS.No | Name and Department | Position in LAC\n1 | Principal | Chairperson\n2 | Prof. S. N. Srimathi, Vice-Principal | Secretary\n3 | Prof. Chandrika G.K, Dept. of Chemistry | Coordinator\n4 | Prof. Mala Sridhar, Dept. of Psychology | Coordinator\n5 | Prof. Anuradha B. T, Dept. of Kannada | Coordinator\n6 | Dr. Kumar D. N, Dept. of Management | Member\n7 | Prof. G. Avaneeja Rajesh, Dept. of English | Member\n8 | Smt. Geetha P, Dept. of Commerce | Member\n9 | Anusha Hegde, Student coordinator | Member\n10 | Smt. Radhika D, Library | Member/Convener\nStaff Members\nS.No | Faculty Name | Designation\n1 | Smt. Radhika D. | In-charge Librarian\n2 | Girija. R | Assistant Librarian\n3 | Venkatesha. A. R. | Clerk Cum Typist\n4 | Manjula C.C. | Support Staff\nOur faculty uses the library regularly. They can also borrow 15 books at a time. Students are allowed to borrow 2 books at a time. There is a separate facility for SC/ST students. The new arrivals are displayed at the entrance.\nThe physically challenged are supplied the books that they want through their departments. For the visually challenged, audio- visual facilities is available.\nThe library is well–equipped with comfortable furniture. The books are classified and displayed clearly. It is well lit and ventilated. Internet and photocopying facilities are available through the working hours. Safe potable water is provided in the library. The library makes arrangements for the differently-abled students to utilize the facilities.\nItem One\nHeading\nItem Two\nHeading\nItem Three\nHeading\nExplore\nAbout Us\nResearch\nPlacements\nTerms & conditions\nUG Programmes\nScience\nLanguage\nCommerce\nHumanities\nManagement\nCBCS\nPG Programmes\nDoctoral Degree\nB.Ed Integrated Course\nContact Us\nNMKRV College\n45/1, 22nd Cross,\nJayanagar, III Block\nBengaluru-560011\nKarnataka, India\n+91 – 80 – 69018900/901\ncontact@nmkrv.rvei.edu.in\nFollow us\nFacebook\nInstagram\nLinkedin\nTwitter\nCopyright © Rashtreeya Sikshana Samithi Trust\nDesigned by Department of Alumni Affairs & Communication\nExplore\nAbout Us\nResearch\nPlacements\nTerms & conditions\nCBCS\nPG Programmes\nDoctoral Degree\nB.Ed Integrated Course\nFollow us\nFacebook\nInstagram\nLinkedin\nTwitter\nUG Programmes\nScience\nLanguage\nCommerce\nHumanities\nManagement\nContact Us\nNMKRV College\n45/1, 22nd Cross,\nJayanagar, III Block\nBengaluru-560011\nKarnataka, India\n+91 – 80 – 69018900/901\ncontact@nmkrv.rvei.edu.in\nCopyright © Rashtreeya Sikshana Samithi Trust\nDesigned by Department of Alumni Affairs & Communication",
+    "sections": [
+      {
+        "heading": "Document content",
+        "heading_level": 0,
+        "heading_path": [],
+        "section_id": "section-1",
+        "text_blocks": [
+          "Skip to content",
+          "Menu",
+          "Menu",
+          "Home » Library"
+        ]
+      },
+      {
+        "heading": "Library",
+        "heading_level": 2,
+        "heading_path": [
+          "Library"
+        ],
+        "section_id": "section-2",
+        "text_blocks": [
+          "Our library, as any other, is a living cultural institution that enriches our knowledge, strengthens our values and empowers our autonomy. NMKRV library has an incredible amount of resources for you. Resources available include in-person help and virtual reference services. The library collection includes thousands of print volumes as well as electronic resources. There are wonderful study spaces here for you. The library has DELNET and INFLIBNET for students and staff to access E- data required for classroom preparation, project work as well as research work. The library supports differently-abled students with provision of Braille software. There is also a ramp at the entrance for their convenience. The Library has internet facilities available both to the students and the faculty. The library has a good number of magazines, journals, a wide range of daily newspapers, CDs, E-journals and project reports, dissertations, Thesis. The E-library is equipped with computers, educational CD’s which are used by students & teachers.",
+          "INFLIBNET- N-list : http://nlist.inflibnet.ac.in/",
+          "DELNET : http://delnet.nic.in/",
+          "OPAC : An OPAC (Online Public Access Catalog) is an online bibliography of a library collection that is available to the library users",
+          "“JAWS” And “NVDA” (Non Visual Desktop Access) Softwares for Physically challenged Students",
+          "Library statistics",
+          "Total Collection of Books – 60097 (as on today)",
+          "Reference Books – 7530",
+          "Book Bank Books(SC/ST) – 2021",
+          "Braille Books-135",
+          "CD/DVD’s – 422",
+          "Newspapers – 13",
+          "Journals – 16",
+          "Magazines – 30",
+          "Library Area – 3993.29 Sq.Ft.",
+          "Total Staff – 03",
+          "Library Services & facilities",
+          "Online Public Access Catalogue (OPAC)",
+          "(Available For Students and Staff)",
+          "Chaithanya, Sc/St Book Bank Service.",
+          "DELNET, INFLIBNET & E-books Facility",
+          "Book Circulation Services",
+          "Reference Service",
+          "Scientific and Technical Journals",
+          "Access and Issue of CDs & DVDs",
+          "Newspapers & General Magazines",
+          "New Arrivals display",
+          "Reprographic services",
+          "Reading Hall facility",
+          "SC/ST Book Bank Service",
+          "Over-night issue (Reference Books)",
+          "Our faculty uses the library regularly. They can also borrow 15 books at a time. Students are allowed to borrow 2 books at a time. There is a separate facility for SC/ST students. The new arrivals are displayed at the entrance.",
+          "The physically challenged are supplied the books that they want through their departments. For the visually challenged, audio- visual facilities is available.",
+          "The library is well–equipped with comfortable furniture. The books are classified and displayed clearly. It is well lit and ventilated. Internet and photocopying facilities are available through the working hours. Safe potable water is provided in the library. The library makes arrangements for the differently-abled students to utilize the facilities.",
+          "Library Advisory Committee Members",
+          "S.No | Name and Department | Position in LAC",
+          "1 | Principal | Chairperson",
+          "2 | Prof. S. N. Srimathi, Vice-Principal | Secretary",
+          "3 | Prof. Chandrika G.K, Dept. of Chemistry | Coordinator",
+          "4 | Prof. Mala Sridhar, Dept. of Psychology | Coordinator",
+          "5 | Prof. Anuradha B. T, Dept. of Kannada | Coordinator",
+          "6 | Dr. Kumar D. N, Dept. of Management | Member",
+          "7 | Prof. G. Avaneeja Rajesh, Dept. of English | Member",
+          "8 | Smt. Geetha P, Dept. of Commerce | Member",
+          "9 | Anusha Hegde, Student coordinator | Member",
+          "10 | Smt. Radhika D, Library | Member/Convener",
+          "Staff Members",
+          "S.No | Faculty Name | Designation",
+          "1 | Smt. Radhika D. | In-charge Librarian",
+          "2 | Girija. R | Assistant Librarian",
+          "3 | Venkatesha. A. R. | Clerk Cum Typist",
+          "4 | Manjula C.C. | Support Staff",
+          "Our faculty uses the library regularly. They can also borrow 15 books at a time. Students are allowed to borrow 2 books at a time. There is a separate facility for SC/ST students. The new arrivals are displayed at the entrance.",
+          "The physically challenged are supplied the books that they want through their departments. For the visually challenged, audio- visual facilities is available.",
+          "The library is well–equipped with comfortable furniture. The books are classified and displayed clearly. It is well lit and ventilated. Internet and photocopying facilities are available through the working hours. Safe potable water is provided in the library. The library makes arrangements for the differently-abled students to utilize the facilities.",
+          "Item One",
+          "Heading",
+          "Item Two",
+          "Heading",
+          "Item Three",
+          "Heading"
+        ]
+      },
+      {
+        "heading": "Explore",
+        "heading_level": 2,
+        "heading_path": [
+          "Explore"
+        ],
+        "section_id": "section-3",
+        "text_blocks": [
+          "About Us",
+          "Research",
+          "Placements",
+          "Terms & conditions"
+        ]
+      },
+      {
+        "heading": "UG Programmes",
+        "heading_level": 2,
+        "heading_path": [
+          "UG Programmes"
+        ],
+        "section_id": "section-4",
+        "text_blocks": [
+          "Science",
+          "Language",
+          "Commerce",
+          "Humanities",
+          "Management"
+        ]
+      },
+      {
+        "heading": "CBCS",
+        "heading_level": 2,
+        "heading_path": [
+          "CBCS"
+        ],
+        "section_id": "section-5",
+        "text_blocks": [
+          "PG Programmes",
+          "Doctoral Degree",
+          "B.Ed Integrated Course"
+        ]
+      },
+      {
+        "heading": "Contact Us",
+        "heading_level": 2,
+        "heading_path": [
+          "Contact Us"
+        ],
+        "section_id": "section-6",
+        "text_blocks": [
+          "NMKRV College",
+          "45/1, 22nd Cross,",
+          "Jayanagar, III Block",
+          "Bengaluru-560011",
+          "Karnataka, India",
+          "+91 – 80 – 69018900/901",
+          "contact@nmkrv.rvei.edu.in"
+        ]
+      },
+      {
+        "heading": "Follow us",
+        "heading_level": 2,
+        "heading_path": [
+          "Follow us"
+        ],
+        "section_id": "section-7",
+        "text_blocks": [
+          "Facebook",
+          "Instagram",
+          "Linkedin",
+          "Twitter",
+          "Copyright © Rashtreeya Sikshana Samithi Trust"
+        ]
+      },
+      {
+        "heading": "Designed by Department of Alumni Affairs & Communication",
+        "heading_level": 6,
+        "heading_path": [
+          "Follow us",
+          "Designed by Department of Alumni Affairs & Communication"
+        ],
+        "section_id": "section-8",
+        "text_blocks": []
+      },
+      {
+        "heading": "Explore",
+        "heading_level": 2,
+        "heading_path": [
+          "Explore"
+        ],
+        "section_id": "section-9",
+        "text_blocks": [
+          "About Us",
+          "Research",
+          "Placements",
+          "Terms & conditions"
+        ]
+      },
+      {
+        "heading": "CBCS",
+        "heading_level": 2,
+        "heading_path": [
+          "CBCS"
+        ],
+        "section_id": "section-10",
+        "text_blocks": [
+          "PG Programmes",
+          "Doctoral Degree",
+          "B.Ed Integrated Course"
+        ]
+      },
+      {
+        "heading": "Follow us",
+        "heading_level": 2,
+        "heading_path": [
+          "Follow us"
+        ],
+        "section_id": "section-11",
+        "text_blocks": [
+          "Facebook",
+          "Instagram",
+          "Linkedin",
+          "Twitter"
+        ]
+      },
+      {
+        "heading": "UG Programmes",
+        "heading_level": 2,
+        "heading_path": [
+          "UG Programmes"
+        ],
+        "section_id": "section-12",
+        "text_blocks": [
+          "Science",
+          "Language",
+          "Commerce",
+          "Humanities",
+          "Management"
+        ]
+      },
+      {
+        "heading": "Contact Us",
+        "heading_level": 2,
+        "heading_path": [
+          "Contact Us"
+        ],
+        "section_id": "section-13",
+        "text_blocks": [
+          "NMKRV College",
+          "45/1, 22nd Cross,",
+          "Jayanagar, III Block",
+          "Bengaluru-560011",
+          "Karnataka, India",
+          "+91 – 80 – 69018900/901",
+          "contact@nmkrv.rvei.edu.in",
+          "Copyright © Rashtreeya Sikshana Samithi Trust"
+        ]
+      },
+      {
+        "heading": "Designed by Department of Alumni Affairs & Communication",
+        "heading_level": 6,
+        "heading_path": [
+          "Contact Us",
+          "Designed by Department of Alumni Affairs & Communication"
+        ],
+        "section_id": "section-14",
+        "text_blocks": []
+      }
+    ],
+    "tables": [
+      {
+        "caption": null,
+        "headers": [
+          "S.No",
+          "Name and Department",
+          "Position in LAC"
+        ],
+        "heading_path": [
+          "Library"
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": "S.No",
+                "is_header": true,
+                "rowspan": 1,
+                "value": "S.No"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": "Name and Department",
+                "is_header": true,
+                "rowspan": 1,
+                "value": "Name and Department"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": "Position in LAC",
+                "is_header": true,
+                "rowspan": 1,
+                "value": "Position in LAC"
+              }
+            ],
+            "row_number": 1
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "1"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Principal"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Chairperson"
+              }
+            ],
+            "row_number": 2
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "2"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Prof. S. N. Srimathi, Vice-Principal"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Secretary"
+              }
+            ],
+            "row_number": 3
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "3"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Prof. Chandrika G.K, Dept. of Chemistry"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Coordinator"
+              }
+            ],
+            "row_number": 4
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "4"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Prof. Mala Sridhar, Dept. of Psychology"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Coordinator"
+              }
+            ],
+            "row_number": 5
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "5"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Prof. Anuradha B. T, Dept. of Kannada"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Coordinator"
+              }
+            ],
+            "row_number": 6
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "6"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Dr. Kumar D. N, Dept. of Management"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Member"
+              }
+            ],
+            "row_number": 7
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "7"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Prof. G. Avaneeja Rajesh, Dept. of English"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Member"
+              }
+            ],
+            "row_number": 8
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "8"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Smt. Geetha P, Dept. of Commerce"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Member"
+              }
+            ],
+            "row_number": 9
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "9"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Anusha Hegde, Student coordinator"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Member"
+              }
+            ],
+            "row_number": 10
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "10"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Smt. Radhika D, Library"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Member/Convener"
+              }
+            ],
+            "row_number": 11
+          }
+        ],
+        "source_label": null,
+        "table_id": "html-table-1"
+      },
+      {
+        "caption": null,
+        "headers": [
+          "S.No",
+          "Faculty Name",
+          "Designation"
+        ],
+        "heading_path": [
+          "Library"
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": "S.No",
+                "is_header": true,
+                "rowspan": 1,
+                "value": "S.No"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": "Faculty Name",
+                "is_header": true,
+                "rowspan": 1,
+                "value": "Faculty Name"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": "Designation",
+                "is_header": true,
+                "rowspan": 1,
+                "value": "Designation"
+              }
+            ],
+            "row_number": 1
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "1"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Smt. Radhika D."
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "In-charge Librarian"
+              }
+            ],
+            "row_number": 2
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "2"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Girija. R"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Assistant Librarian"
+              }
+            ],
+            "row_number": 3
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "3"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Venkatesha. A. R."
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Clerk Cum Typist"
+              }
+            ],
+            "row_number": 4
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "4"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Manjula C.C."
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Support Staff"
+              }
+            ],
+            "row_number": 5
+          }
+        ],
+        "source_label": null,
+        "table_id": "html-table-2"
+      }
+    ],
+    "title": "Library -",
+    "warnings": [
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'button' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 21 script/style/navigation or hidden 'i' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 3 script/style/navigation or hidden 'nav' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 62 script/style/navigation or hidden 'script' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 13 script/style/navigation or hidden 'style' element(s)."
+      }
+    ]
+  },
+  "extractor_version": "html_pdf_extractor_v1.0.0",
+  "interpretation_limitations": [
+    "This artifact contains extracted source text and layout only.",
+    "It does not verify infrastructure, approve a source, create candidates, or infer relationships."
+  ],
+  "provenance": {
+    "batch_id": "step3-admin-20261203",
+    "cached_content_sha256": "494c43b64265a48e019b4103a3634624bfe703a565473bf39ee0c59294d79b5c",
+    "campus_id": 72,
+    "college_directory_id": 20,
+    "content_type": "text/html",
+    "final_url": "https://nmkrv.edu.in/library/",
+    "institution_name": "NMKRV College for Women",
+    "original_document_filename": "library.html",
+    "source_registry_record_id": "src_ed55099086417f23a71ec50d",
+    "source_url": "https://nmkrv.edu.in/library/"
+  },
+  "schema_version": "batch_extraction_observation_v1",
+  "status": "succeeded"
+}

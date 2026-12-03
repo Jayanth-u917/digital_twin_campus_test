@@ -1,0 +1,255 @@
+{
+  "artifact_path": "colleges/directory_20__campus_72/extractions/src_956278210ebb1ba064f95c0f__97b86eae6e2ac1d96a913f5d03bcde647438220695f47f93ce9f35cf872613ec__v1.json",
+  "attempt_history": [
+    {
+      "attempted_at": "2026-12-03T07:32:16.150340Z",
+      "content_sha256": "97b86eae6e2ac1d96a913f5d03bcde647438220695f47f93ce9f35cf872613ec",
+      "error_codes": [],
+      "extractor_version": "html_pdf_extractor_v1.0.0",
+      "status": "succeeded"
+    }
+  ],
+  "errors": [],
+  "extracted_at": "2026-12-03T07:32:16.150340Z",
+  "extraction": {
+    "document_type": "html",
+    "errors": [],
+    "page_text": "Skip to content\nMenu\nMenu\nHome » Infrastructure\nINFRASTRUCTURE\nAll CampusCanteenInfrastructure\nExplore\nAbout Us\nResearch\nPlacements\nTerms & conditions\nUG Programmes\nScience\nLanguage\nCommerce\nHumanities\nManagement\nCBCS\nPG Programmes\nDoctoral Degree\nB.Ed Integrated Course\nContact Us\nNMKRV College\n45/1, 22nd Cross,\nJayanagar, III Block\nBengaluru-560011\nKarnataka, India\n+91 – 80 – 69018900/901\ncontact@nmkrv.rvei.edu.in\nFollow us\nFacebook\nInstagram\nLinkedin\nTwitter\nCopyright © Rashtreeya Sikshana Samithi Trust\nDesigned by Department of Alumni Affairs & Communication\nExplore\nAbout Us\nResearch\nPlacements\nTerms & conditions\nCBCS\nPG Programmes\nDoctoral Degree\nB.Ed Integrated Course\nFollow us\nFacebook\nInstagram\nLinkedin\nTwitter\nUG Programmes\nScience\nLanguage\nCommerce\nHumanities\nManagement\nContact Us\nNMKRV College\n45/1, 22nd Cross,\nJayanagar, III Block\nBengaluru-560011\nKarnataka, India\n+91 – 80 – 69018900/901\ncontact@nmkrv.rvei.edu.in\nCopyright © Rashtreeya Sikshana Samithi Trust\nDesigned by Department of Alumni Affairs & Communication",
+    "sections": [
+      {
+        "heading": "Document content",
+        "heading_level": 0,
+        "heading_path": [],
+        "section_id": "section-1",
+        "text_blocks": [
+          "Skip to content",
+          "Menu",
+          "Menu",
+          "Home » Infrastructure"
+        ]
+      },
+      {
+        "heading": "INFRASTRUCTURE",
+        "heading_level": 2,
+        "heading_path": [
+          "INFRASTRUCTURE"
+        ],
+        "section_id": "section-2",
+        "text_blocks": [
+          "All CampusCanteenInfrastructure"
+        ]
+      },
+      {
+        "heading": "Explore",
+        "heading_level": 2,
+        "heading_path": [
+          "Explore"
+        ],
+        "section_id": "section-3",
+        "text_blocks": [
+          "About Us",
+          "Research",
+          "Placements",
+          "Terms & conditions"
+        ]
+      },
+      {
+        "heading": "UG Programmes",
+        "heading_level": 2,
+        "heading_path": [
+          "UG Programmes"
+        ],
+        "section_id": "section-4",
+        "text_blocks": [
+          "Science",
+          "Language",
+          "Commerce",
+          "Humanities",
+          "Management"
+        ]
+      },
+      {
+        "heading": "CBCS",
+        "heading_level": 2,
+        "heading_path": [
+          "CBCS"
+        ],
+        "section_id": "section-5",
+        "text_blocks": [
+          "PG Programmes",
+          "Doctoral Degree",
+          "B.Ed Integrated Course"
+        ]
+      },
+      {
+        "heading": "Contact Us",
+        "heading_level": 2,
+        "heading_path": [
+          "Contact Us"
+        ],
+        "section_id": "section-6",
+        "text_blocks": [
+          "NMKRV College",
+          "45/1, 22nd Cross,",
+          "Jayanagar, III Block",
+          "Bengaluru-560011",
+          "Karnataka, India",
+          "+91 – 80 – 69018900/901",
+          "contact@nmkrv.rvei.edu.in"
+        ]
+      },
+      {
+        "heading": "Follow us",
+        "heading_level": 2,
+        "heading_path": [
+          "Follow us"
+        ],
+        "section_id": "section-7",
+        "text_blocks": [
+          "Facebook",
+          "Instagram",
+          "Linkedin",
+          "Twitter",
+          "Copyright © Rashtreeya Sikshana Samithi Trust"
+        ]
+      },
+      {
+        "heading": "Designed by Department of Alumni Affairs & Communication",
+        "heading_level": 6,
+        "heading_path": [
+          "Follow us",
+          "Designed by Department of Alumni Affairs & Communication"
+        ],
+        "section_id": "section-8",
+        "text_blocks": []
+      },
+      {
+        "heading": "Explore",
+        "heading_level": 2,
+        "heading_path": [
+          "Explore"
+        ],
+        "section_id": "section-9",
+        "text_blocks": [
+          "About Us",
+          "Research",
+          "Placements",
+          "Terms & conditions"
+        ]
+      },
+      {
+        "heading": "CBCS",
+        "heading_level": 2,
+        "heading_path": [
+          "CBCS"
+        ],
+        "section_id": "section-10",
+        "text_blocks": [
+          "PG Programmes",
+          "Doctoral Degree",
+          "B.Ed Integrated Course"
+        ]
+      },
+      {
+        "heading": "Follow us",
+        "heading_level": 2,
+        "heading_path": [
+          "Follow us"
+        ],
+        "section_id": "section-11",
+        "text_blocks": [
+          "Facebook",
+          "Instagram",
+          "Linkedin",
+          "Twitter"
+        ]
+      },
+      {
+        "heading": "UG Programmes",
+        "heading_level": 2,
+        "heading_path": [
+          "UG Programmes"
+        ],
+        "section_id": "section-12",
+        "text_blocks": [
+          "Science",
+          "Language",
+          "Commerce",
+          "Humanities",
+          "Management"
+        ]
+      },
+      {
+        "heading": "Contact Us",
+        "heading_level": 2,
+        "heading_path": [
+          "Contact Us"
+        ],
+        "section_id": "section-13",
+        "text_blocks": [
+          "NMKRV College",
+          "45/1, 22nd Cross,",
+          "Jayanagar, III Block",
+          "Bengaluru-560011",
+          "Karnataka, India",
+          "+91 – 80 – 69018900/901",
+          "contact@nmkrv.rvei.edu.in",
+          "Copyright © Rashtreeya Sikshana Samithi Trust"
+        ]
+      },
+      {
+        "heading": "Designed by Department of Alumni Affairs & Communication",
+        "heading_level": 6,
+        "heading_path": [
+          "Contact Us",
+          "Designed by Department of Alumni Affairs & Communication"
+        ],
+        "section_id": "section-14",
+        "text_blocks": []
+      }
+    ],
+    "tables": [],
+    "title": "Infrastructure -",
+    "warnings": [
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'button' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 13 script/style/navigation or hidden 'i' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 3 script/style/navigation or hidden 'nav' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 60 script/style/navigation or hidden 'script' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 10 script/style/navigation or hidden 'style' element(s)."
+      }
+    ]
+  },
+  "extractor_version": "html_pdf_extractor_v1.0.0",
+  "interpretation_limitations": [
+    "This artifact contains extracted source text and layout only.",
+    "It does not verify infrastructure, approve a source, create candidates, or infer relationships."
+  ],
+  "provenance": {
+    "batch_id": "step3-admin-20261203",
+    "cached_content_sha256": "97b86eae6e2ac1d96a913f5d03bcde647438220695f47f93ce9f35cf872613ec",
+    "campus_id": 72,
+    "college_directory_id": 20,
+    "content_type": "text/html",
+    "final_url": "https://nmkrv.edu.in/infrastructure/",
+    "institution_name": "NMKRV College for Women",
+    "original_document_filename": "infrastructure.html",
+    "source_registry_record_id": "src_956278210ebb1ba064f95c0f",
+    "source_url": "https://nmkrv.edu.in/infrastructure/"
+  },
+  "schema_version": "batch_extraction_observation_v1",
+  "status": "succeeded"
+}

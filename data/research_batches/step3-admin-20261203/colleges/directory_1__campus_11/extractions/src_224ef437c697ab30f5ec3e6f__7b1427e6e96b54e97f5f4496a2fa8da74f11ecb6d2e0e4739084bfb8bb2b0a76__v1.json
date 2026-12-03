@@ -1,0 +1,297 @@
+{
+  "artifact_path": "colleges/directory_1__campus_11/extractions/src_224ef437c697ab30f5ec3e6f__7b1427e6e96b54e97f5f4496a2fa8da74f11ecb6d2e0e4739084bfb8bb2b0a76__v1.json",
+  "attempt_history": [
+    {
+      "attempted_at": "2026-12-03T07:29:30.443432Z",
+      "content_sha256": "7b1427e6e96b54e97f5f4496a2fa8da74f11ecb6d2e0e4739084bfb8bb2b0a76",
+      "error_codes": [],
+      "extractor_version": "html_pdf_extractor_v1.0.0",
+      "status": "succeeded"
+    }
+  ],
+  "errors": [],
+  "extracted_at": "2026-12-03T07:29:30.443432Z",
+  "extraction": {
+    "document_type": "html",
+    "errors": [],
+    "page_text": "Ranking and Affiliations\nAdmissions\nAdmission Portal\nAdmission Procedure\nCourses & Eligibility\nAdmission Enquiry\nAdmission Form 2025 - 2026\nFees Structure 2026 - 2027\nHand Book 2026 - 2027\nCareers\nConference-2026\nLanguageEnglishहिन्दीಕನ್ನಡ\nHome\nAbout Us\nTrust\nInstitute\nGovernance\nAcademics\nUnder Graduate Courses – UG\nArtificial Intelligence and Machine Learning\nBiotechnology\nChemistry\nCivil Engineering\nComputer Science & Engineering (Data Science)\nComputer Science & Engineering\nCSE (IOT & Cybersecurity including Blockchain Technology)\nElectrical & Electronics Engineering\nElectronics & Communication Engineering\nElectronics And Computer Engineering\nElectronics & Telecommunication Engineering\nInformation Science & Engineering\nMathematics\nMechanical Engineering\nPhysics\nPhysical Education & Sports\nRobotics and Artificial Intelligence\nPost Graduate Courses – PG\nMBA\nMCA\nM.Tech Computer Integrated Manufacturing\nM.Tech in Robotics and Artificial Intelligence\nM.Tech in Electronics and Communication Engineering\nM.Tech in Biotechnology & Biochemical Engg\nM.Tech In Construction Technology\nAcademic Calendar\nPlacement\nCampuslife\nAICTE Sir MVIT IDEA Lab\nMembers of the AICTE IDEA LAB\nFacilities\nClubs and Student Activities\nKalakausthubha\nSusamskriti\nKalanjali\nSutantra\nE-CELL\nHackathons\nProfessional Society\nNPTEL Chapter Of SIRMVIT\nASME Student Chapter\nCSI Student Chapter\nISTE Sir MVIT Chapter\nNSS\nGallery\nResearch\nUsefullinks\nCollege Publications\nBrindavana\nE-Newsletter\nMedia\nResearch and Innovation\nKalanjali\nAlumini In Media\nInternational Conference 2020\nPrathishtapana puja mahotsava\nMentor-Mentee System\nHigher Studies After Engineering\nERP Login\nAlumni\nContact Us\nContact Us At\nKrishnadevaraya Nagar, Hunasamaranahalli, Off International Airport Road, Bengaluru – 562 157\nPhone: 080-28467248, 080-28477024, 080-28477025, 080-28477026\nEmail: info@sirmvit.edu\nManaged By\nSri Krishnadevaraya Educational Trust\n#16, Ballari Road, Sadashivanagar, Bengaluru – 560 080\nPhone: 080-23606999 / 23613443 / 23601370 / 23601340\nEmail: admissions@sriket.org\nIMPORTANT LINKS\nAdmissions\nAnti – Ragging Policy\nPrevention of Sexual Harassment\nGIGW WAI\nGrievance Redressal\nFit India Challenge at SIR MVIT\nಮಾತೃಭಾಷಾ ದಿವಸ – EK BHARAT SHRESHTHA BHARAT\nCelebration of India’s 75 Years of Independence At SIRMVIT\nConsensual-Agreement\nSTUDENT HELP\nOnline Fees Payment\nUniversity Exam Schedule\nState Scholarship Portal\nNational Scholarship Portal\nAICTE\nAICTE Scholarship/Fellowship Schemes\nOUR INSTITUTIONS\nSri Krishnadevaraya Educational Trust\nKrishnadevaraya College Of Dental Sciences & Hospital\nSir M V School Of Architecture\nCONTACT\nSir M Visvesvaraya Institute of Technology, Krishnadevaraya Nagar, Hunasamaranahalli, International Airport Road, Bangalore - 562157\nPhone : (+91) 080-28467248, 28477024\n080 28477024, 080 28477025, 080 28477026, 080 28467248, 080 28467081\nFax : 080-28467081\nEmail : info@sirmvit.edu\nApply For Admission!\nCopyright 2026. All Rights Reserved. Designed by Outer Circle\nSearch\nDesign and Developed by KodeForest @ All Rights Reserved by KodeForest\nUniversity of Education\nSed ut imperdiet nisi. Proin condimen nunc Etiam pharetra, erat sed fermentu\n+ (54) 456 789 4569\nP.O.Box 15468, New York City, USA\nuoe@education.com\nContact Us Now and Get Started",
+    "sections": [
+      {
+        "heading": "Document content",
+        "heading_level": 0,
+        "heading_path": [],
+        "section_id": "section-1",
+        "text_blocks": [
+          "Ranking and Affiliations",
+          "Admissions",
+          "Admission Portal",
+          "Admission Procedure",
+          "Courses & Eligibility",
+          "Admission Enquiry",
+          "Admission Form 2025 - 2026",
+          "Fees Structure 2026 - 2027",
+          "Hand Book 2026 - 2027",
+          "Careers",
+          "Conference-2026",
+          "LanguageEnglishहिन्दीಕನ್ನಡ",
+          "Home",
+          "About Us",
+          "Trust",
+          "Institute",
+          "Governance",
+          "Academics",
+          "Under Graduate Courses – UG",
+          "Artificial Intelligence and Machine Learning",
+          "Biotechnology",
+          "Chemistry",
+          "Civil Engineering",
+          "Computer Science & Engineering (Data Science)",
+          "Computer Science & Engineering",
+          "CSE (IOT & Cybersecurity including Blockchain Technology)",
+          "Electrical & Electronics Engineering",
+          "Electronics & Communication Engineering",
+          "Electronics And Computer Engineering",
+          "Electronics & Telecommunication Engineering",
+          "Information Science & Engineering",
+          "Mathematics",
+          "Mechanical Engineering",
+          "Physics",
+          "Physical Education & Sports",
+          "Robotics and Artificial Intelligence",
+          "Post Graduate Courses – PG",
+          "MBA",
+          "MCA",
+          "M.Tech Computer Integrated Manufacturing",
+          "M.Tech in Robotics and Artificial Intelligence",
+          "M.Tech in Electronics and Communication Engineering",
+          "M.Tech in Biotechnology & Biochemical Engg",
+          "M.Tech In Construction Technology",
+          "Academic Calendar",
+          "Placement",
+          "Campuslife",
+          "AICTE Sir MVIT IDEA Lab",
+          "Members of the AICTE IDEA LAB",
+          "Facilities",
+          "Clubs and Student Activities",
+          "Kalakausthubha",
+          "Susamskriti",
+          "Kalanjali",
+          "Sutantra",
+          "E-CELL",
+          "Hackathons",
+          "Professional Society",
+          "NPTEL Chapter Of SIRMVIT",
+          "ASME Student Chapter",
+          "CSI Student Chapter",
+          "ISTE Sir MVIT Chapter",
+          "NSS",
+          "Gallery",
+          "Research",
+          "Usefullinks",
+          "College Publications",
+          "Brindavana",
+          "E-Newsletter",
+          "Media",
+          "Research and Innovation",
+          "Kalanjali",
+          "Alumini In Media",
+          "International Conference 2020",
+          "Prathishtapana puja mahotsava",
+          "Mentor-Mentee System",
+          "Higher Studies After Engineering",
+          "ERP Login",
+          "Alumni"
+        ]
+      },
+      {
+        "heading": "Contact Us",
+        "heading_level": 3,
+        "heading_path": [
+          "Contact Us"
+        ],
+        "section_id": "section-2",
+        "text_blocks": []
+      },
+      {
+        "heading": "Contact Us At",
+        "heading_level": 5,
+        "heading_path": [
+          "Contact Us",
+          "Contact Us At"
+        ],
+        "section_id": "section-3",
+        "text_blocks": [
+          "Krishnadevaraya Nagar, Hunasamaranahalli, Off International Airport Road, Bengaluru – 562 157",
+          "Phone: 080-28467248, 080-28477024, 080-28477025, 080-28477026",
+          "Email: info@sirmvit.edu"
+        ]
+      },
+      {
+        "heading": "Managed By",
+        "heading_level": 5,
+        "heading_path": [
+          "Contact Us",
+          "Managed By"
+        ],
+        "section_id": "section-4",
+        "text_blocks": [
+          "Sri Krishnadevaraya Educational Trust",
+          "#16, Ballari Road, Sadashivanagar, Bengaluru – 560 080",
+          "Phone: 080-23606999 / 23613443 / 23601370 / 23601340",
+          "Email: admissions@sriket.org"
+        ]
+      },
+      {
+        "heading": "IMPORTANT LINKS",
+        "heading_level": 5,
+        "heading_path": [
+          "Contact Us",
+          "IMPORTANT LINKS"
+        ],
+        "section_id": "section-5",
+        "text_blocks": [
+          "Admissions",
+          "Anti – Ragging Policy",
+          "Prevention of Sexual Harassment",
+          "GIGW WAI",
+          "Grievance Redressal",
+          "Fit India Challenge at SIR MVIT",
+          "ಮಾತೃಭಾಷಾ ದಿವಸ – EK BHARAT SHRESHTHA BHARAT",
+          "Celebration of India’s 75 Years of Independence At SIRMVIT",
+          "Consensual-Agreement"
+        ]
+      },
+      {
+        "heading": "STUDENT HELP",
+        "heading_level": 5,
+        "heading_path": [
+          "Contact Us",
+          "STUDENT HELP"
+        ],
+        "section_id": "section-6",
+        "text_blocks": [
+          "Online Fees Payment",
+          "University Exam Schedule",
+          "State Scholarship Portal",
+          "National Scholarship Portal",
+          "AICTE",
+          "AICTE Scholarship/Fellowship Schemes"
+        ]
+      },
+      {
+        "heading": "OUR INSTITUTIONS",
+        "heading_level": 5,
+        "heading_path": [
+          "Contact Us",
+          "OUR INSTITUTIONS"
+        ],
+        "section_id": "section-7",
+        "text_blocks": [
+          "Sri Krishnadevaraya Educational Trust",
+          "Krishnadevaraya College Of Dental Sciences & Hospital",
+          "Sir M V School Of Architecture"
+        ]
+      },
+      {
+        "heading": "CONTACT",
+        "heading_level": 5,
+        "heading_path": [
+          "Contact Us",
+          "CONTACT"
+        ],
+        "section_id": "section-8",
+        "text_blocks": [
+          "Sir M Visvesvaraya Institute of Technology, Krishnadevaraya Nagar, Hunasamaranahalli, International Airport Road, Bangalore - 562157",
+          "Phone : (+91) 080-28467248, 28477024",
+          "080 28477024, 080 28477025, 080 28477026, 080 28467248, 080 28467081",
+          "Fax : 080-28467081",
+          "Email : info@sirmvit.edu",
+          "Apply For Admission!",
+          "Copyright 2026. All Rights Reserved. Designed by Outer Circle"
+        ]
+      },
+      {
+        "heading": "Search",
+        "heading_level": 2,
+        "heading_path": [
+          "Search"
+        ],
+        "section_id": "section-9",
+        "text_blocks": [
+          "Design and Developed by KodeForest @ All Rights Reserved by KodeForest"
+        ]
+      },
+      {
+        "heading": "University of Education",
+        "heading_level": 6,
+        "heading_path": [
+          "Search",
+          "University of Education"
+        ],
+        "section_id": "section-10",
+        "text_blocks": [
+          "Sed ut imperdiet nisi. Proin condimen nunc Etiam pharetra, erat sed fermentu",
+          "+ (54) 456 789 4569",
+          "P.O.Box 15468, New York City, USA",
+          "uoe@education.com",
+          "Contact Us Now and Get Started"
+        ]
+      }
+    ],
+    "tables": [],
+    "title": "Contact Us – Sir M Visvesvaraya Institute Of Technology",
+    "warnings": [
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 2 script/style/navigation or hidden 'button' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 3 script/style/navigation or hidden 'form' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'iframe' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'nav' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'noscript' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 76 script/style/navigation or hidden 'script' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'span' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 12 script/style/navigation or hidden 'style' element(s)."
+      }
+    ]
+  },
+  "extractor_version": "html_pdf_extractor_v1.0.0",
+  "interpretation_limitations": [
+    "This artifact contains extracted source text and layout only.",
+    "It does not verify infrastructure, approve a source, create candidates, or infer relationships."
+  ],
+  "provenance": {
+    "batch_id": "step3-admin-20261203",
+    "cached_content_sha256": "7b1427e6e96b54e97f5f4496a2fa8da74f11ecb6d2e0e4739084bfb8bb2b0a76",
+    "campus_id": 11,
+    "college_directory_id": 1,
+    "content_type": "text/html",
+    "final_url": "https://www.sirmvit.edu/contact-us/",
+    "institution_name": "Sir M. Visvesvaraya Institute of Technology (Sir MVIT)",
+    "original_document_filename": "contact-us.html",
+    "source_registry_record_id": "src_224ef437c697ab30f5ec3e6f",
+    "source_url": "https://www.sirmvit.edu/contact-us/"
+  },
+  "schema_version": "batch_extraction_observation_v1",
+  "status": "succeeded"
+}

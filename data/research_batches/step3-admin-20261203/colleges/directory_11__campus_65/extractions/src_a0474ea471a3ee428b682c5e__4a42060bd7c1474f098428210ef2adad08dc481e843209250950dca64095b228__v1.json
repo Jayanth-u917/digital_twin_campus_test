@@ -1,0 +1,413 @@
+{
+  "artifact_path": "colleges/directory_11__campus_65/extractions/src_a0474ea471a3ee428b682c5e__4a42060bd7c1474f098428210ef2adad08dc481e843209250950dca64095b228__v1.json",
+  "attempt_history": [
+    {
+      "attempted_at": "2026-12-03T07:32:00.293030Z",
+      "content_sha256": "4a42060bd7c1474f098428210ef2adad08dc481e843209250950dca64095b228",
+      "error_codes": [],
+      "extractor_version": "html_pdf_extractor_v1.0.0",
+      "status": "succeeded"
+    }
+  ],
+  "errors": [],
+  "extracted_at": "2026-12-03T07:32:00.293030Z",
+  "extraction": {
+    "document_type": "html",
+    "errors": [],
+    "page_text": "Skip to content\n+91-98805 34935\n+91-80-6629-7777\nLatest News\nSEE Timetable 2026-27 for the Special Examination (ODE) is announced Click Here | Smart Horizon:Grand Finale Winners View Results | BE II Semester Results Announced | NHCE – AICTE IDEA LAB has been ranked 1st position for March – June 2026 as per AICTE IDEA LAB Leadership Norms. This is another feather in NHCE’s cap. | Admissions Open (CET Code: E099)\nAdmission Enquiry\nAdmission Form\nBrochure\nAdmission Hotline\nAbout Us\nWe stand by what we have committed to and continue to strive in pursuit of excellence\nNew Horizon College of Engineering is an autonomous institution permanently affiliated with Visvesvaraya Technological University (VTU) and approved by the All India Council for Technical Education (AICTE) as well as the University Grants Commission (UGC). It is accredited by NAAC with an ‘A’ grade and by the National Board of Accreditation (NBA). The college is located in the heart of India’s IT capital, Bangalore. The campus is surrounded by multinational corporations.\nRead More\nYEARS OF EXCELLENCE\n0\nFACULTY\n0 +\nSTUDENTS\n0 +\nPATENTS FILED\n0 +\nRESEARCH PAPERS\n0 +\n360 Degree View of NHCE Campus\nThe College Campus is set amidst halcyon surroundings, enveloped by fresh air and greenery on the outer ring road of Bangalore, away from the hustle and bustle of the city.\nVIEW CAMPUS\nCampus Tour\nNHCE has an impressive history of providing innovative education, with a vision and mission to impart holistic education to all its students\nAutonomous College Permanently Affiliated to VTU\nApproved by AICTE & UGC\nAccredited by NBA\nAccredited by NAAC with 'A' Grade\nUndergraduatePrograms\nChoose a program to apply for admission\nExplore\nArtificial Intelligence & Machine Learning\nLearn More\nExplore\nComputer Science and Engineering\nLearn More\nExplore\nElectronics & Communication Engineering\nLearn More\nDive In\nElectrical & Electronics Engineering\nLearn More\nExplore\nMechanical Engineering\nLearn More\nDive In\nComputer Science & Engineering(Data Science)\nLearn More\nPostgraduatePrograms\nChoose a program to apply for admission\nExplore\nMaster of Computer Applications\nLearn More\nDive In\nMaster of Business Administration\nLearn More\nExplore\nM.Tech in Computer Science & Engineering\nLearn More\nOur Placement Partners\nLatest News\nSargam Fest 2026 Core…\nDivine Wish Fulfilled\nUDAAN – A Journey…\n+91-98805 34935\n+91-80-6629-7777\nNew Horizon Knowledge Park, Bellandur Main Road, Near Marathahalli, Bengaluru 560103\nFor admissions\nadmissionsnhce@newhorizonindia.edu\nFor others\nregistrar@newhorizonindia.edu\nNew Horizon College of Engineering is an Autonomous college permanently affiliated with Visvesvaraya Technological University (VTU).\nFacebook\nInstagram\nLinkedin\nYoutube\nQUICK LINKS\ne-Results\nAlumni\nNews\nBlog\nResearch\nOnline Payment – HDFC Bank\nOnline Payment – Indian Bank\nWeb Mail\nExamination\nCelebrity Diaries\nTransport\nGrievance Redressal\nSitemap\nToastMasters\nCollege Video\nAlumni Portal\nParent Portal\nNHTS - Help Desk\nUSEFUL LINKS\nIEEE NHCE Student Branch\nCSI – NHCE Student Branch\nISTE - Indian Society for Technical Education\nGift Portal\nHRMS Login\nInventory\nVenue Booking\nPrivacy Policy\n© New Horizon Educational Institution",
+    "sections": [
+      {
+        "heading": "Document content",
+        "heading_level": 0,
+        "heading_path": [],
+        "section_id": "section-1",
+        "text_blocks": [
+          "Skip to content",
+          "+91-98805 34935",
+          "+91-80-6629-7777",
+          "Latest News",
+          "SEE Timetable 2026-27 for the Special Examination (ODE) is announced Click Here | Smart Horizon:Grand Finale Winners View Results | BE II Semester Results Announced | NHCE – AICTE IDEA LAB has been ranked 1st position for March – June 2026 as per AICTE IDEA LAB Leadership Norms. This is another feather in NHCE’s cap. | Admissions Open (CET Code: E099)",
+          "Admission Enquiry",
+          "Admission Form",
+          "Brochure",
+          "Admission Hotline"
+        ]
+      },
+      {
+        "heading": "About Us",
+        "heading_level": 1,
+        "heading_path": [
+          "About Us"
+        ],
+        "section_id": "section-2",
+        "text_blocks": [
+          "We stand by what we have committed to and continue to strive in pursuit of excellence",
+          "New Horizon College of Engineering is an autonomous institution permanently affiliated with Visvesvaraya Technological University (VTU) and approved by the All India Council for Technical Education (AICTE) as well as the University Grants Commission (UGC). It is accredited by NAAC with an ‘A’ grade and by the National Board of Accreditation (NBA). The college is located in the heart of India’s IT capital, Bangalore. The campus is surrounded by multinational corporations.",
+          "Read More",
+          "YEARS OF EXCELLENCE",
+          "0",
+          "FACULTY",
+          "0 +",
+          "STUDENTS",
+          "0 +",
+          "PATENTS FILED",
+          "0 +",
+          "RESEARCH PAPERS",
+          "0 +"
+        ]
+      },
+      {
+        "heading": "360 Degree View of NHCE Campus",
+        "heading_level": 2,
+        "heading_path": [
+          "About Us",
+          "360 Degree View of NHCE Campus"
+        ],
+        "section_id": "section-3",
+        "text_blocks": [
+          "The College Campus is set amidst halcyon surroundings, enveloped by fresh air and greenery on the outer ring road of Bangalore, away from the hustle and bustle of the city.",
+          "VIEW CAMPUS"
+        ]
+      },
+      {
+        "heading": "Campus Tour",
+        "heading_level": 3,
+        "heading_path": [
+          "About Us",
+          "360 Degree View of NHCE Campus",
+          "Campus Tour"
+        ],
+        "section_id": "section-4",
+        "text_blocks": [
+          "NHCE has an impressive history of providing innovative education, with a vision and mission to impart holistic education to all its students",
+          "Autonomous College Permanently Affiliated to VTU",
+          "Approved by AICTE & UGC",
+          "Accredited by NBA",
+          "Accredited by NAAC with 'A' Grade"
+        ]
+      },
+      {
+        "heading": "UndergraduatePrograms",
+        "heading_level": 2,
+        "heading_path": [
+          "About Us",
+          "UndergraduatePrograms"
+        ],
+        "section_id": "section-5",
+        "text_blocks": [
+          "Choose a program to apply for admission",
+          "Explore"
+        ]
+      },
+      {
+        "heading": "Artificial Intelligence & Machine Learning",
+        "heading_level": 3,
+        "heading_path": [
+          "About Us",
+          "UndergraduatePrograms",
+          "Artificial Intelligence & Machine Learning"
+        ],
+        "section_id": "section-6",
+        "text_blocks": [
+          "Learn More",
+          "Explore"
+        ]
+      },
+      {
+        "heading": "Computer Science and Engineering",
+        "heading_level": 3,
+        "heading_path": [
+          "About Us",
+          "UndergraduatePrograms",
+          "Computer Science and Engineering"
+        ],
+        "section_id": "section-7",
+        "text_blocks": [
+          "Learn More",
+          "Explore"
+        ]
+      },
+      {
+        "heading": "Electronics & Communication Engineering",
+        "heading_level": 3,
+        "heading_path": [
+          "About Us",
+          "UndergraduatePrograms",
+          "Electronics & Communication Engineering"
+        ],
+        "section_id": "section-8",
+        "text_blocks": [
+          "Learn More",
+          "Dive In"
+        ]
+      },
+      {
+        "heading": "Electrical & Electronics Engineering",
+        "heading_level": 3,
+        "heading_path": [
+          "About Us",
+          "UndergraduatePrograms",
+          "Electrical & Electronics Engineering"
+        ],
+        "section_id": "section-9",
+        "text_blocks": [
+          "Learn More",
+          "Explore"
+        ]
+      },
+      {
+        "heading": "Mechanical Engineering",
+        "heading_level": 3,
+        "heading_path": [
+          "About Us",
+          "UndergraduatePrograms",
+          "Mechanical Engineering"
+        ],
+        "section_id": "section-10",
+        "text_blocks": [
+          "Learn More",
+          "Dive In"
+        ]
+      },
+      {
+        "heading": "Computer Science & Engineering(Data Science)",
+        "heading_level": 3,
+        "heading_path": [
+          "About Us",
+          "UndergraduatePrograms",
+          "Computer Science & Engineering(Data Science)"
+        ],
+        "section_id": "section-11",
+        "text_blocks": [
+          "Learn More"
+        ]
+      },
+      {
+        "heading": "PostgraduatePrograms",
+        "heading_level": 2,
+        "heading_path": [
+          "About Us",
+          "PostgraduatePrograms"
+        ],
+        "section_id": "section-12",
+        "text_blocks": [
+          "Choose a program to apply for admission",
+          "Explore"
+        ]
+      },
+      {
+        "heading": "Master of Computer Applications",
+        "heading_level": 3,
+        "heading_path": [
+          "About Us",
+          "PostgraduatePrograms",
+          "Master of Computer Applications"
+        ],
+        "section_id": "section-13",
+        "text_blocks": [
+          "Learn More",
+          "Dive In"
+        ]
+      },
+      {
+        "heading": "Master of Business Administration",
+        "heading_level": 3,
+        "heading_path": [
+          "About Us",
+          "PostgraduatePrograms",
+          "Master of Business Administration"
+        ],
+        "section_id": "section-14",
+        "text_blocks": [
+          "Learn More",
+          "Explore"
+        ]
+      },
+      {
+        "heading": "M.Tech in Computer Science & Engineering",
+        "heading_level": 3,
+        "heading_path": [
+          "About Us",
+          "PostgraduatePrograms",
+          "M.Tech in Computer Science & Engineering"
+        ],
+        "section_id": "section-15",
+        "text_blocks": [
+          "Learn More"
+        ]
+      },
+      {
+        "heading": "Our Placement Partners",
+        "heading_level": 4,
+        "heading_path": [
+          "About Us",
+          "PostgraduatePrograms",
+          "M.Tech in Computer Science & Engineering",
+          "Our Placement Partners"
+        ],
+        "section_id": "section-16",
+        "text_blocks": []
+      },
+      {
+        "heading": "Latest News",
+        "heading_level": 3,
+        "heading_path": [
+          "About Us",
+          "PostgraduatePrograms",
+          "Latest News"
+        ],
+        "section_id": "section-17",
+        "text_blocks": []
+      },
+      {
+        "heading": "Sargam Fest 2026 Core…",
+        "heading_level": 2,
+        "heading_path": [
+          "About Us",
+          "Sargam Fest 2026 Core…"
+        ],
+        "section_id": "section-18",
+        "text_blocks": []
+      },
+      {
+        "heading": "Divine Wish Fulfilled",
+        "heading_level": 2,
+        "heading_path": [
+          "About Us",
+          "Divine Wish Fulfilled"
+        ],
+        "section_id": "section-19",
+        "text_blocks": []
+      },
+      {
+        "heading": "UDAAN – A Journey…",
+        "heading_level": 2,
+        "heading_path": [
+          "About Us",
+          "UDAAN – A Journey…"
+        ],
+        "section_id": "section-20",
+        "text_blocks": [
+          "+91-98805 34935",
+          "+91-80-6629-7777",
+          "New Horizon Knowledge Park, Bellandur Main Road, Near Marathahalli, Bengaluru 560103",
+          "For admissions",
+          "admissionsnhce@newhorizonindia.edu",
+          "For others",
+          "registrar@newhorizonindia.edu",
+          "New Horizon College of Engineering is an Autonomous college permanently affiliated with Visvesvaraya Technological University (VTU).",
+          "Facebook",
+          "Instagram",
+          "Linkedin",
+          "Youtube"
+        ]
+      },
+      {
+        "heading": "QUICK LINKS",
+        "heading_level": 6,
+        "heading_path": [
+          "About Us",
+          "UDAAN – A Journey…",
+          "QUICK LINKS"
+        ],
+        "section_id": "section-21",
+        "text_blocks": [
+          "e-Results",
+          "Alumni",
+          "News",
+          "Blog",
+          "Research",
+          "Online Payment – HDFC Bank",
+          "Online Payment – Indian Bank",
+          "Web Mail",
+          "Examination",
+          "Celebrity Diaries",
+          "Transport",
+          "Grievance Redressal",
+          "Sitemap",
+          "ToastMasters",
+          "College Video",
+          "Alumni Portal",
+          "Parent Portal",
+          "NHTS - Help Desk"
+        ]
+      },
+      {
+        "heading": "USEFUL LINKS",
+        "heading_level": 6,
+        "heading_path": [
+          "About Us",
+          "UDAAN – A Journey…",
+          "USEFUL LINKS"
+        ],
+        "section_id": "section-22",
+        "text_blocks": [
+          "IEEE NHCE Student Branch",
+          "CSI – NHCE Student Branch",
+          "ISTE - Indian Society for Technical Education",
+          "Gift Portal",
+          "HRMS Login",
+          "Inventory",
+          "Venue Booking",
+          "Privacy Policy",
+          "© New Horizon Educational Institution"
+        ]
+      }
+    ],
+    "tables": [],
+    "title": "New Horizon College of Engineering, Bengaluru",
+    "warnings": [
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 4 script/style/navigation or hidden 'button' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'form' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 20 script/style/navigation or hidden 'i' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 3 script/style/navigation or hidden 'nav' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 3 script/style/navigation or hidden 'noscript' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 60 script/style/navigation or hidden 'script' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 10 script/style/navigation or hidden 'style' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 11 script/style/navigation or hidden 'svg' element(s)."
+      }
+    ]
+  },
+  "extractor_version": "html_pdf_extractor_v1.0.0",
+  "interpretation_limitations": [
+    "This artifact contains extracted source text and layout only.",
+    "It does not verify infrastructure, approve a source, create candidates, or infer relationships."
+  ],
+  "provenance": {
+    "batch_id": "step3-admin-20261203",
+    "cached_content_sha256": "4a42060bd7c1474f098428210ef2adad08dc481e843209250950dca64095b228",
+    "campus_id": 65,
+    "college_directory_id": 11,
+    "content_type": "text/html",
+    "final_url": "https://newhorizoncollegeofengineering.in/",
+    "institution_name": "New Horizon College of Engineering",
+    "original_document_filename": "document.html",
+    "source_registry_record_id": "src_a0474ea471a3ee428b682c5e",
+    "source_url": "https://newhorizoncollegeofengineering.in/"
+  },
+  "schema_version": "batch_extraction_observation_v1",
+  "status": "succeeded"
+}

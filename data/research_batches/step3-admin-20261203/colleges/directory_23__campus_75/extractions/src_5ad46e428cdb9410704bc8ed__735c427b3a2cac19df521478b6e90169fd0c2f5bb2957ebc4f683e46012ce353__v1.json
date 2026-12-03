@@ -1,0 +1,207 @@
+{
+  "artifact_path": "colleges/directory_23__campus_75/extractions/src_5ad46e428cdb9410704bc8ed__735c427b3a2cac19df521478b6e90169fd0c2f5bb2957ebc4f683e46012ce353__v1.json",
+  "attempt_history": [
+    {
+      "attempted_at": "2026-12-03T07:32:16.361860Z",
+      "content_sha256": "735c427b3a2cac19df521478b6e90169fd0c2f5bb2957ebc4f683e46012ce353",
+      "error_codes": [],
+      "extractor_version": "html_pdf_extractor_v1.0.0",
+      "status": "succeeded"
+    }
+  ],
+  "errors": [],
+  "extracted_at": "2026-12-03T07:32:16.361860Z",
+  "extraction": {
+    "document_type": "html",
+    "errors": [],
+    "page_text": "MES College of Arts, Commerce & Science\nAn Autonomous Institution Affiliated to Dr. Manmohan Singh Bengaluru City University\nApproved by AICTE & Accredited by NAAC with 'A' Grade\nCampus Infrastructure\nModern, inclusive, and purpose-built spaces designed to\nsupport academic excellence and holistic development.\nContents\nIntroduction\nLaboratories\nAuditorium and Seminar Hall\nClass Rooms\nWi-Fi Facility\nSports\nInclusivity and Accessibility\nGarden\nLibrary\nCommon Facilities\nGreen Campus\nMES College of Arts, Commerce & Science An Autonomous Institution Affiliated to Dr. Manmohan Singh Bengaluru City UniversityApproved by AICTE & Accredited by NAAC with 'A' Grade\nEmpowering students through quality\neducation and holistic development.\nBengaluru, Karnataka\n080-23341225\ncontact: mesdegreecollege@gmail.com\nQuick Links\nHome\nAbout Us\nCampus Life\nInfrastructure\nStudent Dashboard\nPlacement Cell\nContact Us\nAlumni\nAdmission\nUUCMS\nRegistration\nEdchemy\nAcademics\nPrograms Offered\nDepartments\nInfo & Policies\nRTI\nMOU\nIQAC\nMandatory Disclosures\nResearch\nDownloadables\nQuestion Paper Repo\nSyllabus\n2026 MES College. All rights reserved.",
+    "sections": [
+      {
+        "heading": "MES College of Arts, Commerce & Science",
+        "heading_level": 1,
+        "heading_path": [
+          "MES College of Arts, Commerce & Science"
+        ],
+        "section_id": "section-1",
+        "text_blocks": [
+          "An Autonomous Institution Affiliated to Dr. Manmohan Singh Bengaluru City University",
+          "Approved by AICTE & Accredited by NAAC with 'A' Grade"
+        ]
+      },
+      {
+        "heading": "Campus Infrastructure",
+        "heading_level": 1,
+        "heading_path": [
+          "Campus Infrastructure"
+        ],
+        "section_id": "section-2",
+        "text_blocks": [
+          "Modern, inclusive, and purpose-built spaces designed to",
+          "support academic excellence and holistic development."
+        ]
+      },
+      {
+        "heading": "Contents",
+        "heading_level": 2,
+        "heading_path": [
+          "Campus Infrastructure",
+          "Contents"
+        ],
+        "section_id": "section-3",
+        "text_blocks": [
+          "Introduction",
+          "Laboratories",
+          "Auditorium and Seminar Hall",
+          "Class Rooms",
+          "Wi-Fi Facility",
+          "Sports",
+          "Inclusivity and Accessibility",
+          "Garden",
+          "Library",
+          "Common Facilities",
+          "Green Campus"
+        ]
+      },
+      {
+        "heading": "MES College of Arts, Commerce & Science An Autonomous Institution Affiliated to Dr. Manmohan Singh Bengaluru City UniversityApproved by AICTE & Accredited by NAAC with 'A' Grade",
+        "heading_level": 2,
+        "heading_path": [
+          "Campus Infrastructure",
+          "MES College of Arts, Commerce & Science An Autonomous Institution Affiliated to Dr. Manmohan Singh Bengaluru City UniversityApproved by AICTE & Accredited by NAAC with 'A' Grade"
+        ],
+        "section_id": "section-4",
+        "text_blocks": [
+          "Empowering students through quality",
+          "education and holistic development.",
+          "Bengaluru, Karnataka",
+          "080-23341225",
+          "contact: mesdegreecollege@gmail.com"
+        ]
+      },
+      {
+        "heading": "Quick Links",
+        "heading_level": 3,
+        "heading_path": [
+          "Campus Infrastructure",
+          "MES College of Arts, Commerce & Science An Autonomous Institution Affiliated to Dr. Manmohan Singh Bengaluru City UniversityApproved by AICTE & Accredited by NAAC with 'A' Grade",
+          "Quick Links"
+        ],
+        "section_id": "section-5",
+        "text_blocks": [
+          "Home",
+          "About Us",
+          "Campus Life",
+          "Infrastructure",
+          "Student Dashboard",
+          "Placement Cell",
+          "Contact Us",
+          "Alumni"
+        ]
+      },
+      {
+        "heading": "Admission",
+        "heading_level": 3,
+        "heading_path": [
+          "Campus Infrastructure",
+          "MES College of Arts, Commerce & Science An Autonomous Institution Affiliated to Dr. Manmohan Singh Bengaluru City UniversityApproved by AICTE & Accredited by NAAC with 'A' Grade",
+          "Admission"
+        ],
+        "section_id": "section-6",
+        "text_blocks": [
+          "UUCMS",
+          "Registration",
+          "Edchemy"
+        ]
+      },
+      {
+        "heading": "Academics",
+        "heading_level": 3,
+        "heading_path": [
+          "Campus Infrastructure",
+          "MES College of Arts, Commerce & Science An Autonomous Institution Affiliated to Dr. Manmohan Singh Bengaluru City UniversityApproved by AICTE & Accredited by NAAC with 'A' Grade",
+          "Academics"
+        ],
+        "section_id": "section-7",
+        "text_blocks": [
+          "Programs Offered",
+          "Departments"
+        ]
+      },
+      {
+        "heading": "Info & Policies",
+        "heading_level": 3,
+        "heading_path": [
+          "Campus Infrastructure",
+          "MES College of Arts, Commerce & Science An Autonomous Institution Affiliated to Dr. Manmohan Singh Bengaluru City UniversityApproved by AICTE & Accredited by NAAC with 'A' Grade",
+          "Info & Policies"
+        ],
+        "section_id": "section-8",
+        "text_blocks": [
+          "RTI",
+          "MOU",
+          "IQAC",
+          "Mandatory Disclosures",
+          "Research"
+        ]
+      },
+      {
+        "heading": "Downloadables",
+        "heading_level": 3,
+        "heading_path": [
+          "Campus Infrastructure",
+          "MES College of Arts, Commerce & Science An Autonomous Institution Affiliated to Dr. Manmohan Singh Bengaluru City UniversityApproved by AICTE & Accredited by NAAC with 'A' Grade",
+          "Downloadables"
+        ],
+        "section_id": "section-9",
+        "text_blocks": [
+          "Question Paper Repo",
+          "Syllabus",
+          "2026 MES College. All rights reserved."
+        ]
+      }
+    ],
+    "tables": [],
+    "title": "",
+    "warnings": [
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 3 script/style/navigation or hidden 'button' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'div' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'nav' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 30 script/style/navigation or hidden 'script' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 14 script/style/navigation or hidden 'svg' element(s)."
+      }
+    ]
+  },
+  "extractor_version": "html_pdf_extractor_v1.0.0",
+  "interpretation_limitations": [
+    "This artifact contains extracted source text and layout only.",
+    "It does not verify infrastructure, approve a source, create candidates, or infer relationships."
+  ],
+  "provenance": {
+    "batch_id": "step3-admin-20261203",
+    "cached_content_sha256": "735c427b3a2cac19df521478b6e90169fd0c2f5bb2957ebc4f683e46012ce353",
+    "campus_id": 75,
+    "college_directory_id": 23,
+    "content_type": "text/html",
+    "final_url": "https://www.mesacs.in/infrastructure/introduction",
+    "institution_name": "MES College",
+    "original_document_filename": "introduction.html",
+    "source_registry_record_id": "src_5ad46e428cdb9410704bc8ed",
+    "source_url": "https://www.mesacs.in/infrastructure/introduction"
+  },
+  "schema_version": "batch_extraction_observation_v1",
+  "status": "succeeded"
+}

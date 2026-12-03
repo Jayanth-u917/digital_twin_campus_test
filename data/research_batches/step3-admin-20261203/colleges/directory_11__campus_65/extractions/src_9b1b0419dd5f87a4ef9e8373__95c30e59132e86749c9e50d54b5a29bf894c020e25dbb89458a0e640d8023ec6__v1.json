@@ -1,0 +1,966 @@
+{
+  "artifact_path": "colleges/directory_11__campus_65/extractions/src_9b1b0419dd5f87a4ef9e8373__95c30e59132e86749c9e50d54b5a29bf894c020e25dbb89458a0e640d8023ec6__v1.json",
+  "attempt_history": [
+    {
+      "attempted_at": "2026-12-03T07:32:00.724791Z",
+      "content_sha256": "95c30e59132e86749c9e50d54b5a29bf894c020e25dbb89458a0e640d8023ec6",
+      "error_codes": [],
+      "extractor_version": "html_pdf_extractor_v1.0.0",
+      "status": "succeeded"
+    }
+  ],
+  "errors": [],
+  "extracted_at": "2026-12-03T07:32:00.724791Z",
+  "extraction": {
+    "document_type": "html",
+    "errors": [],
+    "page_text": "Skip to content\n+91-80-6629-7777\n+91-9880534635\nadmissionsnhce@newhorizonindia.edu\nLecture Videos\nEvents\nNews\nINFRASTRUCTURE\nElectronics and Communication domain is a key player in research and one of the most needed globalized industries. The demand for electronics hardware development and commercialization of the product is expected to reach its peak. In order to progressively increase the value addition in electronic product development, a sustained R&D programme in the electronics and communication sector is essential for the use of the faculty members and student community.\nIn order to promote a vibrant and sustainable environment for Research and Development, latest domains are identified as the respective divisions under the Group listed below.\nDivisions under ECE-R&D:\n• Semiconductor Technologies\n• IoT based Embedded systems\n• Next Generation Communication Systems\n• RF Power and Energy Systems\n• Advanced Signal/Image processing\nHighlight of ECE Laboratory Facilities\nDomain | HardwareDescription | Software Used | Description\nSemiconductor Technologies | Spartan 6 (Xilinx FPGA Kit) | Xilinx | Version 12.1\nXilinx Spartan 3E Kit Bays 2 100k | Xilinx | Version 14.1\nNA | Cadence | Students Bundle -3\nIoT Based Embedded Systems | ARM Development Board & Launch Pad | Keil µVision 3/5 | Version- 3 & 5\nMSP430 Development Board | Keil µVision 3/5 | Version- 3 & 5\nCortex M4 Kit | Keil µVision 3/5 | Version- 3 & 5\nMSP 430 Launch Pad | Keil µVision 3/5 | Version- 3 & 5\n8051 Microcontroller Board/ Interfacing modules | Keil µVision 3/5 | Version- 3 & 5\n8086 Micro-Processor Kit | MASM | 6.11\nEnergy Systems | Converter modules, Triggering Modules, Isolation Transformers ,Power Scope, Power Meter 150W | MATLAB | Version – 2019a\nInduction Motor, BLDC Motor, DC motor and stepper motors | Design Spark | PCB Design\n325Wpk Solar panel (16Nos.) | NA | NA\n5KW Solar Hybrid Inverter | NA | NA\nSolar Tubular Battery(4Nos.) | NA | NA\nAdvance Signal and Image Processing | TMS320C6713 DSP Training kit | Code Composer Studio | Version 5.5\nTMS320C6748 DSP Training kit | Code Composer Studio | Version 5.5\nNext Generation Communication Systems | Spectrum Analyser-6Ghz | SignalVu-PC™ | NA\nFunction Generator-20MHz, Digital Storage Oscilloscope 50MHz ,LCR Meter | NA | NA\nAdvanced Fiber Optics Communication Trainer Kit, QPSK &DPSK Modulation & Demodulation Kit | Pspice–ORCAD | Version 9.1/17.2 lite\nData Communication Trainer Set | NA | NA\nLAN Trainer Set | NA | NA\nTCP/IP Trainer Kit | NA | NA\nClass Rooms\nClass Rooms\nFaculty Rooms\nLaboratories\nSafety Measure\n+91-98805 34935\n+91-80-6629-7777\nNew Horizon Knowledge Park, Bellandur Main Rd, Near Marathahalli, Bengaluru 560103\nadmissionsnhce@newhorizonindia.edu\nNew Horizon College of Engineering is an Autonomous college affiliated to Visvesvaraya Technological University(VTU).\nFacebook\nInstagram\nLinkedin\nYoutube\nQUICK LINKS\nPlacements\nAccolades\nOnline Payment\nNews\nResearch\nCelebrity Diaries\nSitemap\nPrivacy Policy\nUSEFUL LINKS\nWeb Mail\nAdmissions\nPrograms\nIndustry Institute Interaction Cell\nIEEE NHCE Student Branch\nCSI – NHCE Student Branch\n© New Horizon Educational Institution",
+    "sections": [
+      {
+        "heading": "Document content",
+        "heading_level": 0,
+        "heading_path": [],
+        "section_id": "section-1",
+        "text_blocks": [
+          "Skip to content",
+          "+91-80-6629-7777",
+          "+91-9880534635",
+          "admissionsnhce@newhorizonindia.edu",
+          "Lecture Videos",
+          "Events",
+          "News"
+        ]
+      },
+      {
+        "heading": "INFRASTRUCTURE",
+        "heading_level": 1,
+        "heading_path": [
+          "INFRASTRUCTURE"
+        ],
+        "section_id": "section-2",
+        "text_blocks": [
+          "Electronics and Communication domain is a key player in research and one of the most needed globalized industries. The demand for electronics hardware development and commercialization of the product is expected to reach its peak. In order to progressively increase the value addition in electronic product development, a sustained R&D programme in the electronics and communication sector is essential for the use of the faculty members and student community.",
+          "In order to promote a vibrant and sustainable environment for Research and Development, latest domains are identified as the respective divisions under the Group listed below.",
+          "Divisions under ECE-R&D:",
+          "• Semiconductor Technologies",
+          "• IoT based Embedded systems",
+          "• Next Generation Communication Systems",
+          "• RF Power and Energy Systems",
+          "• Advanced Signal/Image processing"
+        ]
+      },
+      {
+        "heading": "Highlight of ECE Laboratory Facilities",
+        "heading_level": 4,
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Highlight of ECE Laboratory Facilities"
+        ],
+        "section_id": "section-3",
+        "text_blocks": [
+          "Domain | HardwareDescription | Software Used | Description",
+          "Semiconductor Technologies | Spartan 6 (Xilinx FPGA Kit) | Xilinx | Version 12.1",
+          "Xilinx Spartan 3E Kit Bays 2 100k | Xilinx | Version 14.1",
+          "NA | Cadence | Students Bundle -3",
+          "IoT Based Embedded Systems | ARM Development Board & Launch Pad | Keil µVision 3/5 | Version- 3 & 5",
+          "MSP430 Development Board | Keil µVision 3/5 | Version- 3 & 5",
+          "Cortex M4 Kit | Keil µVision 3/5 | Version- 3 & 5",
+          "MSP 430 Launch Pad | Keil µVision 3/5 | Version- 3 & 5",
+          "8051 Microcontroller Board/ Interfacing modules | Keil µVision 3/5 | Version- 3 & 5",
+          "8086 Micro-Processor Kit | MASM | 6.11",
+          "Energy Systems | Converter modules, Triggering Modules, Isolation Transformers ,Power Scope, Power Meter 150W | MATLAB | Version – 2019a",
+          "Induction Motor, BLDC Motor, DC motor and stepper motors | Design Spark | PCB Design",
+          "325Wpk Solar panel (16Nos.) | NA | NA",
+          "5KW Solar Hybrid Inverter | NA | NA",
+          "Solar Tubular Battery(4Nos.) | NA | NA",
+          "Advance Signal and Image Processing | TMS320C6713 DSP Training kit | Code Composer Studio | Version 5.5",
+          "TMS320C6748 DSP Training kit | Code Composer Studio | Version 5.5",
+          "Next Generation Communication Systems | Spectrum Analyser-6Ghz | SignalVu-PC™ | NA",
+          "Function Generator-20MHz, Digital Storage Oscilloscope 50MHz ,LCR Meter | NA | NA",
+          "Advanced Fiber Optics Communication Trainer Kit, QPSK &DPSK Modulation & Demodulation Kit | Pspice–ORCAD | Version 9.1/17.2 lite",
+          "Data Communication Trainer Set | NA | NA",
+          "LAN Trainer Set | NA | NA",
+          "TCP/IP Trainer Kit | NA | NA"
+        ]
+      },
+      {
+        "heading": "Class Rooms",
+        "heading_level": 2,
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Class Rooms"
+        ],
+        "section_id": "section-4",
+        "text_blocks": []
+      },
+      {
+        "heading": "Class Rooms",
+        "heading_level": 2,
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Class Rooms"
+        ],
+        "section_id": "section-5",
+        "text_blocks": []
+      },
+      {
+        "heading": "Faculty Rooms",
+        "heading_level": 2,
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Faculty Rooms"
+        ],
+        "section_id": "section-6",
+        "text_blocks": []
+      },
+      {
+        "heading": "Laboratories",
+        "heading_level": 2,
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Laboratories"
+        ],
+        "section_id": "section-7",
+        "text_blocks": []
+      },
+      {
+        "heading": "Safety Measure",
+        "heading_level": 2,
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Safety Measure"
+        ],
+        "section_id": "section-8",
+        "text_blocks": [
+          "+91-98805 34935",
+          "+91-80-6629-7777",
+          "New Horizon Knowledge Park, Bellandur Main Rd, Near Marathahalli, Bengaluru 560103",
+          "admissionsnhce@newhorizonindia.edu",
+          "New Horizon College of Engineering is an Autonomous college affiliated to Visvesvaraya Technological University(VTU).",
+          "Facebook",
+          "Instagram",
+          "Linkedin",
+          "Youtube"
+        ]
+      },
+      {
+        "heading": "QUICK LINKS",
+        "heading_level": 6,
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Safety Measure",
+          "QUICK LINKS"
+        ],
+        "section_id": "section-9",
+        "text_blocks": [
+          "Placements",
+          "Accolades",
+          "Online Payment",
+          "News",
+          "Research",
+          "Celebrity Diaries",
+          "Sitemap",
+          "Privacy Policy"
+        ]
+      },
+      {
+        "heading": "USEFUL LINKS",
+        "heading_level": 6,
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Safety Measure",
+          "USEFUL LINKS"
+        ],
+        "section_id": "section-10",
+        "text_blocks": [
+          "Web Mail",
+          "Admissions",
+          "Programs",
+          "Industry Institute Interaction Cell",
+          "IEEE NHCE Student Branch",
+          "CSI – NHCE Student Branch",
+          "© New Horizon Educational Institution"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "caption": null,
+        "headers": [],
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Highlight of ECE Laboratory Facilities"
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Domain"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "HardwareDescription"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Software Used"
+              },
+              {
+                "colspan": 1,
+                "column_index": 3,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Description"
+              }
+            ],
+            "row_number": 1
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 3,
+                "value": "Semiconductor Technologies"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Spartan 6 (Xilinx FPGA Kit)"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Xilinx"
+              },
+              {
+                "colspan": 1,
+                "column_index": 3,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Version 12.1"
+              }
+            ],
+            "row_number": 2
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Xilinx Spartan 3E Kit Bays 2 100k"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Xilinx"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Version 14.1"
+              }
+            ],
+            "row_number": 3
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "NA"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Cadence"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Students Bundle -3"
+              }
+            ],
+            "row_number": 4
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 6,
+                "value": "IoT Based Embedded Systems"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "ARM Development Board & Launch Pad"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Keil µVision 3/5"
+              },
+              {
+                "colspan": 1,
+                "column_index": 3,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Version- 3 & 5"
+              }
+            ],
+            "row_number": 5
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "MSP430 Development Board"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Keil µVision 3/5"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Version- 3 & 5"
+              }
+            ],
+            "row_number": 6
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Cortex M4 Kit"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Keil µVision 3/5"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Version- 3 & 5"
+              }
+            ],
+            "row_number": 7
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "MSP 430 Launch Pad"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Keil µVision 3/5"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Version- 3 & 5"
+              }
+            ],
+            "row_number": 8
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "8051 Microcontroller Board/ Interfacing modules"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Keil µVision 3/5"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Version- 3 & 5"
+              }
+            ],
+            "row_number": 9
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "8086 Micro-Processor Kit"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "MASM"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "6.11"
+              }
+            ],
+            "row_number": 10
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 5,
+                "value": "Energy Systems"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Converter modules, Triggering Modules, Isolation Transformers ,Power Scope, Power Meter 150W"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "MATLAB"
+              },
+              {
+                "colspan": 1,
+                "column_index": 3,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Version – 2019a"
+              }
+            ],
+            "row_number": 11
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Induction Motor, BLDC Motor, DC motor and stepper motors"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Design Spark"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "PCB Design"
+              }
+            ],
+            "row_number": 12
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "325Wpk Solar panel (16Nos.)"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "NA"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "NA"
+              }
+            ],
+            "row_number": 13
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "5KW Solar Hybrid Inverter"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "NA"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "NA"
+              }
+            ],
+            "row_number": 14
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Solar Tubular Battery(4Nos.)"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "NA"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "NA"
+              }
+            ],
+            "row_number": 15
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 2,
+                "value": "Advance Signal and Image Processing"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "TMS320C6713 DSP Training kit"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Code Composer Studio"
+              },
+              {
+                "colspan": 1,
+                "column_index": 3,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Version 5.5"
+              }
+            ],
+            "row_number": 16
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "TMS320C6748 DSP Training kit"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Code Composer Studio"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Version 5.5"
+              }
+            ],
+            "row_number": 17
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 6,
+                "value": "Next Generation Communication Systems"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Spectrum Analyser-6Ghz"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "SignalVu-PC™"
+              },
+              {
+                "colspan": 1,
+                "column_index": 3,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "NA"
+              }
+            ],
+            "row_number": 18
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Function Generator-20MHz, Digital Storage Oscilloscope 50MHz ,LCR Meter"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "NA"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "NA"
+              }
+            ],
+            "row_number": 19
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Advanced Fiber Optics Communication Trainer Kit, QPSK &DPSK Modulation & Demodulation Kit"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Pspice–ORCAD"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Version 9.1/17.2 lite"
+              }
+            ],
+            "row_number": 20
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "Data Communication Trainer Set"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "NA"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "NA"
+              }
+            ],
+            "row_number": 21
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "LAN Trainer Set"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "NA"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "NA"
+              }
+            ],
+            "row_number": 22
+          },
+          {
+            "cells": [
+              {
+                "colspan": 1,
+                "column_index": 0,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "TCP/IP Trainer Kit"
+              },
+              {
+                "colspan": 1,
+                "column_index": 1,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "NA"
+              },
+              {
+                "colspan": 1,
+                "column_index": 2,
+                "header": null,
+                "is_header": false,
+                "rowspan": 1,
+                "value": "NA"
+              }
+            ],
+            "row_number": 23
+          }
+        ],
+        "source_label": null,
+        "table_id": "html-table-1"
+      }
+    ],
+    "title": "infrastructure | NHCE | Electronics and Communication Engineering College",
+    "warnings": [
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'form' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'i' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 2 script/style/navigation or hidden 'nav' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'noscript' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 27 script/style/navigation or hidden 'script' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 6 script/style/navigation or hidden 'style' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 20 script/style/navigation or hidden 'svg' element(s)."
+      }
+    ]
+  },
+  "extractor_version": "html_pdf_extractor_v1.0.0",
+  "interpretation_limitations": [
+    "This artifact contains extracted source text and layout only.",
+    "It does not verify infrastructure, approve a source, create candidates, or infer relationships."
+  ],
+  "provenance": {
+    "batch_id": "step3-admin-20261203",
+    "cached_content_sha256": "95c30e59132e86749c9e50d54b5a29bf894c020e25dbb89458a0e640d8023ec6",
+    "campus_id": 65,
+    "college_directory_id": 11,
+    "content_type": "text/html",
+    "final_url": "https://department-of-electronics-and-communication-engineering.newhorizoncollegeofengineering.in/infrastructure/",
+    "institution_name": "New Horizon College of Engineering",
+    "original_document_filename": "infrastructure.html",
+    "source_registry_record_id": "src_9b1b0419dd5f87a4ef9e8373",
+    "source_url": "https://department-of-electronics-and-communication-engineering.newhorizoncollegeofengineering.in/infrastructure/"
+  },
+  "schema_version": "batch_extraction_observation_v1",
+  "status": "succeeded"
+}

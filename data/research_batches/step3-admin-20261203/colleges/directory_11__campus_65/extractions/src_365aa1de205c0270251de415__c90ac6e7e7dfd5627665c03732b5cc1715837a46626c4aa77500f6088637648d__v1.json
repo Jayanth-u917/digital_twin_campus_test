@@ -1,0 +1,288 @@
+{
+  "artifact_path": "colleges/directory_11__campus_65/extractions/src_365aa1de205c0270251de415__c90ac6e7e7dfd5627665c03732b5cc1715837a46626c4aa77500f6088637648d__v1.json",
+  "attempt_history": [
+    {
+      "attempted_at": "2026-12-03T07:32:00.632408Z",
+      "content_sha256": "c90ac6e7e7dfd5627665c03732b5cc1715837a46626c4aa77500f6088637648d",
+      "error_codes": [],
+      "extractor_version": "html_pdf_extractor_v1.0.0",
+      "status": "succeeded"
+    }
+  ],
+  "errors": [],
+  "extracted_at": "2026-12-03T07:32:00.632408Z",
+  "extraction": {
+    "document_type": "html",
+    "errors": [],
+    "page_text": "Skip to content\n+91-80-6629-7777\n+91-9880534635\nadmissionsnhce@newhorizonindia.edu\nEvents\nNews\nINFRASTRUCTURE\nLaboratory\nControl and Measurements Laboratory\nThe Control and Measurements Laboratory provide students with practical knowledge of control systems and electrical measurement techniques through hands-on experiments and simulation-based learning. The laboratory enables students to analyse and design control systems using MATLAB and validate their results through hardware implementation.\nThe laboratory facilitates experiments on servo motors, synchros, compensator networks, PID controllers, AC and DC bridges, insulation resistance testers (Megger) and various electrical transducers. These experiments help students understand system performance, measurement principles, instrumentation and control strategies, thereby enhancing their analytical, experimental and problem-solving skills.\nAnalog and Microcontroller Laboratory\nThe Analog and Microcontroller Laboratory provide students with hands-on experience in the design, analysis and implementation of analogue electronic circuits and embedded systems. The laboratory enables students to work with semiconductor devices such as diodes, bipolar junction transistors (BJTs), operational amplifiers, digital ICs and timer circuits (IC 555), helping them develop a strong foundation in analogue signal processing and electronic circuit design.\nThe laboratory also facilitates programming and interfacing of microcontrollers using Keil-51 software. Students gain practical experience in embedded system development, including interfacing input/output devices, signal generation and processor programming. These experiments enhance students’ understanding of electronic systems, microcontroller architecture and real-world applications in modern embedded and automation technologies.\nElectric Circuit and Research Laboratory\nThe Electric Circuit and Research Laboratory provides students with a strong foundation in electrical circuit analysis through hands-on experiments and simulation-based learning. The laboratory enables students to construct, analyse and verify the performance of electrical circuits using various passive and active circuit elements, thereby strengthening their understanding of fundamental electrical engineering principles.\nThe laboratory also supports circuit modelling, simulation and research activities using modern software tools, enabling students to validate theoretical concepts and analyse circuit behaviour under different operating conditions. It provides an ideal environment for developing experimental, analytical and research skills, preparing students for advanced studies and real-world engineering applications.\nElectrical Machines Laboratory\nThe DC Machines and Transformers Laboratory and the Synchronous and Induction Machines Laboratory are equipped with a comprehensive range of electrical machines, transformers, measuring instruments and loading arrangements to provide students with hands-on practical experience. These laboratories enable students to understand the construction, operation, testing, control and performance characteristics of DC, induction and synchronous machines, as well as single-phase and three-phase transformers.\nThe laboratories facilitate experiments on motors, generators and transformers, including efficiency evaluation, speed control, voltage regulation, load characteristics, parameter determination, synchronisation and transformer testing. Through these practical sessions, students develop a strong understanding of electrical machine operation, experimental analysis and industry-relevant skills in testing, measurement and performance evaluation.\nPower System Simulation Laboratory\nThe Power System Simulation Laboratory provides students with practical exposure to the modelling, analysis and simulation of modern electrical power systems using industry-standard software tools such as MATLAB, ETAP and Mi-Power. The laboratory enables students to study power system operation, planning, protection, stability, control and power quality through simulation-based experiments.\nThe laboratory facilitates the analysis of load flow, short-circuit, fault, transient stability, economic operation and protection studies in power systems. By performing simulation-based experiments, students develop analytical and problem-solving skills and gain practical knowledge of software tools widely used in the power generation, transmission and distribution industries.\nDigital and Power Electronics Laboratory\nThe Digital and Power Electronics Laboratory provides students with hands-on experience in digital electronics and power electronic systems. The laboratory enables students to understand the operation and applications of digital logic circuits, advanced power semiconductor devices, power converters and switching circuits through practical experimentation.\nThe laboratory is well equipped with modern trainer kits, power electronic modules and measuring instruments to support experiments ranging from fundamental concepts to advanced applications. It also provides a platform for undergraduate students to design, implement and test mini and major projects, thereby enhancing their practical skills, analytical abilities and problem-solving capabilities in digital and power electronics.\nPower System Protection and High Voltage Laboratory\nThe Power System Protection and High Voltage Laboratory is a core laboratory of the Department of Electrical and Electronics Engineering, providing students with hands-on experience in power system protection and high-voltage engineering. The laboratory is equipped to conduct experiments on various protective relays, high-voltage testing and the analysis of different types of faults in power systems.\nThe laboratory enables students to perform experiments on overcurrent, distance, differential and other protection schemes, along with high-voltage generation and testing of insulating materials. It also supports the study of dielectric properties, insulation performance and fault analysis, helping students develop practical skills in power system protection, testing and research-oriented applications.\nSchneider Industrial Automation Laboratory\nThe Schneider Industrial Automation Laboratory serves as a Centre of Excellence for Industrial Automation, established to enhance knowledge and practical skills in automation technologies that support the digital transformation of modern industries. Developed in collaboration with Schneider Electric, the laboratory provides state-of-the-art facilities for faculty members, engineering students and research scholars to gain hands-on experience with industrial automation systems, control architectures, PLC programming, HMI, SCADA and industrial communication networks.\nThe laboratory offers specialised courses in Schneider Industrial Automation for students across engineering disciplines and Advanced Industrial Automation & Building Automation for Electrical and Electronics Engineering students. It enables learners to develop competencies in automation system design, programming, testing and implementation while supporting research and industry-oriented projects. The laboratory also facilitates international academic collaborations and internship opportunities, preparing students for careers in modern automated industries.\nClass Room\nFalconary seminar Hall\nTejas Seminar Hall\n+91-98805 34935\n+91-80-6629-7777\nNew Horizon Knowledge Park, Bellandur Main Rd, Near Marathahalli, Bengaluru 560103\nadmissionsnhce@newhorizonindia.edu\nNew Horizon College of Engineering is an Autonomous college affiliated to Visvesvaraya Technological University(VTU).\nFacebook\nInstagram\nLinkedin\nYoutube\nQUICK LINKS\nPlacements\nAccolades\nOnline Payment\nNews\nResearch\nCelebrity Diaries\nSitemap\nPrivacy Policy\nUSEFUL LINKS\nWeb Mail\nAdmissions\nPrograms\nIndustry Institute Interaction Cell\nIEEE NHCE Student Branch\nCSI – NHCE Student Branch\n© New Horizon Educational Institution",
+    "sections": [
+      {
+        "heading": "Document content",
+        "heading_level": 0,
+        "heading_path": [],
+        "section_id": "section-1",
+        "text_blocks": [
+          "Skip to content",
+          "+91-80-6629-7777",
+          "+91-9880534635",
+          "admissionsnhce@newhorizonindia.edu",
+          "Events",
+          "News"
+        ]
+      },
+      {
+        "heading": "INFRASTRUCTURE",
+        "heading_level": 1,
+        "heading_path": [
+          "INFRASTRUCTURE"
+        ],
+        "section_id": "section-2",
+        "text_blocks": []
+      },
+      {
+        "heading": "Laboratory",
+        "heading_level": 2,
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Laboratory"
+        ],
+        "section_id": "section-3",
+        "text_blocks": []
+      },
+      {
+        "heading": "Control and Measurements Laboratory",
+        "heading_level": 2,
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Control and Measurements Laboratory"
+        ],
+        "section_id": "section-4",
+        "text_blocks": [
+          "The Control and Measurements Laboratory provide students with practical knowledge of control systems and electrical measurement techniques through hands-on experiments and simulation-based learning. The laboratory enables students to analyse and design control systems using MATLAB and validate their results through hardware implementation.",
+          "The laboratory facilitates experiments on servo motors, synchros, compensator networks, PID controllers, AC and DC bridges, insulation resistance testers (Megger) and various electrical transducers. These experiments help students understand system performance, measurement principles, instrumentation and control strategies, thereby enhancing their analytical, experimental and problem-solving skills."
+        ]
+      },
+      {
+        "heading": "Analog and Microcontroller Laboratory",
+        "heading_level": 2,
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Analog and Microcontroller Laboratory"
+        ],
+        "section_id": "section-5",
+        "text_blocks": [
+          "The Analog and Microcontroller Laboratory provide students with hands-on experience in the design, analysis and implementation of analogue electronic circuits and embedded systems. The laboratory enables students to work with semiconductor devices such as diodes, bipolar junction transistors (BJTs), operational amplifiers, digital ICs and timer circuits (IC 555), helping them develop a strong foundation in analogue signal processing and electronic circuit design.",
+          "The laboratory also facilitates programming and interfacing of microcontrollers using Keil-51 software. Students gain practical experience in embedded system development, including interfacing input/output devices, signal generation and processor programming. These experiments enhance students’ understanding of electronic systems, microcontroller architecture and real-world applications in modern embedded and automation technologies."
+        ]
+      },
+      {
+        "heading": "Electric Circuit and Research Laboratory",
+        "heading_level": 2,
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Electric Circuit and Research Laboratory"
+        ],
+        "section_id": "section-6",
+        "text_blocks": [
+          "The Electric Circuit and Research Laboratory provides students with a strong foundation in electrical circuit analysis through hands-on experiments and simulation-based learning. The laboratory enables students to construct, analyse and verify the performance of electrical circuits using various passive and active circuit elements, thereby strengthening their understanding of fundamental electrical engineering principles.",
+          "The laboratory also supports circuit modelling, simulation and research activities using modern software tools, enabling students to validate theoretical concepts and analyse circuit behaviour under different operating conditions. It provides an ideal environment for developing experimental, analytical and research skills, preparing students for advanced studies and real-world engineering applications."
+        ]
+      },
+      {
+        "heading": "Electrical Machines Laboratory",
+        "heading_level": 2,
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Electrical Machines Laboratory"
+        ],
+        "section_id": "section-7",
+        "text_blocks": [
+          "The DC Machines and Transformers Laboratory and the Synchronous and Induction Machines Laboratory are equipped with a comprehensive range of electrical machines, transformers, measuring instruments and loading arrangements to provide students with hands-on practical experience. These laboratories enable students to understand the construction, operation, testing, control and performance characteristics of DC, induction and synchronous machines, as well as single-phase and three-phase transformers.",
+          "The laboratories facilitate experiments on motors, generators and transformers, including efficiency evaluation, speed control, voltage regulation, load characteristics, parameter determination, synchronisation and transformer testing. Through these practical sessions, students develop a strong understanding of electrical machine operation, experimental analysis and industry-relevant skills in testing, measurement and performance evaluation."
+        ]
+      },
+      {
+        "heading": "Power System Simulation Laboratory",
+        "heading_level": 2,
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Power System Simulation Laboratory"
+        ],
+        "section_id": "section-8",
+        "text_blocks": [
+          "The Power System Simulation Laboratory provides students with practical exposure to the modelling, analysis and simulation of modern electrical power systems using industry-standard software tools such as MATLAB, ETAP and Mi-Power. The laboratory enables students to study power system operation, planning, protection, stability, control and power quality through simulation-based experiments.",
+          "The laboratory facilitates the analysis of load flow, short-circuit, fault, transient stability, economic operation and protection studies in power systems. By performing simulation-based experiments, students develop analytical and problem-solving skills and gain practical knowledge of software tools widely used in the power generation, transmission and distribution industries."
+        ]
+      },
+      {
+        "heading": "Digital and Power Electronics Laboratory",
+        "heading_level": 2,
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Digital and Power Electronics Laboratory"
+        ],
+        "section_id": "section-9",
+        "text_blocks": [
+          "The Digital and Power Electronics Laboratory provides students with hands-on experience in digital electronics and power electronic systems. The laboratory enables students to understand the operation and applications of digital logic circuits, advanced power semiconductor devices, power converters and switching circuits through practical experimentation.",
+          "The laboratory is well equipped with modern trainer kits, power electronic modules and measuring instruments to support experiments ranging from fundamental concepts to advanced applications. It also provides a platform for undergraduate students to design, implement and test mini and major projects, thereby enhancing their practical skills, analytical abilities and problem-solving capabilities in digital and power electronics."
+        ]
+      },
+      {
+        "heading": "Power System Protection and High Voltage Laboratory",
+        "heading_level": 2,
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Power System Protection and High Voltage Laboratory"
+        ],
+        "section_id": "section-10",
+        "text_blocks": [
+          "The Power System Protection and High Voltage Laboratory is a core laboratory of the Department of Electrical and Electronics Engineering, providing students with hands-on experience in power system protection and high-voltage engineering. The laboratory is equipped to conduct experiments on various protective relays, high-voltage testing and the analysis of different types of faults in power systems.",
+          "The laboratory enables students to perform experiments on overcurrent, distance, differential and other protection schemes, along with high-voltage generation and testing of insulating materials. It also supports the study of dielectric properties, insulation performance and fault analysis, helping students develop practical skills in power system protection, testing and research-oriented applications."
+        ]
+      },
+      {
+        "heading": "Schneider Industrial Automation Laboratory",
+        "heading_level": 2,
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Schneider Industrial Automation Laboratory"
+        ],
+        "section_id": "section-11",
+        "text_blocks": [
+          "The Schneider Industrial Automation Laboratory serves as a Centre of Excellence for Industrial Automation, established to enhance knowledge and practical skills in automation technologies that support the digital transformation of modern industries. Developed in collaboration with Schneider Electric, the laboratory provides state-of-the-art facilities for faculty members, engineering students and research scholars to gain hands-on experience with industrial automation systems, control architectures, PLC programming, HMI, SCADA and industrial communication networks.",
+          "The laboratory offers specialised courses in Schneider Industrial Automation for students across engineering disciplines and Advanced Industrial Automation & Building Automation for Electrical and Electronics Engineering students. It enables learners to develop competencies in automation system design, programming, testing and implementation while supporting research and industry-oriented projects. The laboratory also facilitates international academic collaborations and internship opportunities, preparing students for careers in modern automated industries."
+        ]
+      },
+      {
+        "heading": "Class Room",
+        "heading_level": 2,
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Class Room"
+        ],
+        "section_id": "section-12",
+        "text_blocks": []
+      },
+      {
+        "heading": "Falconary seminar Hall",
+        "heading_level": 2,
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Falconary seminar Hall"
+        ],
+        "section_id": "section-13",
+        "text_blocks": []
+      },
+      {
+        "heading": "Tejas Seminar Hall",
+        "heading_level": 2,
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Tejas Seminar Hall"
+        ],
+        "section_id": "section-14",
+        "text_blocks": [
+          "+91-98805 34935",
+          "+91-80-6629-7777",
+          "New Horizon Knowledge Park, Bellandur Main Rd, Near Marathahalli, Bengaluru 560103",
+          "admissionsnhce@newhorizonindia.edu",
+          "New Horizon College of Engineering is an Autonomous college affiliated to Visvesvaraya Technological University(VTU).",
+          "Facebook",
+          "Instagram",
+          "Linkedin",
+          "Youtube"
+        ]
+      },
+      {
+        "heading": "QUICK LINKS",
+        "heading_level": 6,
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Tejas Seminar Hall",
+          "QUICK LINKS"
+        ],
+        "section_id": "section-15",
+        "text_blocks": [
+          "Placements",
+          "Accolades",
+          "Online Payment",
+          "News",
+          "Research",
+          "Celebrity Diaries",
+          "Sitemap",
+          "Privacy Policy"
+        ]
+      },
+      {
+        "heading": "USEFUL LINKS",
+        "heading_level": 6,
+        "heading_path": [
+          "INFRASTRUCTURE",
+          "Tejas Seminar Hall",
+          "USEFUL LINKS"
+        ],
+        "section_id": "section-16",
+        "text_blocks": [
+          "Web Mail",
+          "Admissions",
+          "Programs",
+          "Industry Institute Interaction Cell",
+          "IEEE NHCE Student Branch",
+          "CSI – NHCE Student Branch",
+          "© New Horizon Educational Institution"
+        ]
+      }
+    ],
+    "tables": [],
+    "title": "Infrastructure | Electrical Engineering College | NHCE",
+    "warnings": [
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'form' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 32 script/style/navigation or hidden 'i' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 2 script/style/navigation or hidden 'nav' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'noscript' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 27 script/style/navigation or hidden 'script' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 5 script/style/navigation or hidden 'style' element(s)."
+      },
+      {
+        "code": "excluded_html_elements",
+        "message": "Excluded 1 script/style/navigation or hidden 'svg' element(s)."
+      }
+    ]
+  },
+  "extractor_version": "html_pdf_extractor_v1.0.0",
+  "interpretation_limitations": [
+    "This artifact contains extracted source text and layout only.",
+    "It does not verify infrastructure, approve a source, create candidates, or infer relationships."
+  ],
+  "provenance": {
+    "batch_id": "step3-admin-20261203",
+    "cached_content_sha256": "c90ac6e7e7dfd5627665c03732b5cc1715837a46626c4aa77500f6088637648d",
+    "campus_id": 65,
+    "college_directory_id": 11,
+    "content_type": "text/html",
+    "final_url": "https://department-of-electrical-and-electronics-engineering.newhorizoncollegeofengineering.in/infrastructure/",
+    "institution_name": "New Horizon College of Engineering",
+    "original_document_filename": "infrastructure.html",
+    "source_registry_record_id": "src_365aa1de205c0270251de415",
+    "source_url": "https://department-of-electrical-and-electronics-engineering.newhorizoncollegeofengineering.in/infrastructure/"
+  },
+  "schema_version": "batch_extraction_observation_v1",
+  "status": "succeeded"
+}
